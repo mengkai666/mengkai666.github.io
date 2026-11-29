@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="0afa1516c7a040bf"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-11-17">
 <script type="application/json" id="report-integrity">{"market_date":"2026-11-17","metrics":{"chinese_name_coverage":0.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth","phase_quadrants","phase_representatives"],"price_coverage_pct":100.0,"quadrant_rows":0,"quality_disclosures":["breadth: price_cache / 2026-11-17","phase_quadrants: 四象限板块结果为空, 报告不展示该模块","phase_representatives: 四象限个股代表为空, 报告不展示该模块"],"representative_rows":0},"report_date":"2026-11-17","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -215,7 +215,184 @@
         .list-header { display: none; }
     }
 </style>
-</head>
+<!-- mainline-report-theme:start --><style id="mainline-report-theme">/* Main report identity. Scoped to full documents so embedded panels stay portable. */
+html[data-report-theme="mainline"] {
+  color-scheme: dark;
+  --rt-bg: #0d1117; --rt-card: #161b22; --rt-soft: #1c232d;
+  --rt-border: #30363d; --rt-text: #e6edf3; --rt-muted: #8b949e;
+  --rt-red: #ee4444; --rt-link: #58a6ff; --rt-up: #f85149; --rt-down: #3fb950;
+  --rt-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, "Microsoft YaHei", sans-serif;
+  --bg: var(--rt-bg); --bg-color: var(--rt-bg); --bg-main: var(--rt-bg); --bg-primary: var(--rt-bg);
+  --paper: var(--rt-card); --panel: var(--rt-card); --card-bg: rgba(22,27,34,.7); --bg-card: var(--rt-card);
+  --bg-card-sub: var(--rt-bg); --light: var(--rt-soft); --soft: var(--rt-soft);
+  --ink: var(--rt-text); --text: var(--rt-text); --text-primary: var(--rt-text); --text-main: var(--rt-text);
+  --muted: var(--rt-muted); --text-muted: var(--rt-muted); --text-secondary: var(--rt-muted);
+  --line: var(--rt-border); --edge: var(--rt-border); --border: var(--rt-border); --border-color: var(--rt-border);
+  --blue: var(--rt-link); --accent-blue: var(--rt-link); --accent-red-deep: var(--rt-red);
+  --up: var(--rt-up); --red: var(--rt-up); --down: var(--rt-down); --green: var(--rt-down);
+  --amber: #d29922; --gold: #d29922;
+  background: var(--rt-bg);
+  scroll-padding-top: 80px;
+}
+html[data-report-theme] body {
+  box-sizing: border-box; max-width: 1440px; margin: 0 auto !important;
+  padding: 40px 20px !important; background: var(--rt-bg) !important;
+  color: var(--rt-text); font: 14px/1.65 var(--rt-font); overflow-wrap: anywhere;
+}
+html[data-report-theme] body :is(.wrapper,.wrap,.container,.shell,.dragon-page,.cb-shell,.rb-content,main.main,body > main) {
+  box-sizing: border-box; width: 100%; max-width: 1400px; min-width: 0; margin: 0 auto; padding: 0;
+  background: transparent; color: var(--rt-text); font-family: var(--rt-font);
+}
+html[data-report-theme] body :is(.np-plan,.research-brief) {
+  max-width: 1400px; margin: 0 auto; padding: 0; border: 0; border-radius: 0;
+  box-shadow: none; background: transparent; color: var(--rt-text); font-family: var(--rt-font);
+}
+html[data-report-theme] body h1,
+html[data-report-theme] body .hero-title {
+  font: 700 32px/1.35 var(--rt-font); color: var(--rt-red) !important;
+  letter-spacing: 0; margin: 16px 0 12px; overflow-wrap: anywhere;
+  background: none; -webkit-text-fill-color: currentColor;
+}
+html[data-report-theme] body :is(.dashboard-header,.hero,.cb-header,header.top,header#overview) {
+  background: transparent; border: 0; border-bottom: 1px solid var(--rt-border);
+  border-radius: 0; box-shadow: none; padding: 20px 0 30px; margin-bottom: 32px;
+}
+html[data-report-theme] body h2 {
+  font-family: var(--rt-font); font-size: 20px; line-height: 1.45; color: var(--rt-red) !important;
+}
+html[data-report-theme] body :is(h2.section-title,h2.theme-section-title,.np-section > h2,.cb-section > h2,.rb-section-title) {
+  border-left: 4px solid var(--rt-red); padding-left: 14px; margin: 32px 0 18px;
+}
+html[data-report-theme] body h3 {font-family: var(--rt-font); line-height: 1.5;}
+html[data-report-theme] body :is(.subtitle,.hero-sub,.dp-sub,.muted,.small,.tiny,.caption,.rb-label,.rb-meta,.cell-sub) {
+  color: var(--rt-muted);
+}
+html[data-report-theme] body a {color: var(--rt-link); text-underline-offset: 3px;}
+html[data-report-theme] body a:hover {color: #91c5ff;}
+html[data-report-theme] body :is(.top-nav,.report-nav,.topbar,.bar,.jump) {
+  background: var(--rt-card) !important; border: 1px solid var(--rt-border) !important;
+  border-radius: 12px; padding: 12px 16px !important; margin: 0 0 24px !important;
+  color: var(--rt-muted); box-sizing: border-box; max-width: 100%;
+}
+html[data-report-theme] body :is(.top-nav,.report-nav,.jump) {display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px;}
+html[data-report-theme] body :is(.navinner,.bar-inner) {padding: 0; max-width: 1400px; flex-wrap: wrap;}
+html[data-report-theme] body :is(.top-nav,.report-nav,.topbar,.bar,.jump) a {
+  color: var(--rt-link) !important; font: 600 13px/1.6 var(--rt-font); text-decoration: none;
+  background: transparent !important; box-shadow: none !important;
+}
+html[data-report-theme] body :is(.top-nav,.report-nav,.topbar,.bar,.jump) a:hover {text-decoration: underline;}
+html[data-report-theme] body .nav-link {background: transparent; border-radius: 6px;}
+html[data-report-theme] body :is(.nav-link.active,.top-nav a.active,button[aria-pressed="true"]) {
+  background: rgba(238,68,68,.12) !important; color: #ff8882 !important; border-color: var(--rt-red);
+}
+html[data-report-theme] body :is(.card,.panel,.summary-card,.kpi,.candidate-card,.box,.pm-card,.np-card,.cb-section,.sector,.scenario,.candidate,.index-card,.index,.status-node,.research,.rb-sector,.rb-market-facts) {
+  box-sizing: border-box; min-width: 0; background: var(--rt-card);
+  border: 1px solid var(--rt-border); border-radius: 12px; color: var(--rt-text);
+  box-shadow: 0 4px 18px rgba(0,0,0,.12);
+}
+html[data-report-theme] body .summary-card {border-radius: 16px; padding: 24px;}
+html[data-report-theme] body :is(.card,.panel,.candidate-card,.np-card,.index-card) {padding: 20px;}
+html[data-report-theme] body :is(.table-wrap,.table-scroll,.cs-tbl-wrap,.np-scroll,.cb-scroll,.rb-table-scroll,.tw) {
+  max-width: 100%; min-width: 0; overflow-x: auto; background: var(--rt-card);
+  border-color: var(--rt-border); border-radius: 10px; overscroll-behavior-x: contain;
+}
+html[data-report-theme] body table {border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums;}
+html[data-report-theme] body th {
+  padding: 11px 12px; background: var(--rt-soft) !important; color: var(--rt-muted);
+  border-color: var(--rt-border) !important; font-weight: 600;
+}
+html[data-report-theme] body td {padding: 11px 12px; border-color: var(--rt-border) !important;}
+html[data-report-theme] body tbody tr:hover {background: rgba(88,166,255,.04);}
+html[data-report-theme] body :is(input,select,textarea,button) {
+  box-sizing: border-box; max-width: 100%; font-family: var(--rt-font);
+  background: var(--rt-card); color: var(--rt-text); border: 1px solid var(--rt-border); border-radius: 6px;
+}
+html[data-report-theme] body :is(button,summary) {cursor: pointer;}
+html[data-report-theme] body :is(button,.back) {padding: 8px 12px;}
+html[data-report-theme] body :is(input,select,textarea) {padding: 8px 10px;}
+html[data-report-theme] body :is(a,button,input,select,textarea,summary):focus-visible {
+  outline: 2px solid var(--rt-link); outline-offset: 3px;
+}
+html[data-report-theme] body :is(.clock,.evidence,.calc-readout,.formula,.calcoutput,.step,.mini-point,.rule,.action,.empty) {
+  background: var(--rt-soft); color: var(--rt-text); border-color: var(--rt-border);
+}
+html[data-report-theme] body :is(.note,.rule-box,.notice,.retain-note) {
+  background: rgba(210,153,34,.08); color: var(--rt-text); border-color: #695222;
+}
+html[data-report-theme] body :is(.pill,.badge,.tag) {background: var(--rt-soft);}
+html[data-report-theme] body :is(.pill.risk,.tag.risk,.badge.avoid,.action.exit,.action.sell) {background: rgba(248,81,73,.10); color: var(--rt-up);}
+html[data-report-theme] body :is(.tag.warn) {background: rgba(210,153,34,.10); color: #d29922;}
+html[data-report-theme] body :is(.status-node.keep,.badge.priority,.action.enter) {background: rgba(63,185,80,.08); color: var(--rt-down);}
+html[data-report-theme] body :is(.drawer,.drawer-header) {background: var(--rt-card); color: var(--rt-text); border-color: var(--rt-border);}
+html[data-report-theme] body .drawer::backdrop {background: rgba(0,0,0,.7);}
+html[data-report-theme] body .item-link {background: transparent; border: 0; color: var(--rt-link);}
+/* Embedded research panels also appear inside the main report and landing page. */
+html[data-report-theme] body :is(.decision-sheet,.decision-board,.concept-panel,.concept-evidence,.concept-peer,.anchor-strip > div,.schedule > div) {
+  background: var(--rt-card); color: var(--rt-text); border-color: var(--rt-border); border-radius: 12px;
+}
+html[data-report-theme] body :is(.decision-facts,.scenario-now,.sector-role,.action-lead,.open-branches > div,.decision-sheet table) {
+  background: var(--rt-soft); color: var(--rt-text); border-color: var(--rt-border);
+}
+html[data-report-theme] body :is(.decision-sheet h3,.decision-sheet h4,.decision-sheet td,.pending-conditions div) {color: var(--rt-text);}
+html[data-report-theme] body :is(.decision-sheet a,.decision-sheet summary,.decision-kind,.schedule b,.rb-rank,.rb-kicker,.rb-notes dt,.rb-more summary,.rb-height) {color: var(--rt-link);}
+html[data-report-theme] body :is(.decision-failure) {color: var(--rt-up);}
+html[data-report-theme] body :is(.decision-row,.decision-exclusion,.decision-gates,.rb-stock,.rb-sector-header,.rb-next-list,.rb-next-list li) {border-color: var(--rt-border);}
+html[data-report-theme] body :is(.decision-role,.concept-original) {color: #d29922;}
+html[data-report-theme] body .plan-risk {background: rgba(210,153,34,.08); color: var(--rt-text);}
+html[data-report-theme] body :is(.decision-note,.plan-grid-legend,.plan-scope,.price-grid small) {color: var(--rt-muted);}
+html[data-report-theme] body #environment.environment {background: var(--rt-soft); color: var(--rt-text); border-color: var(--rt-border);}
+html[data-report-theme] body :is(.scenario-switch,.concept-group-chips,.shortlist) button {background: var(--rt-card); color: var(--rt-text); border-color: var(--rt-border);}
+html[data-report-theme] body :is(.scenario-switch,.concept-group-chips,.shortlist) button[aria-pressed="true"] {background: rgba(238,68,68,.12); color: #ff8882; border-color: var(--rt-red);}
+html[data-report-theme] body > aside {
+  background: var(--rt-card) !important; color: var(--rt-text) !important; border-color: var(--rt-border) !important; max-width: 100% !important;
+}
+html[data-report-theme] body > aside :is(p,div,small) {color: var(--rt-muted) !important;}
+html[data-report-theme] body #sec-crowding-opportunity > a {background: var(--rt-soft) !important; color: var(--rt-link) !important; border: 1px solid var(--rt-border);}
+/* Annual research and plain-HTML companion pages. */
+html[data-report-theme] body > header {padding: 20px 0 30px; background: transparent; border-bottom: 1px solid var(--rt-border);}
+html[data-report-theme] body > nav {background: var(--rt-card); border: 1px solid var(--rt-border); border-radius: 12px; padding: 12px 16px;}
+html[data-report-theme] body :is(blockquote,pre) {background: var(--rt-soft); color: var(--rt-text); border-color: var(--rt-border);}
+html[data-report-theme] body thead {background: var(--rt-soft);}
+html[data-report-theme] body tbody tr:nth-child(even) {background: rgba(139,148,158,.025);}
+html[data-report-theme] body :is(.rb-up,.cb-rise,.np-up) {color: var(--rt-up);}
+html[data-report-theme] body :is(.rb-down,.cb-fall,.np-down) {color: var(--rt-down);}
+html[data-report-theme] body .hot-theme-section {background: transparent; border-color: var(--rt-border);}
+html[data-report-theme] body img {max-width: 100%; height: auto;}
+/* Old static research SVGs use white chart paper. Preserve series and risk colors. */
+html[data-report-theme] body svg rect[fill="#fff"][width="100%"] {fill: var(--rt-card);}
+html[data-report-theme] body figure svg g[id^="patch_"] > path:is([style*="fill: #ffffff"],[style*="fill: #f5f8fc"]) {fill: var(--rt-card) !important;}
+html[data-report-theme] body figure svg text {fill: var(--rt-muted) !important;}
+@media (max-width: 760px) {
+  html[data-report-theme] body {padding: 20px 12px !important;}
+  html[data-report-theme] body h1, html[data-report-theme] body .hero-title {font-size: 26px;}
+  html[data-report-theme] body h2 {font-size: 18px;}
+  html[data-report-theme] body :is(.dashboard-header,.hero,.cb-header,header.top,header#overview) {padding: 12px 0 20px; margin-bottom: 24px;}
+  html[data-report-theme] body :is(.card,.panel,.summary-card,.candidate-card,.np-card,.index-card) {padding: 16px;}
+  html[data-report-theme] body :is(.top-nav,.report-nav,.topbar,.bar,.jump) {padding: 10px 12px !important; gap: 8px 12px;}
+  html[data-report-theme] body :is(.nav-links,.navinner nav,.bar-inner) {max-width: 100%; min-width: 0; flex-wrap: wrap; white-space: normal;}
+  html[data-report-theme] body :is(.headline-grid,.environment,.reg-grid,.detail-grid) {grid-template-columns: minmax(0,1fr);}
+  html[data-report-theme] body table {display: block; max-width: 100%; overflow-x: auto;}
+  html[data-report-theme] body :is(.table-wrap,.table-scroll,.cs-tbl-wrap,.np-scroll,.cb-scroll,.rb-table-scroll,.tw) table {display: table;}
+  html[data-report-theme] body :is(.np-plan,.research-brief) {padding: 0;}
+  html[data-report-theme] body .section-title {flex-wrap: wrap;}
+  html[data-report-theme] body [style*="minmax(360px"] {grid-template-columns: minmax(0,1fr) !important;}
+  html[data-report-theme] body .top-part-navigator {flex-direction: column; align-items: stretch;}
+  html[data-report-theme] body .top-part-navigator > div {min-width: 0;}
+  html[data-report-theme] body .nav-part-btn {max-width: 100%; white-space: normal;}
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-report-theme] {scroll-behavior: auto;}
+  html[data-report-theme] body *, html[data-report-theme] body *::before, html[data-report-theme] body *::after {
+    animation: none !important; transition: none !important; scroll-behavior: auto !important;
+  }
+}
+@media print {
+  html[data-report-theme] {color-scheme: light; --rt-bg: #fff; --rt-card: #fff; --rt-soft: #f1f3f5; --rt-text: #18283b; --rt-muted: #53687c; --rt-border: #d3dae2; --rt-red: #b52d2d; --rt-link: #245d8b;}
+  html[data-report-theme] body {padding: 0 !important; max-width: none;}
+  html[data-report-theme] body :is(.top-nav,.topbar,.bar,.report-nav,.jump) {display: none;}
+  html[data-report-theme] body :is(.card,.panel,.summary-card,.candidate,.rb-sector) {box-shadow: none; break-inside: avoid;}
+}
+</style><!-- mainline-report-theme:end --></head>
 <body>
 <div class="wrapper">
     <!-- 本地核心子页快捷导航条 -->
