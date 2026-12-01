@@ -1,10 +1,10 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-01 21:37:27",
+    "generated_at": "2026-12-02 00:16:09",
     "report_date": "2026-12-01",
     "target_date": "2026-12-02",
-    "market_date": "2026-12-01",
+    "market_date": "2026-12-02",
     "quality_status": "date_mismatch",
     "report_freshness": "current",
     "date_note": "交易日来自数据包内日历；生成时间不代表行情时间，来源可用不代表质量校验通过。"
@@ -29,8 +29,8 @@
     {
       "key": "anchor",
       "label": "核心锚点",
-      "source": "财联社(8.5.4)",
-      "status": "available"
+      "source": null,
+      "status": "unavailable"
     },
     {
       "key": "big_rise",
@@ -59,8 +59,8 @@
     {
       "key": "commentary",
       "label": "市场解读",
-      "source": "财联社(8.5.4)",
-      "status": "available"
+      "source": null,
+      "status": "unavailable"
     },
     {
       "key": "drill",
@@ -399,9 +399,9 @@
   "job": {
     "job_id": "803d122de732473195abed43c1adb084",
     "name": "盘后每日更新",
-    "status": "running",
+    "status": "succeeded",
     "started_at": "2026-12-01T21:37:23+08:00",
-    "finished_at": null,
+    "finished_at": "2026-12-01T21:38:33+08:00",
     "steps": [
       {
         "name": "采集当日数据并构建最新 bundle.json",
@@ -417,8 +417,9 @@
       },
       {
         "name": "推送云端 GitHub Pages",
-        "status": "running",
-        "started_at": "2026-12-01T21:38:15+08:00"
+        "status": "succeeded",
+        "started_at": "2026-12-01T21:38:15+08:00",
+        "finished_at": "2026-12-01T21:38:33+08:00"
       }
     ],
     "message": ""
@@ -466,14 +467,32 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "05eb3f5528c42f51a135",
-  "observed_at": "2026-12-01T21:38:20+08:00",
+  "snapshot_id": "d4fc404a332029b4c387",
+  "observed_at": "2026-12-02T00:17:03+08:00",
   "alerts": {
     "active": [
       {
         "key": "quality",
         "title": "质量检查日期与报告不一致",
         "detail": "报告基准日 2026-12-01；质量检查日期 2026-08-11。",
+        "severity": "warning"
+      },
+      {
+        "key": "source:anchor",
+        "title": "核心锚点暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
+        "severity": "warning"
+      },
+      {
+        "key": "source:commentary",
+        "title": "市场解读暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
+        "severity": "warning"
+      },
+      {
+        "key": "report_market_date",
+        "title": "行情与预案日期不同",
+        "detail": "行情交易日 2026-12-02；预案基准日 2026-12-01。",
         "severity": "warning"
       },
       {
@@ -484,6 +503,30 @@
       }
     ],
     "history": [
+      {
+        "key": "report_market_date",
+        "title": "行情与预案日期不同",
+        "detail": "行情交易日 2026-12-02；预案基准日 2026-12-01。",
+        "severity": "warning",
+        "state": "opened",
+        "observed_at": "2026-12-02T00:16:45+08:00"
+      },
+      {
+        "key": "source:commentary",
+        "title": "市场解读暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
+        "severity": "warning",
+        "state": "opened",
+        "observed_at": "2026-12-02T00:16:45+08:00"
+      },
+      {
+        "key": "source:anchor",
+        "title": "核心锚点暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
+        "severity": "warning",
+        "state": "opened",
+        "observed_at": "2026-12-02T00:16:45+08:00"
+      },
       {
         "key": "job_failed:cb806711a91e4ce6872c00a526145c09",
         "title": "上次更新未完成",
