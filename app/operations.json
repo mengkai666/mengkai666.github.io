@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-01 18:35:46",
+    "generated_at": "2026-12-01 21:37:27",
     "report_date": "2026-12-01",
     "target_date": "2026-12-02",
     "market_date": "2026-12-01",
@@ -397,26 +397,31 @@
     }
   ],
   "job": {
-    "job_id": "cb806711a91e4ce6872c00a526145c09",
+    "job_id": "803d122de732473195abed43c1adb084",
     "name": "盘后每日更新",
-    "status": "failed",
-    "started_at": "2026-12-01T18:30:01+08:00",
-    "finished_at": "2026-12-01T18:30:51+08:00",
+    "status": "running",
+    "started_at": "2026-12-01T21:37:23+08:00",
+    "finished_at": null,
     "steps": [
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-01T18:30:01+08:00",
-        "finished_at": "2026-12-01T18:30:28+08:00"
+        "started_at": "2026-12-01T21:37:23+08:00",
+        "finished_at": "2026-12-01T21:37:45+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
-        "status": "failed",
-        "started_at": "2026-12-01T18:30:28+08:00",
-        "finished_at": "2026-12-01T18:30:51+08:00"
+        "status": "succeeded",
+        "started_at": "2026-12-01T21:37:45+08:00",
+        "finished_at": "2026-12-01T21:38:15+08:00"
+      },
+      {
+        "name": "推送云端 GitHub Pages",
+        "status": "running",
+        "started_at": "2026-12-01T21:38:15+08:00"
       }
     ],
-    "message": "每日更新失败，请查看 logs/daily_update.log 后重试。"
+    "message": ""
   },
   "strategy_evidence": {
     "schema_version": "strategy-evidence-inspection/v1",
@@ -461,8 +466,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "9b1161a1a94ed67710c3",
-  "observed_at": "2026-12-01T18:36:17+08:00",
+  "snapshot_id": "05eb3f5528c42f51a135",
+  "observed_at": "2026-12-01T21:38:20+08:00",
   "alerts": {
     "active": [
       {
@@ -472,12 +477,6 @@
         "severity": "warning"
       },
       {
-        "key": "job_failed:cb806711a91e4ce6872c00a526145c09",
-        "title": "上次更新未完成",
-        "detail": "每日更新失败，请查看 logs/daily_update.log 后重试。",
-        "severity": "error"
-      },
-      {
         "key": "strategy_audit",
         "title": "缺少同日审计快照",
         "detail": "文字场景尚不能绑定验证证据；请查看策略规则与验证证据。",
@@ -485,6 +484,14 @@
       }
     ],
     "history": [
+      {
+        "key": "job_failed:cb806711a91e4ce6872c00a526145c09",
+        "title": "上次更新未完成",
+        "detail": "每日更新失败，请查看 logs/daily_update.log 后重试。",
+        "severity": "error",
+        "state": "resolved",
+        "observed_at": "2026-12-01T21:30:25+08:00"
+      },
       {
         "key": "stale_report",
         "title": "预案尚未更新到最近收盘日",
