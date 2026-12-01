@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-02 00:16:09",
+    "generated_at": "2026-12-02 01:01:12",
     "report_date": "2026-12-01",
     "target_date": "2026-12-02",
     "market_date": "2026-12-02",
@@ -26,6 +26,12 @@
     "warnings": []
   },
   "sources": [
+    {
+      "key": "abnormal",
+      "label": "abnormal",
+      "source": "开盘啦(6.1.6)",
+      "status": "available"
+    },
     {
       "key": "anchor",
       "label": "核心锚点",
@@ -467,8 +473,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "d4fc404a332029b4c387",
-  "observed_at": "2026-12-02T00:17:03+08:00",
+  "snapshot_id": "c2db4d5e43a23a34c300",
+  "observed_at": "2026-12-02T01:01:38+08:00",
   "alerts": {
     "active": [
       {

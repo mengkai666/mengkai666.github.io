@@ -2015,6 +2015,220 @@
       margin-left: 4px;
     }
 
+    /* --- 异动提醒 Tab (开盘红严重异动 / 偏离值 / 重点监控) --- */
+    .dp-ab-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 14px;
+      background: #FFF;
+      border-bottom: 1px solid var(--dp-line);
+      font-size: 11.5px;
+      color: var(--dp-sub);
+    }
+
+    .dp-ab-subtabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: #FFF;
+      border-bottom: 1px solid var(--dp-line);
+      margin-bottom: 8px;
+    }
+
+    .dp-ab-subtab {
+      position: relative;
+      background: none;
+      border: none;
+      padding: 10px 4px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #6B7280;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .dp-ab-subtab.on {
+      color: #16181C;
+      font-weight: 700;
+    }
+
+    .dp-ab-subtab.on::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: 24px;
+      height: 2.5px;
+      border-radius: 2px;
+      background: #E60012;
+    }
+
+    .dp-ab-sec-h {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .dp-ab-sec-l {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #2B7FFF;
+    }
+
+    .dp-ab-bar {
+      width: 3.5px;
+      height: 14px;
+      border-radius: 2px;
+      background: #2B7FFF;
+      flex: 0 0 auto;
+    }
+
+    .dp-ab-th,
+    .dp-ab-tr {
+      display: grid;
+      grid-template-columns: 1.45fr 0.72fr 1.02fr 1.08fr;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dp-ab-th {
+      font-size: 10.5px;
+      color: #8A919B;
+      padding: 5px 0 6px;
+      border-bottom: 1px solid var(--dp-line);
+      line-height: 1.3;
+    }
+
+    .dp-ab-th > div:nth-child(2),
+    .dp-ab-th > div:nth-child(3),
+    .dp-ab-th > div:nth-child(4),
+    .dp-ab-tr > div:nth-child(2),
+    .dp-ab-tr > div:nth-child(3),
+    .dp-ab-tr > div:nth-child(4) {
+      text-align: right;
+    }
+
+    .dp-ab-tr {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--dp-line);
+    }
+
+    .dp-ab-tr:last-child {
+      border-bottom: none;
+    }
+
+    .dp-ab-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #16181C;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .dp-ab-sub {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 3px;
+      flex-wrap: wrap;
+    }
+
+    .dp-ab-code {
+      font-size: 10.5px;
+      color: #8A919B;
+      font-family: monospace;
+    }
+
+    .dp-ab-tag {
+      display: inline-block;
+      font-size: 9.5px;
+      line-height: 1.25;
+      padding: 1px 4px;
+      border-radius: 3px;
+      background: #FFF3E0;
+      color: #D97706;
+      border: 1px solid rgba(217, 119, 6, 0.25);
+      font-weight: 600;
+    }
+
+    .dp-ab-tag.is-mon {
+      background: rgba(230, 0, 18, 0.08);
+      color: #E60012;
+      border-color: rgba(230, 0, 18, 0.25);
+    }
+
+    .dp-ab-chg {
+      font-size: 13.5px;
+      font-weight: 700;
+      font-family: monospace;
+    }
+
+    .dp-ab-subnote {
+      font-size: 10px;
+      color: #2B7FFF;
+      margin-top: 2px;
+    }
+
+    .dp-ab-trig {
+      font-size: 13px;
+      font-weight: 700;
+      color: #E67E22;
+      font-family: monospace;
+    }
+
+    .dp-ab-px {
+      font-size: 11px;
+      color: #6B7280;
+      font-family: monospace;
+      margin-top: 2px;
+    }
+
+    .dp-ab-space {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #16181C;
+      font-family: monospace;
+    }
+
+    .dp-ab-rule {
+      font-size: 10.5px;
+      color: #8A919B;
+      margin-top: 2px;
+    }
+
+    .dp-ab-filters {
+      display: flex;
+      gap: 8px;
+      margin: 8px 0 6px;
+      flex-wrap: wrap;
+    }
+
+    .dp-ab-fbtn {
+      font-size: 12px;
+      padding: 4px 14px;
+      border-radius: 4px;
+      border: 1px solid #D1D5DB;
+      background: #FFF;
+      color: #4B5563;
+      cursor: pointer;
+    }
+
+    .dp-ab-fbtn.on {
+      border-color: #E60012;
+      color: #E60012;
+      background: rgba(230, 0, 18, 0.04);
+      font-weight: 600;
+    }
+
     /* ========================================================
        经典量化复盘与预案终端配色 (Quant Terminal Signature Palette)
        1:1 遵循用户截图：#161b22 底色 + #f85149 红表头 + #58a6ff 蓝标的 + #d29922 金黄状态
@@ -3832,7 +4046,8 @@
         Array.isArray(b.tab_strategy.abnormal_radar) &&
         Array.isArray(b.tab_strategy.baotuan_stock_targets) &&
         b.tab_strategy.baotuan_stock_targets[0] &&
-        Array.isArray(b.tab_strategy.baotuan_stock_targets[0].stock_details)
+        Array.isArray(b.tab_strategy.baotuan_stock_targets[0].stock_details) &&
+        (!window.__INITIAL_BUNDLE__ || !window.__INITIAL_BUNDLE__.tab_dingpan || !window.__INITIAL_BUNDLE__.tab_dingpan.abnormal || (b.tab_dingpan && b.tab_dingpan.abnormal))
       );
 
       let latestData = null;
@@ -3906,6 +4121,12 @@
                 }
                 if (!fresh.tab_dingpan.us_mapping && initBundle.tab_dingpan.us_mapping) {
                   fresh.tab_dingpan.us_mapping = JSON.parse(JSON.stringify(initBundle.tab_dingpan.us_mapping));
+                }
+                if (!fresh.tab_dingpan.abnormal && initBundle.tab_dingpan.abnormal) {
+                  fresh.tab_dingpan.abnormal = JSON.parse(JSON.stringify(initBundle.tab_dingpan.abnormal));
+                }
+                if (Array.isArray(fresh.tab_dingpan.tab_bar) && !fresh.tab_dingpan.tab_bar.some(t => t.key === 'abnormal')) {
+                  fresh.tab_dingpan.tab_bar.push({ key: 'abnormal', label: '异动提醒' });
                 }
               }
               fresh.meta.version = BUNDLE_SCHEMA_VERSION;
@@ -4382,6 +4603,18 @@
                   c.live_stock_chg_str = qs.chg_str;
                 }
               });
+              const dpAb = appData && appData.tab_dingpan && appData.tab_dingpan.abnormal;
+              if (dpAb && Array.isArray(dpAb.today_triggers)) {
+                dpAb.today_triggers.forEach(item => {
+                  const q = quoteMap[stripCodeDigits(item.code)];
+                  if (q && Number.isFinite(q.chg_pct)) {
+                    item.change_pct = Number(q.chg_pct.toFixed(2));
+                    if (item.required_change_pct !== null && item.required_change_pct !== undefined) {
+                      item.space_pct = Number((Number(item.required_change_pct) - Number(q.chg_pct)).toFixed(2));
+                    }
+                  }
+                });
+              }
 
               quoteOk = true;
               if (logBox) logBox.innerHTML += `<span style="color:var(--emerald);">✔ 实时股价与预案对照刷新成功！(已同步 ${Object.keys(quoteMap).length} 只标的)</span><br>`;
@@ -5976,8 +6209,18 @@
     /* ---------- 盯盘入口 ---------- */
     let dpTeleFilter = 'all';
     let dpSearchQuery = '';
+    let dpAbSubTab = 'severe';
+    let dpAbRecentFilter = 'all';
     function dpPickTeleFilter(mode) {
       dpTeleFilter = mode;
+      dpRenderBody();
+    }
+    function dpPickAbSubTab(mode) {
+      dpAbSubTab = mode;
+      dpRenderBody();
+    }
+    function dpPickAbRecentFilter(mode) {
+      dpAbRecentFilter = mode;
       dpRenderBody();
     }
     function dpSetSearchQuery(q) {
@@ -6001,9 +6244,12 @@
         searchEl.placeholder = `搜索关键词（如 ${ph}）`;
       }
       const fh = (dp.market || {}).fund_heat || {};
-      // 盯盘首页以「电报·直播」为首屏，过滤空占位自选，按盘中实用优先级排序
+      // 盯盘首页以「电报·直播」为首屏，过滤空占位自选，按盘中实用优先级排序，北交所右侧接入开盘红「异动提醒」
       const rawTabs = (dp.tab_bar || []).filter(t => t.key !== 'watchlist');
-      const order = ['live', 'market', 'tuyere', 'mainline', 'zt_bao', 'big_rise', 'bse'];
+      if (!rawTabs.some(t => t.key === 'abnormal')) {
+        rawTabs.push({ key: 'abnormal', label: '异动提醒' });
+      }
+      const order = ['live', 'market', 'tuyere', 'mainline', 'zt_bao', 'big_rise', 'bse', 'abnormal'];
       const sortedTabs = rawTabs.slice().sort((a, b) => {
         const ia = order.indexOf(a.key);
         const ib = order.indexOf(b.key);
@@ -6962,6 +7208,9 @@
       if (key === 'bse') {
         return dpBseHtml(dp);
       }
+      if (key === 'abnormal') {
+        return dpAbnormalHtml(dp);
+      }
       if (key === 'zt_bao') {
         const items = dp.zt_bao || [];
         const ladder = `<div class="dp-sec">
@@ -7028,9 +7277,232 @@
       return '<div class="dp-sec"><div class="dp-empty">暂无数据</div></div>';
     }
 
+    function dpAbFmtPct(v, showZeroSign = false) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return '—';
+      const n = Number(v);
+      if (n === 0 && !showZeroSign) return '0.00%';
+      return `${n > 0 && showZeroSign ? '+' : ''}${n.toFixed(2)}%`;
+    }
+
+    function dpAbRowHtml(it, isTomorrow) {
+      const chg = it.change_pct;
+      const chgCls = (chg === null || chg === undefined || Number(chg) === 0)
+        ? ''
+        : (Number(chg) > 0 ? 'dp-up-t' : 'dp-down-t');
+      const chgTxt = isTomorrow ? '0.00%' : dpAbFmtPct(chg, false);
+      const reqTxt = dpAbFmtPct(it.required_change_pct, false);
+      const pxTxt = (it.trigger_price !== null && it.trigger_price !== undefined) ? String(it.trigger_price) : '—';
+      const spTxt = dpAbFmtPct(it.space_pct, false);
+      const tagHtml = it.tag
+        ? `<span class="dp-ab-tag ${it.tag === '重点监控' ? 'is-mon' : ''}">${dpEsc(it.tag)}</span>`
+        : '';
+      const starHtml = (typeof watchBtnHtml === 'function')
+        ? watchBtnHtml(it.name, it.symbol || it.code, it.tag || '', '异动提醒', true)
+        : '';
+      return `
+        <div class="dp-ab-tr">
+          <div>
+            <div class="dp-ab-name">${dpEsc(it.name)}${starHtml}</div>
+            <div class="dp-ab-sub"><span class="dp-ab-code">${dpEsc(it.code)}</span>${tagHtml}</div>
+          </div>
+          <div>
+            <div class="dp-ab-chg ${chgCls}">${chgTxt}</div>
+            ${it.sub_tag ? `<div class="dp-ab-subnote">${dpEsc(it.sub_tag)}</div>` : ''}
+          </div>
+          <div>
+            <div class="dp-ab-trig">${reqTxt}</div>
+            <div class="dp-ab-px">${dpEsc(pxTxt)}</div>
+          </div>
+          <div>
+            <div class="dp-ab-space">${spTxt}</div>
+            <div class="dp-ab-rule">${dpEsc(it.rule_short || '')}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function dpAbnormalHtml(dp) {
+      const ab = dp && dp.abnormal;
+      if (!ab || !ab.available) {
+        return `<div class="dp-sec"><div class="dp-empty">${dpEsc((ab && ab.note) || '开盘啦异动提醒数据暂不可用')}</div></div>`;
+      }
+      const kw = dpSearchQuery || '';
+      const hit = (x) => !kw || `${x.name || ''} ${x.code || ''} ${x.tag || ''} ${x.rule || ''}`.toLowerCase().includes(kw);
+
+      const tomorrow = (ab.tomorrow_triggers || []).filter(hit);
+      const today = (ab.today_triggers || []).filter(hit);
+      const allRecent = (ab.recent_abnormal || []).filter(hit);
+      const hotList = (ab.hot_deviation || []).filter(hit);
+      const zdjkList = (ab.zdjk_list || []).filter(x => !kw || JSON.stringify(x).toLowerCase().includes(kw));
+      const wxhjList = (ab.wxhj_list || []).filter(x => !kw || JSON.stringify(x).toLowerCase().includes(kw));
+      const monItems = [...tomorrow, ...today, ...allRecent].filter(x => x.is_zdjk);
+
+      const subTabs = [
+        { k: 'severe', t: '严重异动' },
+        { k: 'hot', t: '热门股偏离值' },
+        { k: 'zdjk', t: '重点监控' },
+      ];
+
+      let contentHtml = '';
+      if (dpAbSubTab === 'severe') {
+        const tmRows = tomorrow.length
+          ? tomorrow.map(it => dpAbRowHtml(it, true)).join('')
+          : '<div class="dp-empty" style="padding:14px 0;">明日暂无涨停即触发严重异动标的</div>';
+        const tdRows = today.length
+          ? today.map(it => dpAbRowHtml(it, false)).join('')
+          : '<div class="dp-empty" style="padding:14px 0;">今日暂无触发严重异动候选标的</div>';
+
+        const trigCnt = allRecent.filter(x => x.category === 'triggered').length;
+        const suspCnt = allRecent.filter(x => x.category === 'suspended').length;
+        const filteredRecent = dpAbRecentFilter === 'all'
+          ? allRecent
+          : allRecent.filter(x => x.category === dpAbRecentFilter);
+
+        const recentRows = filteredRecent.length
+          ? filteredRecent.map(it => `
+            <div class="dp-li">
+              <div class="dp-li-h">
+                <span class="dp-li-t">${dpEsc(it.name)} <span class="dp-ab-code">${dpEsc(it.code)}</span></span>
+                <span class="dp-badge ${it.is_suspended ? 'b-new' : ''}">${it.is_suspended ? '被停牌' : '已触发'}</span>
+              </div>
+              <div class="dp-li-b">${dpEsc(it.rule || '')}</div>
+              ${it.status_text ? `<div class="dp-li-r" style="color:#E60012;font-weight:600;">${dpEsc(it.status_text)}</div>` : ''}
+            </div>
+          `).join('')
+          : '<div class="dp-empty" style="padding:14px 0;">当前筛选下暂无近期严重异动 / 停牌核查个股</div>';
+
+        contentHtml = `
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>明日涨幅至涨停，能触发严重异动的个股</span></div>
+              <span class="dp-li-m">${tomorrow.length} 只</span>
+            </div>
+            <div class="dp-ab-th">
+              <div>股票名称</div><div>次日涨幅</div><div>触发异动涨幅<br/>股票价格</div><div>次日触发异动<br/>偏离值空间</div>
+            </div>
+            ${tmRows}
+          </div>
+
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>今日涨幅至涨停，能触发严重异动的个股</span></div>
+              <span class="dp-li-m">${today.length} 只</span>
+            </div>
+            <div class="dp-ab-th">
+              <div>股票名称</div><div>涨幅</div><div>触发异动涨幅<br/>股票价格</div><div>当日触发异动<br/>偏离值空间</div>
+            </div>
+            ${tdRows}
+          </div>
+
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>近期严重异动</span></div>
+              <span class="dp-li-m">${allRecent.length} 只</span>
+            </div>
+            <div class="dp-ab-filters">
+              <button class="dp-ab-fbtn ${dpAbRecentFilter === 'all' ? 'on' : ''}" onclick="dpPickAbRecentFilter('all')">全部 (${allRecent.length})</button>
+              <button class="dp-ab-fbtn ${dpAbRecentFilter === 'triggered' ? 'on' : ''}" onclick="dpPickAbRecentFilter('triggered')">触发严重异动 (${trigCnt})</button>
+              <button class="dp-ab-fbtn ${dpAbRecentFilter === 'suspended' ? 'on' : ''}" onclick="dpPickAbRecentFilter('suspended')">被停牌 (${suspCnt})</button>
+            </div>
+            <div class="dp-list">${recentRows}</div>
+          </div>
+        `;
+      } else if (dpAbSubTab === 'hot') {
+        const hotRows = hotList.length
+          ? hotList.map(it => {
+            const chgCls = (it.change_pct === null || Number(it.change_pct) === 0) ? '' : (Number(it.change_pct) > 0 ? 'dp-up-t' : 'dp-down-t');
+            return `
+              <div class="dp-ab-tr">
+                <div>
+                  <div class="dp-ab-name">${dpEsc(it.name)}</div>
+                  <div class="dp-ab-sub"><span class="dp-ab-code">${dpEsc(it.code)}</span>${it.tag ? `<span class="dp-ab-tag">${dpEsc(it.tag)}</span>` : ''}</div>
+                </div>
+                <div><div class="dp-ab-chg ${chgCls}">${it.state_mark === 1 ? '明日推演' : dpAbFmtPct(it.change_pct, false)}</div></div>
+                <div>
+                  <div class="dp-ab-trig">${dpAbFmtPct(it.deviation_pct, false)}</div>
+                  <div class="dp-ab-px">${it.window_days ? `${it.window_days}日累计偏离` : '—'}</div>
+                </div>
+                <div>
+                  <div class="dp-ab-space">${dpAbFmtPct(it.space_pct, false)}</div>
+                  <div class="dp-ab-rule">${dpEsc(it.rule_short || '')}</div>
+                </div>
+              </div>
+            `;
+          }).join('')
+          : '<div class="dp-empty">暂无热门股偏离值监控标的</div>';
+        contentHtml = `
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>高偏离值预警排序（按区间偏离度降序）</span></div>
+              <span class="dp-li-m">${hotList.length} 条</span>
+            </div>
+            <div class="dp-ab-th">
+              <div>股票名称</div><div>当日状态</div><div>累计偏离值</div><div>触发空间 / 规则</div>
+            </div>
+            ${hotRows}
+          </div>
+        `;
+      } else {
+        const zdjkRows = zdjkList.length
+          ? zdjkList.map(z => `
+            <div class="dp-li">
+              <div class="dp-li-h">
+                <span class="dp-li-t">${dpEsc(z.StockName || z.name || '')} <span class="dp-ab-code">${dpEsc(z.StockID || z.code || '')}</span></span>
+                <span class="dp-badge b-new">重点监控</span>
+              </div>
+              <div class="dp-li-b">${dpEsc(z.Reason || z.Desc || z.Status || JSON.stringify(z))}</div>
+            </div>
+          `).join('')
+          : '<div class="dp-empty" style="padding:14px 0;">开盘啦 ZDJKList 当日暂无官方重点监控新名单</div>';
+        const sameDirRows = monItems.length
+          ? monItems.map(it => `
+            <div class="dp-li">
+              <div class="dp-li-h">
+                <span class="dp-li-t">${dpEsc(it.name)} <span class="dp-ab-code">${dpEsc(it.code)}</span></span>
+                <span class="dp-ab-tag is-mon">同向/重点提示</span>
+              </div>
+              <div class="dp-li-b">${dpEsc(it.rule || '')}${it.trigger_text ? ' · ' + dpEsc(it.trigger_text) : ''}</div>
+            </div>
+          `).join('')
+          : '';
+        const wxhjRows = wxhjList.length
+          ? wxhjList.map(w => `<div class="dp-li"><div class="dp-li-b">${dpEsc(typeof w === 'string' ? w : JSON.stringify(w))}</div></div>`).join('')
+          : '<div class="dp-empty" style="padding:10px 0;">暂无新增问询函件</div>';
+        contentHtml = `
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>交易所重点监控与同向异动提示</span></div>
+              <span class="dp-li-m">预警 ${ab.many_abnormal_count || 0} 只</span>
+            </div>
+            <div class="dp-list">${zdjkRows}${sameDirRows}</div>
+          </div>
+          <div class="dp-sec">
+            <div class="dp-ab-sec-h">
+              <div class="dp-ab-sec-l"><span class="dp-ab-bar"></span><span>问询与监管函件 (WXHJList)</span></div>
+              <span class="dp-li-m">${wxhjList.length} 条</span>
+            </div>
+            <div class="dp-list">${wxhjRows}</div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="dp-ab-meta">
+          <span>数据日 · <b>${dpEsc(ab.date || '最新')}</b></span>
+          <span>开盘红预警监控 <b>${ab.many_abnormal_count || 0}</b> 只</span>
+        </div>
+        <div class="dp-ab-subtabs">
+          ${subTabs.map(t => `
+            <button class="dp-ab-subtab ${dpAbSubTab === t.k ? 'on' : ''}" onclick="dpPickAbSubTab('${t.k}')">${t.t}</button>
+          `).join('')}
+        </div>
+        ${contentHtml}
+      `;
+    }
+
     // ================= 后台静默 OTA 热更新引擎 (严格对比时间戳，绝不向旧版回退) =================
-    const APP_UI_BUILD = '1.2.ceffaea526';
-    const APP_UI_UPDATED_AT = '2026-12-02 00:16:09';
+    const APP_UI_BUILD = '1.2.f29ec024a4';
+    const APP_UI_UPDATED_AT = '2026-12-02 01:01:12';
     let _otaChecking = false;
 
     async function checkCloudOTAUpdate(silent = true) {

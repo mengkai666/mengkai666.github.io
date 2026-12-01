@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-02 00:16:09",
+    "updated_at": "2026-12-02 01:01:12",
     "date": "2026-12-02",
     "report_date": "2026-12-01",
     "target_date": "2026-12-02",
@@ -37,7 +37,8 @@
       "anchor": "",
       "trading_days": "财联社(8.5.4)",
       "extra": "财联社(8.5.4)",
-      "us_mapping": "腾讯美股+财联社电报"
+      "us_mapping": "腾讯美股+财联社电报",
+      "abnormal": "开盘啦(6.1.6)"
     },
     "dingpan_degraded": false
   },
@@ -1338,7 +1339,7 @@
               "id": 2548989,
               "title": "市场延续放量反弹，国产算力链领涨，机器人迎政策变量",
               "img": "https://image.cls.cn/images/20261201/9987yu7zm3_2500x1500.jpg",
-              "read_count": "545536",
+              "read_count": "547300",
               "time": 1796088018
             }
           }
@@ -16129,6 +16130,10 @@
       {
         "key": "zt_bao",
         "label": "涨停宝"
+      },
+      {
+        "key": "abnormal",
+        "label": "异动提醒"
       }
     ],
     "active_tab": "market",
@@ -17715,6 +17720,530 @@
         "plate_name": null
       }
     ],
+    "abnormal": {
+      "available": true,
+      "date": "2026-12-01",
+      "time": 1796144485,
+      "many_abnormal_count": 23,
+      "tomorrow_triggers": [
+        {
+          "code": "002579",
+          "symbol": "sz002579",
+          "name": "中京电子",
+          "tag": "消费电子",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 8.12,
+          "trigger_price": 22.38,
+          "space_pct": 8.12,
+          "deviation_pct": 84.88,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "涨幅达到8.12%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301316",
+          "symbol": "sz301316",
+          "name": "慧博云通",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 8.81,
+          "trigger_price": 55.83,
+          "space_pct": 8.81,
+          "deviation_pct": 82.87,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "涨幅达到8.81%将触发严重异动",
+          "abnormal_start_date": "",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301313",
+          "symbol": "sz301313",
+          "name": "凡拓数创",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 15.29,
+          "trigger_price": 101.87,
+          "space_pct": 15.29,
+          "deviation_pct": 72.59,
+          "window_days": 9,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "涨幅达到15.29%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "300949",
+          "symbol": "sz300949",
+          "name": "奥雅股份",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 18.19,
+          "trigger_price": 71.81,
+          "space_pct": 18.19,
+          "deviation_pct": 155.22,
+          "window_days": 30,
+          "rule": "连续30个交易日内涨幅偏离值累计达到 200%",
+          "rule_short": "30日200%",
+          "trigger_text": "涨幅达到18.19%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        }
+      ],
+      "today_triggers": [
+        {
+          "code": "605255",
+          "symbol": "sh605255",
+          "name": "天普股份",
+          "tag": "重点监控",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": 4.3,
+          "required_change_pct": 9.37,
+          "trigger_price": 74.46,
+          "space_pct": 5.07,
+          "deviation_pct": 14.21,
+          "window_days": 3,
+          "rule": "复牌后10个交易日内再度出现同向异动",
+          "rule_short": "复牌10日同向",
+          "trigger_text": "收盘涨幅达到9.37%将触发异常波动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到异常波动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": true
+        },
+        {
+          "code": "002579",
+          "symbol": "sz002579",
+          "name": "中京电子",
+          "tag": "消费电子",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -3.27,
+          "required_change_pct": 2.9,
+          "trigger_price": 22.02,
+          "space_pct": 6.17,
+          "deviation_pct": 87.97,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到2.9%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "603324",
+          "symbol": "sh603324",
+          "name": "盛剑科技",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": 3.14,
+          "required_change_pct": 9.99,
+          "trigger_price": 42.04,
+          "space_pct": 6.85,
+          "deviation_pct": 87.42,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到9.99%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "300949",
+          "symbol": "sz300949",
+          "name": "奥雅股份",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -1.84,
+          "required_change_pct": 5.67,
+          "trigger_price": 65.41,
+          "space_pct": 7.51,
+          "deviation_pct": 179.4,
+          "window_days": 30,
+          "rule": "连续30个交易日内涨幅偏离值累计达到 200%",
+          "rule_short": "30日200%",
+          "trigger_text": "收盘涨幅达到5.67%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301313",
+          "symbol": "sz301313",
+          "name": "凡拓数创",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -8.06,
+          "required_change_pct": 5.99,
+          "trigger_price": 101.87,
+          "space_pct": 14.05,
+          "deviation_pct": 72.59,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到5.99%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "123273",
+          "symbol": "sz123273",
+          "name": "三江转债",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -0.45,
+          "required_change_pct": 17.23,
+          "trigger_price": 600.235,
+          "space_pct": 17.68,
+          "deviation_pct": 69.64,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到17.23%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "603960",
+          "symbol": "sh603960",
+          "name": "克来机电",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -9.99,
+          "required_change_pct": 8.63,
+          "trigger_price": 25.67,
+          "space_pct": 18.62,
+          "deviation_pct": 65.36,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到8.63%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "002771",
+          "symbol": "sz002771",
+          "name": "真视通",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -9.98,
+          "required_change_pct": 9.89,
+          "trigger_price": 24.0,
+          "space_pct": 19.87,
+          "deviation_pct": 63.55,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到9.89%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        }
+      ],
+      "recent_abnormal": [
+        {
+          "code": "603030",
+          "symbol": "sh603030",
+          "name": "全筑股份",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": null,
+          "required_change_pct": 0.0,
+          "trigger_price": null,
+          "space_pct": null,
+          "deviation_pct": null,
+          "window_days": 0,
+          "rule": "股票交易异常波动暨停牌核查",
+          "rule_short": "停牌核查",
+          "trigger_text": "",
+          "abnormal_start_date": "2026-12-04",
+          "status_text": "已停牌（预计复牌日期：2026-12-04）",
+          "is_suspended": true,
+          "is_triggered": false,
+          "is_zdjk": false,
+          "category": "suspended"
+        }
+      ],
+      "hot_deviation": [
+        {
+          "code": "300949",
+          "symbol": "sz300949",
+          "name": "奥雅股份",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -1.84,
+          "required_change_pct": 5.67,
+          "trigger_price": 65.41,
+          "space_pct": 7.51,
+          "deviation_pct": 179.4,
+          "window_days": 30,
+          "rule": "连续30个交易日内涨幅偏离值累计达到 200%",
+          "rule_short": "30日200%",
+          "trigger_text": "收盘涨幅达到5.67%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "002579",
+          "symbol": "sz002579",
+          "name": "中京电子",
+          "tag": "消费电子",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -3.27,
+          "required_change_pct": 2.9,
+          "trigger_price": 22.02,
+          "space_pct": 6.17,
+          "deviation_pct": 87.97,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到2.9%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "603324",
+          "symbol": "sh603324",
+          "name": "盛剑科技",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": 3.14,
+          "required_change_pct": 9.99,
+          "trigger_price": 42.04,
+          "space_pct": 6.85,
+          "deviation_pct": 87.42,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到9.99%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301316",
+          "symbol": "sz301316",
+          "name": "慧博云通",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 8.81,
+          "trigger_price": 55.83,
+          "space_pct": 8.81,
+          "deviation_pct": 82.87,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "涨幅达到8.81%将触发严重异动",
+          "abnormal_start_date": "",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301313",
+          "symbol": "sz301313",
+          "name": "凡拓数创",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 1,
+          "change_pct": 0.0,
+          "required_change_pct": 15.29,
+          "trigger_price": 101.87,
+          "space_pct": 15.29,
+          "deviation_pct": 72.59,
+          "window_days": 9,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "涨幅达到15.29%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "301313",
+          "symbol": "sz301313",
+          "name": "凡拓数创",
+          "tag": "AI应用",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -8.06,
+          "required_change_pct": 5.99,
+          "trigger_price": 101.87,
+          "space_pct": 14.05,
+          "deviation_pct": 72.59,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到5.99%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "123273",
+          "symbol": "sz123273",
+          "name": "三江转债",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -0.45,
+          "required_change_pct": 17.23,
+          "trigger_price": 600.235,
+          "space_pct": 17.68,
+          "deviation_pct": 69.64,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到17.23%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "603960",
+          "symbol": "sh603960",
+          "name": "克来机电",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -9.99,
+          "required_change_pct": 8.63,
+          "trigger_price": 25.67,
+          "space_pct": 18.62,
+          "deviation_pct": 65.36,
+          "window_days": 8,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到8.63%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "002771",
+          "symbol": "sz002771",
+          "name": "真视通",
+          "tag": "",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": -9.98,
+          "required_change_pct": 9.89,
+          "trigger_price": 24.0,
+          "space_pct": 19.87,
+          "deviation_pct": 63.55,
+          "window_days": 10,
+          "rule": "连续10个交易日内涨幅偏离值累计达到 100%",
+          "rule_short": "10日100%",
+          "trigger_text": "收盘涨幅达到9.89%将触发严重异动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到严重异动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": false
+        },
+        {
+          "code": "605255",
+          "symbol": "sh605255",
+          "name": "天普股份",
+          "tag": "重点监控",
+          "sub_tag": "",
+          "state_mark": 0,
+          "change_pct": 4.3,
+          "required_change_pct": 9.37,
+          "trigger_price": 74.46,
+          "space_pct": 5.07,
+          "deviation_pct": 14.21,
+          "window_days": 3,
+          "rule": "复牌后10个交易日内再度出现同向异动",
+          "rule_short": "复牌10日同向",
+          "trigger_text": "收盘涨幅达到9.37%将触发异常波动",
+          "abnormal_start_date": "0000-00-00",
+          "status_text": "未达到异常波动条件",
+          "is_suspended": false,
+          "is_triggered": false,
+          "is_zdjk": true
+        }
+      ],
+      "zdjk_list": [],
+      "wxhj_list": [],
+      "note": ""
+    },
     "bse_total": 357,
     "bse_banner": [
       {
@@ -17726,6 +18255,136 @@
     ],
     "live": [
       {
+        "id": 2550127,
+        "title": "费城半导体指数涨4%",
+        "brief": "【费城半导体指数涨4%】财联社12月2日电，费城半导体指数涨4%，报9816.76点。",
+        "content": "【费城半导体指数涨4%】财联社12月2日电，费城半导体指数涨4%，报9816.76点。台积电股价上涨3.02%，博通股价上涨5.47%，美光科技股价上涨4.21%，超威半导体股价上涨7.88%，阿斯麦股价上涨0.54%，英特尔股价上涨5.2%。",
+        "time": 1796143997,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 6204,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550126,
+        "title": "本田汽车11月汽车销量同比增长3.1%",
+        "brief": "【本田汽车11月汽车销量同比增长3.1%】财联社12月2日电，本田汽车11月汽车销量同比增长3.1%，达到106,006辆。其中，电动化车型销量为28,920辆。",
+        "content": "【本田汽车11月汽车销量同比增长3.1%】财联社12月2日电，本田汽车11月汽车销量同比增长3.1%，达到106,006辆。其中，电动化车型销量为28,920辆。",
+        "time": 1796143940,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 6749,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550125,
+        "title": "财联社12月2日电，美元/日元日内涨幅达0.5%，报160.43，创7月份以来新高。",
+        "brief": "财联社12月2日电，美元/日元日内涨幅达0.5%，报160.43，创7月份以来新高。",
+        "content": "财联社12月2日电，美元/日元日内涨幅达0.5%，报160.43，创7月份以来新高。",
+        "time": 1796143785,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 9711,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550123,
+        "title": "AMD与Waymo今日宣布建立多年战略合作伙伴关系",
+        "brief": "【AMD与Waymo今日宣布建立多年战略合作伙伴关系】财联社12月2日电，AMD与Waymo今日宣布建立多年战略合作伙伴关系，以支持Waymo的自动驾驶计算平台。",
+        "content": "【AMD与Waymo今日宣布建立多年战略合作伙伴关系】财联社12月2日电，AMD与Waymo今日宣布建立多年战略合作伙伴关系，以支持Waymo的自动驾驶计算平台。",
+        "time": 1796143391,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 14202,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550122,
+        "title": "财联社12月2日电，特朗普谈干预英伟达事件时称，“我们阻止了一场市场崩盘”。",
+        "brief": "财联社12月2日电，特朗普谈干预英伟达事件时称“我们阻止了一场市场崩盘”。",
+        "content": "财联社12月2日电，特朗普谈干预英伟达事件时称，“我们阻止了一场市场崩盘”。",
+        "time": 1796143178,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 11669,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550121,
+        "title": "财联社12月2日电，美国总统特朗普称，与黄仁勋讨论了即将推出的芯片。",
+        "brief": "财联社12月2日电，美国总统特朗普称，与黄仁勋讨论了即将推出的芯片。",
+        "content": "财联社12月2日电，美国总统特朗普称，与黄仁勋讨论了即将推出的芯片。",
+        "time": 1796143089,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 9733,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550120,
+        "title": "OpenAI：公司与亚马逊AWS扩大合作伙伴关系",
+        "brief": "【OpenAI：公司与亚马逊AWS扩大合作伙伴关系】财联社12月2日电，OpenAI称，公司与亚马逊AWS扩大合作伙伴关系。",
+        "content": "【OpenAI：公司与亚马逊AWS扩大合作伙伴关系】财联社12月2日电，OpenAI称，公司与亚马逊AWS扩大合作伙伴关系。将在AWS云服务积分（AWS Credits）方面提供最高2500万美元的资助，面向关键服务行业中符合条件的AWS客户。符合条件的AWS客户现在可以通过Daybreak Red访问GPT-6 Cyber，以及通过Daybreak Blue访问GPT-6 Sol和GPT-6 Luna。",
+        "time": 1796142889,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 15501,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550118,
+        "title": "财联社12月2日电，恐慌指数VIX触及一周低点，最新下跌2.08点，报19.88。",
+        "brief": "财联社12月2日电，恐慌指数VIX触及一周低点，最新下跌2.08点，报19.88。",
+        "content": "财联社12月2日电，恐慌指数VIX触及一周低点，最新下跌2.08点，报19.88。",
+        "time": 1796142601,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 14751,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550117,
+        "title": "财联社12月2日电，特朗普表示，希望伊朗战争能够长期结束，而非短期结束。",
+        "brief": "财联社12月2日电，特朗普表示，希望伊朗战争能够长期结束，而非短期结束。",
+        "content": "财联社12月2日电，特朗普表示，希望伊朗战争能够长期结束，而非短期结束。",
+        "time": 1796142534,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 19587,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2550116,
+        "title": "伊朗议长：美军解除封锁是霍尔木兹海峡开放前提",
+        "brief": "【伊朗议长：美军解除封锁是霍尔木兹海峡开放前提】财联社12月2日电，伊朗议会议长卡利巴夫12月1日说，如果美国不接受伊朗提出的条件、不解除对伊朗的海上封锁，伊朗将不会开放霍尔木兹海峡。",
+        "content": "【伊朗议长：美军解除封锁是霍尔木兹海峡开放前提】财联社12月2日电，伊朗议会议长卡利巴夫12月1日说，如果美国不接受伊朗提出的条件、不解除对伊朗的海上封锁，伊朗将不会开放霍尔木兹海峡。",
+        "time": 1796141932,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 20415,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2550115,
         "title": "财联社12月2日电，特朗普称今天将签署一项重大贸易协议。",
         "brief": "财联社12月2日电，特朗普称今天将签署一项重大贸易协议。",
@@ -17733,7 +18392,7 @@
         "time": 1796141752,
         "level": "C",
         "is_red": false,
-        "reading_num": 6509,
+        "reading_num": 23040,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17746,7 +18405,7 @@
         "time": 1796141319,
         "level": "C",
         "is_red": false,
-        "reading_num": 7050,
+        "reading_num": 25308,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17759,7 +18418,7 @@
         "time": 1796141249,
         "level": "C",
         "is_red": false,
-        "reading_num": 8290,
+        "reading_num": 26252,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17772,7 +18431,7 @@
         "time": 1796141119,
         "level": "C",
         "is_red": false,
-        "reading_num": 11294,
+        "reading_num": 28451,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17785,7 +18444,7 @@
         "time": 1796140602,
         "level": "B",
         "is_red": true,
-        "reading_num": 501294,
+        "reading_num": 516989,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17798,7 +18457,7 @@
         "time": 1796140418,
         "level": "C",
         "is_red": false,
-        "reading_num": 477956,
+        "reading_num": 493190,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17811,7 +18470,7 @@
         "time": 1796140147,
         "level": "C",
         "is_red": false,
-        "reading_num": 503599,
+        "reading_num": 519763,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17824,7 +18483,7 @@
         "time": 1796139834,
         "level": "C",
         "is_red": false,
-        "reading_num": 497293,
+        "reading_num": 513198,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17837,7 +18496,7 @@
         "time": 1796139488,
         "level": "C",
         "is_red": false,
-        "reading_num": 494672,
+        "reading_num": 510352,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17850,7 +18509,7 @@
         "time": 1796139301,
         "level": "C",
         "is_red": false,
-        "reading_num": 463695,
+        "reading_num": 478255,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17863,7 +18522,7 @@
         "time": 1796139070,
         "level": "C",
         "is_red": false,
-        "reading_num": 507911,
+        "reading_num": 523803,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17876,7 +18535,7 @@
         "time": 1796138929,
         "level": "C",
         "is_red": false,
-        "reading_num": 464690,
+        "reading_num": 479468,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17889,7 +18548,7 @@
         "time": 1796138448,
         "level": "C",
         "is_red": false,
-        "reading_num": 460811,
+        "reading_num": 475244,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17902,7 +18561,7 @@
         "time": 1796138002,
         "level": "C",
         "is_red": false,
-        "reading_num": 513019,
+        "reading_num": 529020,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17915,7 +18574,7 @@
         "time": 1796137937,
         "level": "C",
         "is_red": false,
-        "reading_num": 479352,
+        "reading_num": 494201,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17928,7 +18587,7 @@
         "time": 1796137920,
         "level": "C",
         "is_red": false,
-        "reading_num": 470837,
+        "reading_num": 484923,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17941,7 +18600,7 @@
         "time": 1796137739,
         "level": "B",
         "is_red": true,
-        "reading_num": 473909,
+        "reading_num": 488461,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17954,7 +18613,7 @@
         "time": 1796137531,
         "level": "C",
         "is_red": false,
-        "reading_num": 478468,
+        "reading_num": 493153,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17967,7 +18626,7 @@
         "time": 1796137442,
         "level": "C",
         "is_red": false,
-        "reading_num": 499323,
+        "reading_num": 514931,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17980,7 +18639,7 @@
         "time": 1796137317,
         "level": "C",
         "is_red": false,
-        "reading_num": 477354,
+        "reading_num": 491949,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -17993,7 +18652,7 @@
         "time": 1796137266,
         "level": "C",
         "is_red": false,
-        "reading_num": 471059,
+        "reading_num": 485675,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18006,7 +18665,7 @@
         "time": 1796137229,
         "level": "C",
         "is_red": false,
-        "reading_num": 494868,
+        "reading_num": 509795,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18019,7 +18678,7 @@
         "time": 1796137070,
         "level": "C",
         "is_red": false,
-        "reading_num": 496502,
+        "reading_num": 511829,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18032,7 +18691,7 @@
         "time": 1796137003,
         "level": "C",
         "is_red": false,
-        "reading_num": 488761,
+        "reading_num": 503813,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18045,7 +18704,7 @@
         "time": 1796136988,
         "level": "C",
         "is_red": false,
-        "reading_num": 495904,
+        "reading_num": 511198,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18058,7 +18717,7 @@
         "time": 1796136746,
         "level": "C",
         "is_red": false,
-        "reading_num": 489200,
+        "reading_num": 504311,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18071,7 +18730,7 @@
         "time": 1796136599,
         "level": "C",
         "is_red": false,
-        "reading_num": 481324,
+        "reading_num": 496039,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18084,7 +18743,7 @@
         "time": 1796136322,
         "level": "C",
         "is_red": false,
-        "reading_num": 490522,
+        "reading_num": 505469,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18097,7 +18756,7 @@
         "time": 1796136266,
         "level": "C",
         "is_red": false,
-        "reading_num": 521506,
+        "reading_num": 537249,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18110,72 +18769,7 @@
         "time": 1796135983,
         "level": "C",
         "is_red": false,
-        "reading_num": 496807,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550059,
-        "title": "联邦快递将购买16架波音777货机 计划2032年前退役全部MD-11机队",
-        "brief": "【联邦快递将购买16架波音777货机 计划2032年前退役全部MD-11机队】财联社12月1日电，联邦快递（FedEx）计划购买16架波音777货机，以替换现有MD-11机队。其中，8架为777-8F型货机，预计于2032年至2034年间交付。联邦快递计划在2032年前退役全部MD-11飞机。此外，公司喷气式飞机机队规模较2022财年已缩减8%。",
-        "content": "【联邦快递将购买16架波音777货机 计划2032年前退役全部MD-11机队】财联社12月1日电，联邦快递（FedEx）计划购买16架波音777货机，以替换现有MD-11机队。其中，8架为777-8F型货机，预计于2032年至2034年间交付。联邦快递计划在2032年前退役全部MD-11飞机。此外，公司喷气式飞机机队规模较2022财年已缩减8%。",
-        "time": 1796135953,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 513840,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550058,
-        "title": "财联社12月1日电，闪迪日内跌幅扩大至3.7%。",
-        "brief": "财联社12月1日电，闪迪日内跌幅扩大至3.7%。",
-        "content": "财联社12月1日电，闪迪日内跌幅扩大至3.7%。",
-        "time": 1796135835,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 520148,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550057,
-        "title": "财联社12月1日电，数据中心运营商Hut 8股价上涨11.4%，此前公司与一家前沿人工智能模型开发商签署价值72亿美元的租赁协议。",
-        "brief": "财联社12月1日电，数据中心运营商Hut 8股价上涨11.4%，此前公司与一家前沿人工智能模型开发商签署价值72亿美元的租赁协议。",
-        "content": "财联社12月1日电，数据中心运营商Hut 8股价上涨11.4%，此前公司与一家前沿人工智能模型开发商签署价值72亿美元的租赁协议。",
-        "time": 1796135738,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 501931,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2549521,
-        "title": "【金牌纪要库】SpaceX拟部署4.3GW燃料电池以支撑AI训练，SOFC逐步从AI数据中心是过渡性电源升级为主电源，订单能见度支撑交付确定性持续抬升",
-        "brief": "①SpaceX拟部署4.3GW燃料电池以支撑AI训练，SOFC逐步从AI数据中心是过渡性电源升级为主电源，订单能见度支撑交付确定性持续抬升；②国内系统厂商进入良率验证与订单兑现的关键窗口，头部厂商已集齐技术许可、产能规划、在手订单与出口通道，2027年起小批量交付启动；③降本红利沿供应链向国产环节集中，耗材与技术绑定环节利润留存能力最强，隔膜、连接体、磁性元件等核心零部件国产份额领先且卡位深厚。",
-        "content": "①SpaceX拟部署4.3GW燃料电池以支撑AI训练，SOFC逐步从AI数据中心是过渡性电源升级为主电源，订单能见度支撑交付确定性持续抬升；②国内系统厂商进入良率验证与订单兑现的关键窗口，头部厂商已集齐技术许可、产能规划、在手订单与出口通道，2027年起小批量交付启动；③降本红利沿供应链向国产环节集中，耗材与技术绑定环节利润留存能力最强，隔膜、连接体、磁性元件等核心零部件国产份额领先且卡位深厚。",
-        "time": 1796135712,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 0,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550054,
-        "title": "财联社12月1日电，费城半导体指数盘初涨2%，报9630点。",
-        "brief": "财联社12月1日电，费城半导体指数盘初涨2%，报9630点。",
-        "content": "财联社12月1日电，费城半导体指数盘初涨2%，报9630点。",
-        "time": 1796135583,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 489290,
+        "reading_num": 511841,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18188,59 +18782,7 @@
         "time": 1796135458,
         "level": "B",
         "is_red": true,
-        "reading_num": 517979,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550052,
-        "title": "财联社12月1日电，巴拉圭宣布进一步下调柴油价格，每升下调300瓜拉尼。",
-        "brief": "财联社12月1日电，巴拉圭宣布进一步下调柴油价格，每升下调300瓜拉尼。",
-        "content": "财联社12月1日电，巴拉圭宣布进一步下调柴油价格，每升下调300瓜拉尼。",
-        "time": 1796135299,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 515438,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550051,
-        "title": "马斯克称SpaceX与英伟达联合开发太空超级计算平台 性能将显著高于标准Vera Rubin机架",
-        "brief": "【马斯克称SpaceX与英伟达联合开发太空超级计算平台 性能将显著高于标准Vera Rubin机架】财联社12月1日电，马斯克在社交平台发文称，SpaceX与英伟达正合作为大规模太空计算奠定基础，并表示双方联合开发的计算平台性能将显著高于标准Vera Rubin机架，但暂未透露具体高出多少。SpaceX旗下SpaceX Super Intelligence此前表示，太空将是部署计算能力最具经济吸引力的场所之一。马斯克还称，与太空相比，地球非常渺小。",
-        "content": "【马斯克称SpaceX与英伟达联合开发太空超级计算平台 性能将显著高于标准Vera Rubin机架】财联社12月1日电，马斯克在社交平台发文称，SpaceX与英伟达正合作为大规模太空计算奠定基础，并表示双方联合开发的计算平台性能将显著高于标准Vera Rubin机架，但暂未透露具体高出多少。SpaceX旗下SpaceX Super Intelligence此前表示，太空将是部署计算能力最具经济吸引力的场所之一。马斯克还称，与太空相比，地球非常渺小。",
-        "time": 1796135172,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 496011,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550036,
-        "title": "【电报解读】最新估值超600亿元！智元完成新一轮数十亿元融资，机构看好人形机器人是物理AI的重要落地场景，产业化已处1—10的早期放量阶段，这家公司间接持股智元机器人，并已为其提供精密零部件",
-        "brief": "最新估值超600亿元！智元完成新一轮数十亿元融资，机构看好人形机器人是物理AI的重要落地场景，产业化已处1—10的早期放量阶段，这家公司间接持股智元机器人，并已为其提供精密零部件，另一家已与智元等下游客户进行合作和适配测试。",
-        "content": "最新估值超600亿元！智元完成新一轮数十亿元融资，机构看好人形机器人是物理AI的重要落地场景，产业化已处1—10的早期放量阶段，这家公司间接持股智元机器人，并已为其提供精密零部件，另一家已与智元等下游客户进行合作和适配测试。",
-        "time": 1796134940,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 0,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2550049,
-        "title": "伊拉克称不会允许任何因素阻碍外国石油公司运营 寻求扩大石油生产和出口",
-        "brief": "【伊拉克称不会允许任何因素阻碍外国石油公司运营 寻求扩大石油生产和出口】财联社12月1日电，伊拉克政府表示，不会允许任何因素阻碍外国石油公司的运营，并希望推动石油产量和出口增长。伊拉克周二与国际石油公司举行会议。",
-        "content": "【伊拉克称不会允许任何因素阻碍外国石油公司运营 寻求扩大石油生产和出口】财联社12月1日电，伊拉克政府表示，不会允许任何因素阻碍外国石油公司的运营，并希望推动石油产量和出口增长。伊拉克周二与国际石油公司举行会议。",
-        "time": 1796134766,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 523400,
+        "reading_num": 533663,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18253,7 +18795,7 @@
         "time": 1796133954,
         "level": "B",
         "is_red": true,
-        "reading_num": 488113,
+        "reading_num": 502120,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18266,7 +18808,7 @@
         "time": 1796132779,
         "level": "B",
         "is_red": true,
-        "reading_num": 535466,
+        "reading_num": 550660,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18279,7 +18821,7 @@
         "time": 1796130171,
         "level": "B",
         "is_red": true,
-        "reading_num": 518713,
+        "reading_num": 533330,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18297,7 +18839,7 @@
         "time": 1796130130,
         "level": "B",
         "is_red": true,
-        "reading_num": 529292,
+        "reading_num": 543843,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18310,7 +18852,7 @@
         "time": 1796129553,
         "level": "B",
         "is_red": true,
-        "reading_num": 558473,
+        "reading_num": 573457,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18328,7 +18870,7 @@
         "time": 1796129047,
         "level": "B",
         "is_red": true,
-        "reading_num": 567973,
+        "reading_num": 582474,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18346,7 +18888,7 @@
         "time": 1796128878,
         "level": "B",
         "is_red": true,
-        "reading_num": 570383,
+        "reading_num": 584789,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18364,7 +18906,7 @@
         "time": 1796128584,
         "level": "B",
         "is_red": true,
-        "reading_num": 630257,
+        "reading_num": 645818,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18377,7 +18919,7 @@
         "time": 1796125481,
         "level": "B",
         "is_red": true,
-        "reading_num": 713988,
+        "reading_num": 727774,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18395,7 +18937,7 @@
         "time": 1796125018,
         "level": "B",
         "is_red": true,
-        "reading_num": 766733,
+        "reading_num": 780999,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18408,7 +18950,7 @@
         "time": 1796124768,
         "level": "B",
         "is_red": true,
-        "reading_num": 743011,
+        "reading_num": 757049,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18426,7 +18968,7 @@
         "time": 1796123364,
         "level": "B",
         "is_red": true,
-        "reading_num": 794417,
+        "reading_num": 807505,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18439,7 +18981,7 @@
         "time": 1796121910,
         "level": "B",
         "is_red": true,
-        "reading_num": 885617,
+        "reading_num": 899088,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18457,7 +18999,7 @@
         "time": 1796121525,
         "level": "B",
         "is_red": true,
-        "reading_num": 866541,
+        "reading_num": 879371,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18475,7 +19017,7 @@
         "time": 1796119838,
         "level": "B",
         "is_red": true,
-        "reading_num": 953403,
+        "reading_num": 966266,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18488,7 +19030,7 @@
         "time": 1796119484,
         "level": "B",
         "is_red": true,
-        "reading_num": 994912,
+        "reading_num": 1007610,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18506,7 +19048,7 @@
         "time": 1796119430,
         "level": "B",
         "is_red": true,
-        "reading_num": 1003452,
+        "reading_num": 1016814,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18519,7 +19061,7 @@
         "time": 1796119341,
         "level": "B",
         "is_red": true,
-        "reading_num": 976830,
+        "reading_num": 989569,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18532,7 +19074,7 @@
         "time": 1796119211,
         "level": "B",
         "is_red": true,
-        "reading_num": 993272,
+        "reading_num": 1006275,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18545,7 +19087,7 @@
         "time": 1796118524,
         "level": "B",
         "is_red": true,
-        "reading_num": 1056677,
+        "reading_num": 1069806,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18563,7 +19105,7 @@
         "time": 1796117665,
         "level": "B",
         "is_red": true,
-        "reading_num": 1071437,
+        "reading_num": 1084293,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18576,7 +19118,7 @@
         "time": 1796116885,
         "level": "B",
         "is_red": true,
-        "reading_num": 1038757,
+        "reading_num": 1050671,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18589,7 +19131,7 @@
         "time": 1796116167,
         "level": "B",
         "is_red": true,
-        "reading_num": 1157564,
+        "reading_num": 1170581,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18607,7 +19149,7 @@
         "time": 1796115305,
         "level": "B",
         "is_red": true,
-        "reading_num": 1066388,
+        "reading_num": 1077762,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18625,7 +19167,7 @@
         "time": 1796109721,
         "level": "B",
         "is_red": true,
-        "reading_num": 1354399,
+        "reading_num": 1364132,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18638,7 +19180,7 @@
         "time": 1796109694,
         "level": "B",
         "is_red": true,
-        "reading_num": 1394831,
+        "reading_num": 1405134,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18651,7 +19193,7 @@
         "time": 1796109481,
         "level": "B",
         "is_red": true,
-        "reading_num": 1536742,
+        "reading_num": 1547931,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18681,7 +19223,7 @@
         "time": 1796108582,
         "level": "B",
         "is_red": true,
-        "reading_num": 1543575,
+        "reading_num": 1553741,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18707,7 +19249,7 @@
         "time": 1796108573,
         "level": "B",
         "is_red": true,
-        "reading_num": 1428989,
+        "reading_num": 1438068,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18725,7 +19267,7 @@
         "time": 1796105566,
         "level": "B",
         "is_red": true,
-        "reading_num": 1636559,
+        "reading_num": 1644815,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18738,7 +19280,7 @@
         "time": 1796102779,
         "level": "B",
         "is_red": true,
-        "reading_num": 1941682,
+        "reading_num": 1949730,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18760,7 +19302,7 @@
         "time": 1796097824,
         "level": "B",
         "is_red": true,
-        "reading_num": 2027403,
+        "reading_num": 2034710,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18773,7 +19315,7 @@
         "time": 1796096936,
         "level": "B",
         "is_red": true,
-        "reading_num": 2043365,
+        "reading_num": 2050294,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18803,7 +19345,7 @@
         "time": 1796095899,
         "level": "B",
         "is_red": true,
-        "reading_num": 1967101,
+        "reading_num": 1973447,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18821,7 +19363,7 @@
         "time": 1796092854,
         "level": "B",
         "is_red": true,
-        "reading_num": 2221392,
+        "reading_num": 2227729,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18834,7 +19376,7 @@
         "time": 1796091083,
         "level": "B",
         "is_red": true,
-        "reading_num": 2264348,
+        "reading_num": 2270062,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -18888,7 +19430,7 @@
         "time": 1796090964,
         "level": "B",
         "is_red": true,
-        "reading_num": 2121667,
+        "reading_num": 2127004,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19994,7 +20536,7 @@
                 "id": 2548989,
                 "title": "市场延续放量反弹，国产算力链领涨，机器人迎政策变量",
                 "img": "https://image.cls.cn/images/20261201/9987yu7zm3_2500x1500.jpg",
-                "read_count": "545557",
+                "read_count": "547300",
                 "time": 1796088018
               }
             }
@@ -20007,7 +20549,7 @@
         "interpret": "随着市场开启修复反弹，科技成长赛道风格持续回暖，板块赚钱效应逐步显现；与此同时，红利板块同样具备反复活跃的基础。二者盘面存在明显的资金跷跷板效应，资金分流下相互挤压，但并非简单此消彼长，行情会持续轮动与反复。本质上是存量资金在 “弹性” 与 “确定性” 之间动态再平衡。",
         "index_code": "sh000688",
         "index_name": "科创50  ",
-        "index_change30": "+2.18%",
+        "index_change30": "+2.11%",
         "stacks": [
           {
             "code": "sh688629",
@@ -28058,7 +28600,7 @@
           "code": "sh000001",
           "name": "上证指数",
           "last_px": "3653.22",
-          "change_30": "-2.20%",
+          "change_30": "-1.61%",
           "top3": [
             {
               "code": "sh600410",
@@ -28087,7 +28629,7 @@
           "code": "sz399001",
           "name": "深证成指",
           "last_px": "11001.46",
-          "change_30": "-6.78%",
+          "change_30": "-6.01%",
           "top3": [
             {
               "code": "sz301316",
@@ -28116,7 +28658,7 @@
           "code": "sz399006",
           "name": "创业板指",
           "last_px": "2469.09",
-          "change_30": "-9.86%",
+          "change_30": "-8.37%",
           "top3": [
             {
               "code": "sz300666",
@@ -28145,7 +28687,7 @@
           "code": "sh000688",
           "name": "科创50  ",
           "last_px": "1371.68",
-          "change_30": "+2.18%",
+          "change_30": "+2.11%",
           "top3": [
             {
               "code": "sh688629",
@@ -28174,7 +28716,7 @@
           "code": "sh000300",
           "name": "沪深300 ",
           "last_px": "4082.27",
-          "change_30": "-1.68%",
+          "change_30": "-0.72%",
           "top3": [
             {
               "code": "sh688981",
@@ -28203,7 +28745,7 @@
           "code": "sh000905",
           "name": "中证500 ",
           "last_px": "6496.36",
-          "change_30": "-5.04%",
+          "change_30": "-5.03%",
           "top3": [
             {
               "code": "sh688629",
@@ -59208,7 +59750,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 90,
-          "reading_num": 713988,
+          "reading_num": 727774,
           "stock_list": [
             {
               "code": "sh688246",
@@ -59227,7 +59769,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 535466,
+          "reading_num": 550660,
           "stock_list": [],
           "plate_list": []
         },
@@ -59241,13 +59783,13 @@
           "is_red": true,
           "tag": "外盘美股 · 隔夜催化",
           "score": 67,
-          "reading_num": 517979,
+          "reading_num": 533663,
           "stock_list": [],
           "plate_list": []
         }
       ],
       "red_count": 40,
-      "total_count": 77
+      "total_count": 78
     },
     "live_broadcast": {
       "commentary": {
@@ -59396,110 +59938,110 @@
           "name": "纳斯达克",
           "kind": "index",
           "a_theme": "AI算力/科技成长",
-          "last_px": 24738.23,
-          "chg_pct": 1.06,
-          "chg_str": "+1.06%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 24715.75,
+          "chg_pct": 0.97,
+          "chg_str": "+0.97%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "us.INX",
           "name": "标普500",
           "kind": "index",
           "a_theme": "全球风险偏好",
-          "last_px": 7400.92,
-          "chg_pct": 0.77,
-          "chg_str": "+0.77%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 7396.45,
+          "chg_pct": 0.7,
+          "chg_str": "+0.70%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "us.DJI",
           "name": "道琼斯",
           "kind": "index",
           "a_theme": "传统周期/价值",
-          "last_px": 50980.54,
-          "chg_pct": 0.31,
-          "chg_str": "+0.31%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 50985.39,
+          "chg_pct": 0.32,
+          "chg_str": "+0.32%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usNVDA",
           "name": "英伟达",
           "kind": "stock",
           "a_theme": "GPU/算力芯片/CPO",
-          "last_px": 158.34,
-          "chg_pct": 3.79,
-          "chg_str": "+3.79%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 156.94,
+          "chg_pct": 2.88,
+          "chg_str": "+2.88%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usTSLA",
           "name": "特斯拉",
           "kind": "stock",
           "a_theme": "人形机器人/智能驾驶",
-          "last_px": 422.56,
-          "chg_pct": 2.13,
-          "chg_str": "+2.13%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 424.72,
+          "chg_pct": 2.66,
+          "chg_str": "+2.66%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usMU",
           "name": "美光科技",
           "kind": "stock",
           "a_theme": "存储芯片/HBM",
-          "last_px": 711.46,
-          "chg_pct": 3.04,
-          "chg_str": "+3.04%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 718.32,
+          "chg_pct": 4.03,
+          "chg_str": "+4.03%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usAMD",
           "name": "超威半导体",
           "kind": "stock",
           "a_theme": "AI芯片/服务器",
-          "last_px": 460.03,
-          "chg_pct": 7.54,
-          "chg_str": "+7.54%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 460.25,
+          "chg_pct": 7.59,
+          "chg_str": "+7.59%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usAVGO",
           "name": "博通",
           "kind": "stock",
           "a_theme": "光通信/高速互联/ASIC",
-          "last_px": 343.05,
-          "chg_pct": 5.78,
-          "chg_str": "+5.78%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 342.46,
+          "chg_pct": 5.6,
+          "chg_str": "+5.60%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usTSM",
           "name": "台积电",
           "kind": "stock",
           "a_theme": "晶圆代工/光刻机设备",
-          "last_px": 374.96,
-          "chg_pct": 2.63,
-          "chg_str": "+2.63%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 375.85,
+          "chg_pct": 2.87,
+          "chg_str": "+2.87%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usAAPL",
           "name": "苹果",
           "kind": "stock",
           "a_theme": "消费电子/端侧AI",
-          "last_px": 350.65,
-          "chg_pct": -0.95,
-          "chg_str": "-0.95%",
-          "time": "2026-12-01 11:16:40"
+          "last_px": 350.7,
+          "chg_pct": -0.93,
+          "chg_str": "-0.93%",
+          "time": "2026-12-01 12:01:20"
         },
         {
           "symbol": "usBABA",
           "name": "阿里巴巴",
           "kind": "stock",
           "a_theme": "中概电商/国产AI云",
-          "last_px": 88.12,
-          "chg_pct": 0.1,
-          "chg_str": "+0.10%",
-          "time": "2026-12-01 11:16:38"
+          "last_px": 88.05,
+          "chg_pct": 0.03,
+          "chg_str": "+0.03%",
+          "time": "2026-12-01 12:01:19"
         }
       ],
       "news": [
@@ -59535,9 +60077,9 @@
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "纳斯达克 +1.06%",
-            "英伟达 +3.79%",
-            "博通 +5.78%"
+            "纳斯达克 +0.97%",
+            "英伟达 +2.88%",
+            "博通 +5.60%"
           ],
           "news_headline": "美股纳指高开0.3% 英伟达涨超3% 芯片股普涨",
           "a_sectors": [
@@ -59558,9 +60100,9 @@
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "美光科技 +3.04%",
-            "超威半导体 +7.54%",
-            "台积电 +2.63%"
+            "美光科技 +4.03%",
+            "超威半导体 +7.59%",
+            "台积电 +2.87%"
           ],
           "news_headline": "美股纳指高开0.3% 英伟达涨超3% 芯片股普涨",
           "a_sectors": [
@@ -59578,8 +60120,8 @@
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "特斯拉 +2.13%",
-            "苹果 -0.95%"
+            "特斯拉 +2.66%",
+            "苹果 -0.93%"
           ],
           "news_headline": "美股盘前要闻一览：英伟达及合作伙伴拟在美生产5000亿美元AI基础设施；晶圆级芯片公司Cerebras大涨超20%；SpaceX被踢出“金穹”天基拦截器项目",
           "a_sectors": [
@@ -59598,8 +60140,8 @@
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "道琼斯 +0.31%",
-            "标普500 +0.77%"
+            "道琼斯 +0.32%",
+            "标普500 +0.70%"
           ],
           "news_headline": "摩根资管：美联储加息前 目前美国债券市场“好得不能再好”",
           "a_sectors": [
@@ -59639,13 +60181,14 @@
       "anchor": "",
       "trading_days": "财联社(8.5.4)",
       "extra": "财联社(8.5.4)",
-      "us_mapping": "腾讯美股+财联社电报"
+      "us_mapping": "腾讯美股+财联社电报",
+      "abnormal": "开盘啦(6.1.6)"
     },
     "unavailable": [
       "anchor",
       "commentary"
     ],
     "degraded": false,
-    "generated_at": "2026-12-02 00:16:45"
+    "generated_at": "2026-12-02 01:01:25"
   }
 }
