@@ -1,7 +1,7 @@
 window.__INITIAL_BUNDLE__ = {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-03 23:11:48",
+    "updated_at": "2026-12-03 23:25:49",
     "date": "2026-12-03",
     "report_date": "2026-12-03",
     "target_date": "2026-12-04",
@@ -1351,7 +1351,7 @@ window.__INITIAL_BUNDLE__ = {
               "id": 2551435,
               "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
               "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-              "read_count": "676744",
+              "read_count": "677557",
               "time": 1796260302
             }
           }
@@ -7102,21 +7102,6 @@ window.__INITIAL_BUNDLE__ = {
           "invalidation": "断板长阴跌破今日分时均价线。"
         },
         {
-          "code": "sz002046",
-          "name": "国机精工",
-          "sector": "机器人概念",
-          "limit_streak": 3,
-          "shape": "换手晋级",
-          "r1": 10.000000000000009,
-          "r5": 42.16867469879517,
-          "amount_yi": 5.0179,
-          "extension_atr": null,
-          "reg_max_pct": 0,
-          "sliding_release_summary": "10日(T+1移出11-19→走平31.8% / T+2移出11-20→走平31.8%，T+1触线上限+48.0%)；30日(T+1移出10-22→走平31.8% / T+2移出10-23→走平31.8%，T+1触线上限+118.3%)",
-          "tactics": "3连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
-          "invalidation": "断板长阴跌破今日分时均价线。"
-        },
-        {
           "code": "sz003007",
           "name": "直真科技",
           "sector": "华为昇腾",
@@ -7174,6 +7159,21 @@ window.__INITIAL_BUNDLE__ = {
           "reg_max_pct": 0,
           "sliding_release_summary": "10日(T+1移出11-19→走平22.4% / T+2移出11-20→走平22.4%，T+1触线上限+58.6%)；30日(T+1移出10-22→走平22.4% / T+2移出10-23→走平22.4%，T+1触线上限+134.0%)",
           "tactics": "3连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
+          "invalidation": "断板长阴跌破今日分时均价线。"
+        },
+        {
+          "code": "sh688489",
+          "name": "三未信安",
+          "sector": "量子科技",
+          "limit_streak": 2,
+          "shape": "换手晋级",
+          "r1": 19.999999999999996,
+          "r5": 108.26196473551639,
+          "amount_yi": 8.1421,
+          "extension_atr": null,
+          "reg_max_pct": 0,
+          "sliding_release_summary": "10日(T+1移出11-19→走平95.9% / T+2移出11-20→走平95.9%，T+1触线上限+1.9%)；30日(T+1移出10-22→走平95.9% / T+2移出10-23→走平95.9%，T+1触线上限+49.0%)",
+          "tactics": "2连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
           "invalidation": "断板长阴跌破今日分时均价线。"
         }
       ],
@@ -17833,7 +17833,7 @@ window.__INITIAL_BUNDLE__ = {
     "abnormal": {
       "available": true,
       "date": "2026-12-03",
-      "time": 1796310755,
+      "time": 1796311563,
       "many_abnormal_count": 20,
       "tomorrow_triggers": [
         {
@@ -18224,7 +18224,12 @@ window.__INITIAL_BUNDLE__ = {
           "StockName": "全筑股份"
         }
       ],
-      "wxhj_list": [],
+      "wxhj_list": [
+        {
+          "StockID": "603083",
+          "StockName": "剑桥科技"
+        }
+      ],
       "note": ""
     },
     "bse_total": 358,
@@ -18238,6 +18243,71 @@ window.__INITIAL_BUNDLE__ = {
     ],
     "live": [
       {
+        "id": 2552483,
+        "title": "财联社12月3日电，纳斯达克100指数触及盘中高点，涨幅达0.5%。",
+        "brief": "财联社12月3日电，纳斯达克100指数触及盘中高点，涨幅达0.5%。",
+        "content": "财联社12月3日电，纳斯达克100指数触及盘中高点，涨幅达0.5%。",
+        "time": 1796311487,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 9229,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552482,
+        "title": "财联社12月3日电，英国人工智能云服务商Nscale将原定的IPO计划推迟至2027年。",
+        "brief": "财联社12月3日电，英国人工智能云服务商Nscale将原定的IPO计划推迟至2027年。",
+        "content": "财联社12月3日电，英国人工智能云服务商Nscale将原定的IPO计划推迟至2027年。",
+        "time": 1796311327,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 7901,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552481,
+        "title": "财联社12月3日电，麦格理将赛富时目标价从225美元下调至185美元。",
+        "brief": "财联社12月3日电，麦格理将赛富时目标价从225美元下调至185美元。",
+        "content": "财联社12月3日电，麦格理将赛富时目标价从225美元下调至185美元。",
+        "time": 1796311255,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 3783,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552480,
+        "title": "H&R Block宣布150亿美元股票回购计划",
+        "brief": "财联社12月3日电，美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划，并将2027财年调整后摊薄每股收益指引上调至6.08至6.28美元，市场预期为6.12美元。",
+        "content": "【H&R Block宣布150亿美元股票回购计划】财联社12月3日电，美国税务服务公司H&R Block宣布推出规模达150亿美元的新股票回购计划，并将2027财年调整后摊薄每股收益指引上调至6.08至6.28美元，市场预期为6.12美元。H&R Block预计2029财年营收将达到45亿至47.5亿美元，调整后摊薄每股收益预计为8.20至8.95美元。公司长期增长目标包括营收增长4%至6%，调整后摊薄每股收益实现两位数增长。",
+        "time": 1796311034,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 10948,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552479,
+        "title": "美国11月服务业增速创九个月最快 新订单增长加速",
+        "brief": "【美国11月服务业增速创九个月最快 新订单增长加速】财联社12月3日电，受新订单和商业活动回升推动，美国11月服务业以九个月来最快速度扩张。供应管理学会(ISM)周四公布的数据显示，11月服务业指数上升1.3点，至55.8。这高于调查中所有经济学家的预测。指数高于50表明处于扩张状态。新订单增速加快至近五年来最快，商业活动指标则升至三个月高点。美国居民支出保持韧性，帮助支撑服务业活动，尽管企业仍在应对高企的成本。随着燃油价格下降，企业11月面临的通胀压力有所缓解。ISM材料和服务支付价格指数降至6月以来最低水平，但仍处于高位。考虑到成本压力，一些企业暂缓招聘。报告显示，11月服务业就业人数减少",
+        "content": "【美国11月服务业增速创九个月最快 新订单增长加速】财联社12月3日电，受新订单和商业活动回升推动，美国11月服务业以九个月来最快速度扩张。供应管理学会(ISM)周四公布的数据显示，11月服务业指数上升1.3点，至55.8。这高于调查中所有经济学家的预测。指数高于50表明处于扩张状态。新订单增速加快至近五年来最快，商业活动指标则升至三个月高点。美国居民支出保持韧性，帮助支撑服务业活动，尽管企业仍在应对高企的成本。随着燃油价格下降，企业11月面临的通胀压力有所缓解。ISM材料和服务支付价格指数降至6月以来最低水平，但仍处于高位。考虑到成本压力，一些企业暂缓招聘。报告显示，11月服务业就业人数减少。政府将于周五公布的就业报告将进一步揭示各行业的就业情况。经济学家预计，涵盖制造业和服务业企业的非农就业人数将增加约9万人。",
+        "time": 1796310753,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 8815,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2552478,
         "title": "燃料油夜盘跌超2%",
         "brief": "【燃料油夜盘跌超2%】财联社12月3日电，国内期货主力合约跌多涨少，燃料油跌超2%，棕榈油、纯苯、低硫燃料油（LU）、沥青、纸浆、苯乙烯（EB）等跌超1%。涨幅方面，焦炭涨超2%，铁矿石、豆一、液化石油气（LPG）主力合约、甲醇涨超0.6%。",
@@ -18245,7 +18315,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796310135,
         "level": "C",
         "is_red": false,
-        "reading_num": 9033,
+        "reading_num": 14098,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18258,7 +18328,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796310085,
         "level": "C",
         "is_red": false,
-        "reading_num": 7640,
+        "reading_num": 12964,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18271,7 +18341,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796310035,
         "level": "C",
         "is_red": false,
-        "reading_num": 12398,
+        "reading_num": 17889,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18284,7 +18354,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796309894,
         "level": "C",
         "is_red": false,
-        "reading_num": 12225,
+        "reading_num": 17546,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18297,7 +18367,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796309849,
         "level": "C",
         "is_red": false,
-        "reading_num": 10060,
+        "reading_num": 15588,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18310,7 +18380,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796309431,
         "level": "C",
         "is_red": false,
-        "reading_num": 10874,
+        "reading_num": 15748,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18323,7 +18393,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796309352,
         "level": "C",
         "is_red": false,
-        "reading_num": 12146,
+        "reading_num": 17365,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18336,7 +18406,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796309121,
         "level": "C",
         "is_red": false,
-        "reading_num": 15256,
+        "reading_num": 20386,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18349,7 +18419,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308995,
         "level": "C",
         "is_red": false,
-        "reading_num": 17508,
+        "reading_num": 22750,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18362,7 +18432,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308801,
         "level": "C",
         "is_red": false,
-        "reading_num": 21031,
+        "reading_num": 26448,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18375,7 +18445,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308719,
         "level": "C",
         "is_red": false,
-        "reading_num": 18534,
+        "reading_num": 24106,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18388,7 +18458,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308544,
         "level": "C",
         "is_red": false,
-        "reading_num": 20692,
+        "reading_num": 25960,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18401,7 +18471,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308487,
         "level": "C",
         "is_red": false,
-        "reading_num": 20403,
+        "reading_num": 25504,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18414,7 +18484,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308379,
         "level": "B",
         "is_red": true,
-        "reading_num": 16358,
+        "reading_num": 21436,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18427,7 +18497,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308310,
         "level": "B",
         "is_red": true,
-        "reading_num": 24021,
+        "reading_num": 29943,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18440,7 +18510,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308286,
         "level": "C",
         "is_red": false,
-        "reading_num": 24901,
+        "reading_num": 30993,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18453,7 +18523,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796308247,
         "level": "B",
         "is_red": true,
-        "reading_num": 19106,
+        "reading_num": 24286,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18466,7 +18536,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796307764,
         "level": "C",
         "is_red": false,
-        "reading_num": 26046,
+        "reading_num": 31272,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18479,7 +18549,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796307666,
         "level": "C",
         "is_red": false,
-        "reading_num": 29115,
+        "reading_num": 35116,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18492,7 +18562,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796307211,
         "level": "C",
         "is_red": false,
-        "reading_num": 24368,
+        "reading_num": 29731,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18505,7 +18575,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796307130,
         "level": "C",
         "is_red": false,
-        "reading_num": 25486,
+        "reading_num": 31442,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18531,7 +18601,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306768,
         "level": "C",
         "is_red": false,
-        "reading_num": 30288,
+        "reading_num": 36460,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18544,7 +18614,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306645,
         "level": "C",
         "is_red": false,
-        "reading_num": 26734,
+        "reading_num": 32320,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18557,7 +18627,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306477,
         "level": "C",
         "is_red": false,
-        "reading_num": 36523,
+        "reading_num": 42765,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18575,7 +18645,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306463,
         "level": "C",
         "is_red": false,
-        "reading_num": 31333,
+        "reading_num": 37484,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18588,7 +18658,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306193,
         "level": "C",
         "is_red": false,
-        "reading_num": 33729,
+        "reading_num": 39836,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18601,7 +18671,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796306180,
         "level": "C",
         "is_red": false,
-        "reading_num": 34853,
+        "reading_num": 41025,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18614,7 +18684,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305954,
         "level": "C",
         "is_red": false,
-        "reading_num": 32756,
+        "reading_num": 38344,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18627,7 +18697,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305837,
         "level": "C",
         "is_red": false,
-        "reading_num": 40712,
+        "reading_num": 46924,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18653,7 +18723,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305757,
         "level": "C",
         "is_red": false,
-        "reading_num": 39907,
+        "reading_num": 45690,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18666,7 +18736,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305704,
         "level": "C",
         "is_red": false,
-        "reading_num": 38221,
+        "reading_num": 44168,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18679,7 +18749,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305525,
         "level": "C",
         "is_red": false,
-        "reading_num": 35659,
+        "reading_num": 41704,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18692,7 +18762,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305453,
         "level": "C",
         "is_red": false,
-        "reading_num": 39392,
+        "reading_num": 45240,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18710,46 +18780,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796305362,
         "level": "B",
         "is_red": true,
-        "reading_num": 39056,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552428,
-        "title": "财联社12月3日电，美国两年期国债收益率最新下跌5.59个基点，至4.81%。",
-        "brief": "财联社12月3日电，美国两年期国债收益率最新下跌5.59个基点，至4.81%。",
-        "content": "财联社12月3日电，美国两年期国债收益率最新下跌5.59个基点，至4.81%。",
-        "time": 1796305046,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 39162,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552427,
-        "title": "上海轨道交通21号线首批新车亮相 座椅可折叠",
-        "brief": "【上海轨道交通21号线首批新车亮相 座椅可折叠】财联社12月3日电，上海轨道交通21号线首批新型列车正式亮相，记者看到其最大的新特点是座椅可折叠，高峰时期折叠后，车厢可容纳更多旅客。21号线作为贯穿浦东的关键轨道交通干线，串联金桥先进制造总部区、张江科学城、上海国际旅游度假区、川沙经济园区、东方枢纽五大功能板块，可与8条轨道交通线路换乘。",
-        "content": "【上海轨道交通21号线首批新车亮相 座椅可折叠】财联社12月3日电，上海轨道交通21号线首批新型列车正式亮相，记者看到其最大的新特点是座椅可折叠，高峰时期折叠后，车厢可容纳更多旅客。21号线作为贯穿浦东的关键轨道交通干线，串联金桥先进制造总部区、张江科学城、上海国际旅游度假区、川沙经济园区、东方枢纽五大功能板块，可与8条轨道交通线路换乘。 （上观新闻）",
-        "time": 1796305038,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 43991,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552426,
-        "title": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
-        "brief": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
-        "content": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
-        "time": 1796304712,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 40583,
+        "reading_num": 44579,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18762,7 +18793,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796304614,
         "level": "B",
         "is_red": true,
-        "reading_num": 40030,
+        "reading_num": 44886,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18775,7 +18806,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796303539,
         "level": "B",
         "is_red": true,
-        "reading_num": 48209,
+        "reading_num": 53935,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18788,7 +18819,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796302953,
         "level": "B",
         "is_red": true,
-        "reading_num": 58877,
+        "reading_num": 64177,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18810,7 +18841,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796302759,
         "level": "B",
         "is_red": true,
-        "reading_num": 57084,
+        "reading_num": 62323,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18823,7 +18854,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796302575,
         "level": "B",
         "is_red": true,
-        "reading_num": 71012,
+        "reading_num": 75984,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18841,7 +18872,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796300134,
         "level": "B",
         "is_red": true,
-        "reading_num": 184729,
+        "reading_num": 189804,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18859,7 +18890,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796299863,
         "level": "B",
         "is_red": true,
-        "reading_num": 198552,
+        "reading_num": 204006,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18872,7 +18903,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796298968,
         "level": "B",
         "is_red": true,
-        "reading_num": 263361,
+        "reading_num": 269354,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18885,7 +18916,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796297381,
         "level": "B",
         "is_red": true,
-        "reading_num": 334735,
+        "reading_num": 339878,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18903,7 +18934,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796297161,
         "level": "B",
         "is_red": true,
-        "reading_num": 326445,
+        "reading_num": 331259,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18921,7 +18952,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796297002,
         "level": "B",
         "is_red": true,
-        "reading_num": 352014,
+        "reading_num": 357265,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18939,7 +18970,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796296051,
         "level": "B",
         "is_red": true,
-        "reading_num": 389603,
+        "reading_num": 394501,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18957,7 +18988,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796295667,
         "level": "B",
         "is_red": true,
-        "reading_num": 431153,
+        "reading_num": 436676,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18975,7 +19006,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796294242,
         "level": "B",
         "is_red": true,
-        "reading_num": 496832,
+        "reading_num": 501498,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18988,7 +19019,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796293432,
         "level": "B",
         "is_red": true,
-        "reading_num": 511808,
+        "reading_num": 516363,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19006,7 +19037,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796292097,
         "level": "B",
         "is_red": true,
-        "reading_num": 547128,
+        "reading_num": 551728,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19019,7 +19050,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796291627,
         "level": "B",
         "is_red": true,
-        "reading_num": 617672,
+        "reading_num": 622287,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19037,7 +19068,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796291544,
         "level": "B",
         "is_red": true,
-        "reading_num": 578701,
+        "reading_num": 583163,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19050,7 +19081,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796290662,
         "level": "B",
         "is_red": true,
-        "reading_num": 664727,
+        "reading_num": 669854,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19063,7 +19094,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796289737,
         "level": "B",
         "is_red": true,
-        "reading_num": 637120,
+        "reading_num": 641369,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19081,7 +19112,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796289079,
         "level": "B",
         "is_red": true,
-        "reading_num": 663731,
+        "reading_num": 668241,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19094,7 +19125,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796288584,
         "level": "B",
         "is_red": true,
-        "reading_num": 764244,
+        "reading_num": 769090,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19107,7 +19138,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796288374,
         "level": "B",
         "is_red": true,
-        "reading_num": 688310,
+        "reading_num": 692283,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19125,7 +19156,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796288107,
         "level": "B",
         "is_red": true,
-        "reading_num": 709027,
+        "reading_num": 713074,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19138,7 +19169,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796287381,
         "level": "B",
         "is_red": true,
-        "reading_num": 750623,
+        "reading_num": 755104,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19156,7 +19187,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796286202,
         "level": "B",
         "is_red": true,
-        "reading_num": 816882,
+        "reading_num": 820930,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19169,7 +19200,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796282588,
         "level": "B",
         "is_red": true,
-        "reading_num": 1057646,
+        "reading_num": 1061668,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19182,7 +19213,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796282182,
         "level": "B",
         "is_red": true,
-        "reading_num": 1112058,
+        "reading_num": 1115714,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19208,7 +19239,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796281299,
         "level": "B",
         "is_red": true,
-        "reading_num": 1236895,
+        "reading_num": 1240875,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19226,7 +19257,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796278200,
         "level": "B",
         "is_red": true,
-        "reading_num": 1426519,
+        "reading_num": 1429944,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19280,7 +19311,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796277434,
         "level": "B",
         "is_red": true,
-        "reading_num": 1513233,
+        "reading_num": 1516170,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19293,7 +19324,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796277114,
         "level": "B",
         "is_red": true,
-        "reading_num": 1499602,
+        "reading_num": 1502443,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19311,7 +19342,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796270773,
         "level": "B",
         "is_red": true,
-        "reading_num": 1879297,
+        "reading_num": 1882207,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19324,7 +19355,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796269720,
         "level": "B",
         "is_red": true,
-        "reading_num": 1713559,
+        "reading_num": 1716002,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19350,7 +19381,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796268711,
         "level": "B",
         "is_red": true,
-        "reading_num": 1907169,
+        "reading_num": 1909847,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19368,7 +19399,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796268085,
         "level": "B",
         "is_red": true,
-        "reading_num": 1956894,
+        "reading_num": 1959663,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20406,7 +20437,7 @@ window.__INITIAL_BUNDLE__ = {
                 "id": 2551435,
                 "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
                 "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-                "read_count": "676800",
+                "read_count": "677557",
                 "time": 1796260302
               }
             }
@@ -66321,7 +66352,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 263361,
+          "reading_num": 269354,
           "stock_list": [],
           "plate_list": []
         },
@@ -66335,7 +66366,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 764244,
+          "reading_num": 769090,
           "stock_list": [],
           "plate_list": []
         },
@@ -66349,13 +66380,13 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 1879297,
+          "reading_num": 1882207,
           "stock_list": [],
           "plate_list": []
         }
       ],
       "red_count": 40,
-      "total_count": 75
+      "total_count": 77
     },
     "live_broadcast": {
       "commentary": {
@@ -66672,110 +66703,110 @@ window.__INITIAL_BUNDLE__ = {
           "name": "纳斯达克",
           "kind": "index",
           "a_theme": "AI算力/科技成长",
-          "last_px": 24612.82,
-          "chg_pct": -0.31,
-          "chg_str": "-0.31%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 24618.4,
+          "chg_pct": -0.29,
+          "chg_str": "-0.29%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "us.INX",
           "name": "标普500",
           "kind": "index",
           "a_theme": "全球风险偏好",
-          "last_px": 7368.2,
-          "chg_pct": -0.45,
-          "chg_str": "-0.45%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 7367.15,
+          "chg_pct": -0.46,
+          "chg_str": "-0.46%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "us.DJI",
           "name": "道琼斯",
           "kind": "index",
           "a_theme": "传统周期/价值",
-          "last_px": 50959.71,
-          "chg_pct": -0.58,
-          "chg_str": "-0.58%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 50934.81,
+          "chg_pct": -0.63,
+          "chg_str": "-0.63%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usNVDA",
           "name": "英伟达",
           "kind": "stock",
           "a_theme": "GPU/算力芯片/CPO",
-          "last_px": 147.95,
-          "chg_pct": -2.48,
-          "chg_str": "-2.48%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 147.91,
+          "chg_pct": -2.51,
+          "chg_str": "-2.51%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usTSLA",
           "name": "特斯拉",
           "kind": "stock",
           "a_theme": "人形机器人/智能驾驶",
-          "last_px": 424.75,
-          "chg_pct": 0.04,
-          "chg_str": "+0.04%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 425.67,
+          "chg_pct": 0.25,
+          "chg_str": "+0.25%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usMU",
           "name": "美光科技",
           "kind": "stock",
           "a_theme": "存储芯片/HBM",
-          "last_px": 748.1,
-          "chg_pct": 3.97,
-          "chg_str": "+3.97%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 749.07,
+          "chg_pct": 4.11,
+          "chg_str": "+4.11%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usAMD",
           "name": "超威半导体",
           "kind": "stock",
           "a_theme": "AI芯片/服务器",
-          "last_px": 475.88,
-          "chg_pct": 3.96,
-          "chg_str": "+3.96%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 474.48,
+          "chg_pct": 3.65,
+          "chg_str": "+3.65%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usAVGO",
           "name": "博通",
           "kind": "stock",
           "a_theme": "光通信/高速互联/ASIC",
-          "last_px": 339.08,
-          "chg_pct": -0.38,
-          "chg_str": "-0.38%",
-          "time": "2026-12-03 10:12:20"
+          "last_px": 338.18,
+          "chg_pct": -0.64,
+          "chg_str": "-0.64%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usTSM",
           "name": "台积电",
           "kind": "stock",
           "a_theme": "晶圆代工/光刻机设备",
-          "last_px": 373.96,
-          "chg_pct": 0.9,
-          "chg_str": "+0.90%",
-          "time": "2026-12-03 10:12:20"
+          "last_px": 374.47,
+          "chg_pct": 1.04,
+          "chg_str": "+1.04%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usAAPL",
           "name": "苹果",
           "kind": "stock",
           "a_theme": "消费电子/端侧AI",
-          "last_px": 346.13,
-          "chg_pct": -1.37,
-          "chg_str": "-1.37%",
-          "time": "2026-12-03 10:12:21"
+          "last_px": 345.84,
+          "chg_pct": -1.46,
+          "chg_str": "-1.46%",
+          "time": "2026-12-03 10:25:40"
         },
         {
           "symbol": "usBABA",
           "name": "阿里巴巴",
           "kind": "stock",
           "a_theme": "中概电商/国产AI云",
-          "last_px": 86.88,
-          "chg_pct": -1.54,
-          "chg_str": "-1.54%",
-          "time": "2026-12-03 10:12:20"
+          "last_px": 86.76,
+          "chg_pct": -1.67,
+          "chg_str": "-1.67%",
+          "time": "2026-12-03 10:25:39"
         }
       ],
       "news": [
@@ -66811,9 +66842,9 @@ window.__INITIAL_BUNDLE__ = {
           "direction": "外盘承压警示",
           "is_positive": false,
           "us_drivers": [
-            "纳斯达克 -0.31%",
-            "英伟达 -2.48%",
-            "博通 -0.38%"
+            "纳斯达克 -0.29%",
+            "英伟达 -2.51%",
+            "博通 -0.64%"
           ],
           "news_headline": "Anthropic股价上涨6.3% 创上市以来新高",
           "a_sectors": [
@@ -66834,9 +66865,9 @@ window.__INITIAL_BUNDLE__ = {
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "美光科技 +3.97%",
-            "超威半导体 +3.96%",
-            "台积电 +0.90%"
+            "美光科技 +4.11%",
+            "超威半导体 +3.65%",
+            "台积电 +1.04%"
           ],
           "news_headline": "美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前",
           "a_sectors": [
@@ -66857,8 +66888,8 @@ window.__INITIAL_BUNDLE__ = {
           "direction": "外盘承压警示",
           "is_positive": false,
           "us_drivers": [
-            "特斯拉 +0.04%",
-            "苹果 -1.37%"
+            "特斯拉 +0.25%",
+            "苹果 -1.46%"
           ],
           "news_headline": "",
           "a_sectors": [
@@ -66878,8 +66909,8 @@ window.__INITIAL_BUNDLE__ = {
           "direction": "外盘承压警示",
           "is_positive": false,
           "us_drivers": [
-            "道琼斯 -0.58%",
-            "标普500 -0.45%"
+            "道琼斯 -0.63%",
+            "标普500 -0.46%"
           ],
           "news_headline": "美联储2027年票委轮换在即 两大地区联储人事存悬念",
           "a_sectors": [
@@ -66921,6 +66952,6 @@ window.__INITIAL_BUNDLE__ = {
     },
     "unavailable": [],
     "degraded": false,
-    "generated_at": "2026-12-03 23:12:35"
+    "generated_at": "2026-12-03 23:26:02"
   }
 };
