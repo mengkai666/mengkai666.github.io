@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-03 21:06:52",
+    "updated_at": "2026-12-03 21:34:09",
     "date": "2026-12-03",
     "report_date": "2026-12-03",
     "target_date": "2026-12-04",
@@ -1351,7 +1351,7 @@
               "id": 2551435,
               "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
               "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-              "read_count": "669821",
+              "read_count": "671318",
               "time": 1796260302
             }
           }
@@ -6974,28 +6974,28 @@
           "name": "化工",
           "sector_type": "主升连板主线",
           "max_height": 3,
-          "count": 15,
+          "count": 14,
           "continuation_count": 1,
           "sector_up_ratio_pct": 86.5,
-          "composite_score": 101.95
-        },
-        {
-          "name": "量子科技",
-          "sector_type": "主升连板主线",
-          "max_height": 3,
-          "count": 16,
-          "continuation_count": 2,
-          "sector_up_ratio_pct": null,
-          "composite_score": 82.0
+          "composite_score": 98.95
         },
         {
           "name": "华为昇腾",
           "sector_type": "主升连板主线",
           "max_height": 7,
-          "count": 8,
+          "count": 7,
           "continuation_count": 2,
           "sector_up_ratio_pct": null,
-          "composite_score": 82.0
+          "composite_score": 79.0
+        },
+        {
+          "name": "量子科技",
+          "sector_type": "主升连板主线",
+          "max_height": 3,
+          "count": 14,
+          "continuation_count": 2,
+          "sector_up_ratio_pct": null,
+          "composite_score": 76.0
         },
         {
           "name": "华为概念",
@@ -7016,13 +7016,13 @@
           "composite_score": 33.0
         },
         {
-          "name": "民用爆破",
-          "sector_type": "梯队接力发酵",
-          "max_height": 2,
-          "count": 6,
+          "name": "供销社",
+          "sector_type": "分支观察",
+          "max_height": 1,
+          "count": 3,
           "continuation_count": 0,
           "sector_up_ratio_pct": null,
-          "composite_score": 30.0
+          "composite_score": 15.0
         }
       ],
       "space_dragons": [
@@ -7147,21 +7147,6 @@
           "invalidation": "断板长阴跌破今日分时均价线。"
         },
         {
-          "code": "sz002065",
-          "name": "东华软件",
-          "sector": "华为昇腾",
-          "limit_streak": 3,
-          "shape": "换手晋级",
-          "r1": 9.985096870342769,
-          "r5": 36.41404805914972,
-          "amount_yi": 6.1282,
-          "extension_atr": null,
-          "reg_max_pct": 0,
-          "sliding_release_summary": "10日(T+1移出11-19→走平27.4% / T+2移出11-20→走平27.4%，T+1触线上限+54.2%)；30日(T+1移出10-22→走平27.4% / T+2移出10-23→走平27.4%，T+1触线上限+127.5%)",
-          "tactics": "3连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
-          "invalidation": "断板长阴跌破今日分时均价线。"
-        },
-        {
           "code": "sz002971",
           "name": "和远气体",
           "sector": "电子气体",
@@ -7174,6 +7159,21 @@
           "reg_max_pct": 0,
           "sliding_release_summary": "10日(T+1移出11-19→走平22.4% / T+2移出11-20→走平22.4%，T+1触线上限+58.6%)；30日(T+1移出10-22→走平22.4% / T+2移出10-23→走平22.4%，T+1触线上限+134.0%)",
           "tactics": "3连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
+          "invalidation": "断板长阴跌破今日分时均价线。"
+        },
+        {
+          "code": "sh688489",
+          "name": "三未信安",
+          "sector": "量子科技",
+          "limit_streak": 2,
+          "shape": "换手晋级",
+          "r1": 19.999999999999996,
+          "r5": 108.26196473551639,
+          "amount_yi": 8.1421,
+          "extension_atr": null,
+          "reg_max_pct": 0,
+          "sliding_release_summary": "10日(T+1移出11-19→走平95.9% / T+2移出11-20→走平95.9%，T+1触线上限+1.9%)；30日(T+1移出10-22→走平95.9% / T+2移出10-23→走平95.9%，T+1触线上限+49.0%)",
+          "tactics": "2连板新周期高标（有效连续K线不足21日，暂降级观察近期涨停溢价与MA5承接）。",
           "invalidation": "断板长阴跌破今日分时均价线。"
         }
       ],
@@ -7200,18 +7200,6 @@
           "amount_yi": 64.4382,
           "extension_atr": null,
           "tactics": "容量中军（日成交64.44亿，20日超额+102.19%）；按MA5/MA10均线趋势回踩低吸跟踪。",
-          "invalidation": "放量长阴有效跌破10日均线或板块成交额跌回均值一半以下。"
-        },
-        {
-          "code": "sz301395",
-          "name": "仁信新材",
-          "sector": "聚苯乙烯材料",
-          "r1": 2.8062360801781594,
-          "r5": 44.249999999999986,
-          "excess20": 94.11,
-          "amount_yi": 3.6335,
-          "extension_atr": null,
-          "tactics": "容量中军（日成交3.63亿，20日超额+94.11%）；按MA5/MA10均线趋势回踩低吸跟踪。",
           "invalidation": "放量长阴有效跌破10日均线或板块成交额跌回均值一半以下。"
         },
         {
@@ -7272,6 +7260,18 @@
           "amount_yi": 8.1421,
           "extension_atr": null,
           "tactics": "容量中军（日成交8.14亿，20日超额+60.82%）；按MA5/MA10均线趋势回踩低吸跟踪。",
+          "invalidation": "放量长阴有效跌破10日均线或板块成交额跌回均值一半以下。"
+        },
+        {
+          "code": "sh600839",
+          "name": "四川长虹",
+          "sector": "工业自动化",
+          "r1": 2.759526938239154,
+          "r5": 29.684908789386412,
+          "excess20": 51.66,
+          "amount_yi": 55.7358,
+          "extension_atr": null,
+          "tactics": "容量中军（日成交55.74亿，20日超额+51.66%）；按MA5/MA10均线趋势回踩低吸跟踪。",
           "invalidation": "放量长阴有效跌破10日均线或板块成交额跌回均值一半以下。"
         }
       ],
@@ -7377,8 +7377,8 @@
           "name": "珂玛转债",
           "stock_name": "珂玛科技",
           "bond_r1": 3.03,
-          "stock_r1": 0.6922859564848727,
-          "premium_pct": 103.36451522379679,
+          "stock_r1": 0.692,
+          "premium_pct": 103.365,
           "amount_yi": 10.4159,
           "remaining_issue_yi": 7.499,
           "redemption_countdown": "安全期 · 强赎计数 0/15 天（30日窗口）",
@@ -7403,8 +7403,8 @@
           "name": "丰茂转债",
           "stock_name": "丰茂股份",
           "bond_r1": -6.1,
-          "stock_r1": -0.8579599618684486,
-          "premium_pct": 101.8363653846154,
+          "stock_r1": -0.858,
+          "premium_pct": 101.836,
           "amount_yi": 8.6719,
           "remaining_issue_yi": 6.075,
           "redemption_countdown": "未到转股期（2027-02-24起转股）",
@@ -16138,29 +16138,29 @@
     "mainline_matrix": [
       {
         "name": "化工",
-        "score": 102.0,
+        "score": 99.0,
         "stage": "主升连板主线",
         "tier": "核心强主线",
-        "count": 15,
-        "lead": "最高 3 板 · 涨停 15 家 · 晋级 1 家",
-        "guide": "聚焦板块前排放量换手活口与均线承接，淘汰后排掉队跟风。"
-      },
-      {
-        "name": "量子科技",
-        "score": 82.0,
-        "stage": "主升连板主线",
-        "tier": "分支协同",
-        "count": 16,
-        "lead": "最高 3 板 · 涨停 16 家 · 晋级 2 家",
+        "count": 14,
+        "lead": "最高 3 板 · 涨停 14 家 · 晋级 1 家",
         "guide": "聚焦板块前排放量换手活口与均线承接，淘汰后排掉队跟风。"
       },
       {
         "name": "华为昇腾",
-        "score": 82.0,
+        "score": 79.0,
         "stage": "主升连板主线",
         "tier": "分支协同",
-        "count": 8,
-        "lead": "最高 7 板 · 涨停 8 家 · 晋级 2 家",
+        "count": 7,
+        "lead": "最高 7 板 · 涨停 7 家 · 晋级 2 家",
+        "guide": "聚焦板块前排放量换手活口与均线承接，淘汰后排掉队跟风。"
+      },
+      {
+        "name": "量子科技",
+        "score": 76.0,
+        "stage": "主升连板主线",
+        "tier": "分支协同",
+        "count": 14,
+        "lead": "最高 3 板 · 涨停 14 家 · 晋级 2 家",
         "guide": "聚焦板块前排放量换手活口与均线承接，淘汰后排掉队跟风。"
       }
     ],
@@ -17833,7 +17833,7 @@
     "abnormal": {
       "available": true,
       "date": "2026-12-03",
-      "time": 1796303273,
+      "time": 1796304871,
       "many_abnormal_count": 20,
       "tomorrow_triggers": [
         {
@@ -18238,6 +18238,110 @@
     ],
     "live": [
       {
+        "id": 2552426,
+        "title": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
+        "brief": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
+        "content": "财联社12月3日电，奥本海默将Salesforce目标价从275美元下调至225美元。",
+        "time": 1796304712,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 4140,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552425,
+        "title": "美国上周首次申领失业救济人数为18.1万人 低于市场预期",
+        "brief": "【美国上周首次申领失业救济人数为18.1万人 低于市场预期】财联社12月3日电，美国上周首次申领失业救济人数为18.1万人，预估为19.2万人，前值为18.9万人。",
+        "content": "【美国上周首次申领失业救济人数为18.1万人 低于市场预期】财联社12月3日电，美国上周首次申领失业救济人数为18.1万人，预估为19.2万人，前值为18.9万人。",
+        "time": 1796304614,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 3257,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552422,
+        "title": "财联社12月3日电，纽约期金突破3800美元/盎司，日内涨3.32%。",
+        "brief": "财联社12月3日电，纽约期金突破3800美元/盎司，日内涨3.32%。",
+        "content": "财联社12月3日电，纽约期金突破3800美元/盎司，日内涨3.32%。",
+        "time": 1796303970,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 10402,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552421,
+        "title": "高盛测算：高空喷硫地球工程年耗至多700亿美元可降温1℃ 但存粮食减产与降水异常风险",
+        "brief": "【高盛测算：高空喷硫地球工程年耗至多700亿美元可降温1℃ 但存粮食减产与降水异常风险】财联社12月3日电，高盛测算，地球工程中的高空喷硫技术每年约需600亿至700亿美元，即可让全球降温1℃。研究显示，这类技术可能导致粮食减产和降水异常，一旦中途停止还可能引发急速升温。",
+        "content": "【高盛测算：高空喷硫地球工程年耗至多700亿美元可降温1℃ 但存粮食减产与降水异常风险】财联社12月3日电，高盛测算，地球工程中的高空喷硫技术每年约需600亿至700亿美元，即可让全球降温1℃。研究显示，这类技术可能导致粮食减产和降水异常，一旦中途停止还可能引发急速升温。",
+        "time": 1796303960,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 11617,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552420,
+        "title": "GE Vernova CEO：面向软银项目的设备出货预计于2028至2029年加速",
+        "brief": "【GE Vernova CEO：面向软银项目的设备出货预计于2028至2029年加速】财联社12月3日电，GE Vernova首席执行官Scott Strazik在高盛工业与材料大会上表示，公司面向软银项目的设备出货预计将在2028年至2029年逐步提速。",
+        "content": "【GE Vernova CEO：面向软银项目的设备出货预计于2028至2029年加速】财联社12月3日电，GE Vernova首席执行官Scott Strazik在高盛工业与材料大会上表示，公司面向软银项目的设备出货预计将在2028年至2029年逐步提速。",
+        "time": 1796303876,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 14427,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552416,
+        "title": "财联社12月3日电，现货黄金日内涨幅扩大至3%，报3770.42美元/盎司；现货白银价格涨4.70%，报46.59美元/盎司。",
+        "brief": "财联社12月3日电，现货黄金日内涨幅扩大至3%，报3770.42美元/盎司；现货白银价格涨4.70%，报46.59美元/盎司。",
+        "content": "财联社12月3日电，现货黄金日内涨幅扩大至3%，报3770.42美元/盎司；现货白银价格涨4.70%，报46.59美元/盎司。",
+        "time": 1796303539,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 11344,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552415,
+        "title": "财联社12月3日电，特朗普称对美国防部长皮特·海格塞思的工作表现非常满意，否认计划撤换他。",
+        "brief": "财联社12月3日电，特朗普称对美国防部长皮特·海格塞思的工作表现非常满意，否认计划撤换他。",
+        "content": "财联社12月3日电，特朗普称对美国防部长皮特·海格塞思的工作表现非常满意，否认计划撤换他。",
+        "time": 1796303505,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 12773,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552414,
+        "title": "财联社12月3日电，纽约期金日内涨3%，现报3789.90美元/盎司。",
+        "brief": "财联社12月3日电，纽约期金日内涨3%，现报3789.90美元/盎司。",
+        "content": "财联社12月3日电，纽约期金日内涨3%，现报3789.90美元/盎司。",
+        "time": 1796303411,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 16867,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2552413,
         "title": "国际清算银行：稳定币需求有助压低美国短期国债收益率并推高美元",
         "brief": "【国际清算银行：稳定币需求有助压低美国短期国债收益率并推高美元】财联社12月3日电，国际清算银行发表的一篇研究论文指出，规模达3000亿美元的稳定币市场进一步扩张，可能压低美国短期国债收益率并推动美元走强。论文显示，每有35亿美元资金流入稳定币，三个月期美国国债收益率就会下降4个基点，美元则升值0.3%。论文警告称，随着市场扩大，如果稳定币发行商为满足赎回需求而迅速抛售所持资产，可能影响美国短期利率。",
@@ -18245,7 +18349,7 @@
         "time": 1796303060,
         "level": "C",
         "is_red": false,
-        "reading_num": 10065,
+        "reading_num": 19369,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18258,7 +18362,7 @@
         "time": 1796302953,
         "level": "B",
         "is_red": true,
-        "reading_num": 9816,
+        "reading_num": 20343,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18280,7 +18384,7 @@
         "time": 1796302862,
         "level": "C",
         "is_red": false,
-        "reading_num": 10797,
+        "reading_num": 20444,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18293,7 +18397,7 @@
         "time": 1796302803,
         "level": "C",
         "is_red": false,
-        "reading_num": 8728,
+        "reading_num": 18874,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18306,7 +18410,7 @@
         "time": 1796302759,
         "level": "B",
         "is_red": true,
-        "reading_num": 8579,
+        "reading_num": 18987,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18319,7 +18423,7 @@
         "time": 1796302575,
         "level": "B",
         "is_red": true,
-        "reading_num": 23084,
+        "reading_num": 32733,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18337,7 +18441,7 @@
         "time": 1796302517,
         "level": "C",
         "is_red": false,
-        "reading_num": 27442,
+        "reading_num": 36834,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18350,7 +18454,7 @@
         "time": 1796302218,
         "level": "C",
         "is_red": false,
-        "reading_num": 40266,
+        "reading_num": 49926,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18363,7 +18467,7 @@
         "time": 1796302134,
         "level": "C",
         "is_red": false,
-        "reading_num": 44958,
+        "reading_num": 55850,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18376,7 +18480,7 @@
         "time": 1796301972,
         "level": "C",
         "is_red": false,
-        "reading_num": 49460,
+        "reading_num": 58933,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18389,7 +18493,7 @@
         "time": 1796301871,
         "level": "C",
         "is_red": false,
-        "reading_num": 59668,
+        "reading_num": 69565,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18415,7 +18519,7 @@
         "time": 1796301703,
         "level": "C",
         "is_red": false,
-        "reading_num": 71330,
+        "reading_num": 82629,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18428,7 +18532,7 @@
         "time": 1796301574,
         "level": "C",
         "is_red": false,
-        "reading_num": 74058,
+        "reading_num": 84134,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18441,7 +18545,7 @@
         "time": 1796301212,
         "level": "C",
         "is_red": false,
-        "reading_num": 85904,
+        "reading_num": 95226,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18454,7 +18558,7 @@
         "time": 1796301142,
         "level": "C",
         "is_red": false,
-        "reading_num": 90213,
+        "reading_num": 100344,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18467,7 +18571,7 @@
         "time": 1796301056,
         "level": "C",
         "is_red": false,
-        "reading_num": 91823,
+        "reading_num": 101281,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18480,7 +18584,7 @@
         "time": 1796301049,
         "level": "C",
         "is_red": false,
-        "reading_num": 99309,
+        "reading_num": 110424,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18506,7 +18610,7 @@
         "time": 1796300736,
         "level": "C",
         "is_red": false,
-        "reading_num": 120231,
+        "reading_num": 129563,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18519,7 +18623,7 @@
         "time": 1796300664,
         "level": "C",
         "is_red": false,
-        "reading_num": 122363,
+        "reading_num": 132238,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18532,7 +18636,7 @@
         "time": 1796300542,
         "level": "C",
         "is_red": false,
-        "reading_num": 120057,
+        "reading_num": 128542,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18545,7 +18649,7 @@
         "time": 1796300494,
         "level": "C",
         "is_red": false,
-        "reading_num": 135028,
+        "reading_num": 146128,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18558,7 +18662,7 @@
         "time": 1796300134,
         "level": "B",
         "is_red": true,
-        "reading_num": 139619,
+        "reading_num": 148975,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18576,7 +18680,7 @@
         "time": 1796300064,
         "level": "C",
         "is_red": false,
-        "reading_num": 153467,
+        "reading_num": 163061,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18589,7 +18693,7 @@
         "time": 1796299987,
         "level": "C",
         "is_red": false,
-        "reading_num": 154704,
+        "reading_num": 164480,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18607,7 +18711,7 @@
         "time": 1796299973,
         "level": "C",
         "is_red": false,
-        "reading_num": 146098,
+        "reading_num": 156100,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18620,7 +18724,7 @@
         "time": 1796299956,
         "level": "C",
         "is_red": false,
-        "reading_num": 154216,
+        "reading_num": 163750,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18633,7 +18737,7 @@
         "time": 1796299863,
         "level": "B",
         "is_red": true,
-        "reading_num": 153463,
+        "reading_num": 163416,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18646,7 +18750,7 @@
         "time": 1796299848,
         "level": "C",
         "is_red": false,
-        "reading_num": 169916,
+        "reading_num": 180279,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18659,7 +18763,7 @@
         "time": 1796299834,
         "level": "C",
         "is_red": false,
-        "reading_num": 158412,
+        "reading_num": 168832,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18672,7 +18776,7 @@
         "time": 1796299812,
         "level": "C",
         "is_red": false,
-        "reading_num": 155562,
+        "reading_num": 165839,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18683,110 +18787,6 @@
         ]
       },
       {
-        "id": 2552354,
-        "title": "财联社12月3日电，德意志银行将赛富时目标价从275美元下调至265美元。",
-        "brief": "财联社12月3日电，德意志银行将赛富时目标价从275美元下调至265美元。",
-        "content": "财联社12月3日电，德意志银行将赛富时目标价从275美元下调至265美元。",
-        "time": 1796299767,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 163260,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552352,
-        "title": "财联社12月3日电，IONQ与C-DAC签署谅解备忘录，探讨在印度开展量子技术合作。",
-        "brief": "财联社12月3日电，IONQ与C-DAC签署谅解备忘录，探讨在印度开展量子技术合作。",
-        "content": "财联社12月3日电，IONQ与C-DAC签署谅解备忘录，探讨在印度开展量子技术合作。",
-        "time": 1796299709,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 162910,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552350,
-        "title": "Truist将好市多目标价从955美元上调至1027美元",
-        "brief": "【Truist将好市多目标价从955美元上调至1027美元】财联社12月3日电，Truist Securities将好市多（Costco）目标价上调72美元，涨幅约7.5%。此前该机构于9月将目标价从1011美元下调至955美元。",
-        "content": "【Truist将好市多目标价从955美元上调至1027美元】财联社12月3日电，Truist Securities将好市多（Costco）目标价上调72美元，涨幅约7.5%。此前该机构于9月将目标价从1011美元下调至955美元。",
-        "time": 1796299633,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 163861,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552349,
-        "title": "财联社12月3日电，Anthropic表示，其在印度的前沿人工智能实验室预计将于2027年初投入运营。",
-        "brief": "财联社12月3日电，Anthropic表示，其在印度的前沿人工智能实验室预计将于2027年初投入运营。",
-        "content": "财联社12月3日电，Anthropic表示，其在印度的前沿人工智能实验室预计将于2027年初投入运营。",
-        "time": 1796299514,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 171237,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552348,
-        "title": "财联社12月3日电，伯恩斯坦将Salesforce目标价从195美元下调至174美元，降幅约10.8%。",
-        "brief": "财联社12月3日电，伯恩斯坦将Salesforce目标价从195美元下调至174美元，降幅约10.8%。",
-        "content": "财联社12月3日电，伯恩斯坦将Salesforce目标价从195美元下调至174美元，降幅约10.8%。",
-        "time": 1796299470,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 179817,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552346,
-        "title": "荷兰国际：美元可能已接近阶段性峰值",
-        "brief": "【荷兰国际：美元可能已接近阶段性峰值】财联社12月3日电，荷兰国际集团分析师弗朗切斯科·佩索莱称，美元可能已接近阶段性峰值，但由于市场预期美联储将进一步加息，美元仍有一定上涨空间。",
-        "content": "【荷兰国际：美元可能已接近阶段性峰值】财联社12月3日电，荷兰国际集团分析师弗朗切斯科·佩索莱称，美元可能已接近阶段性峰值，但由于市场预期美联储将进一步加息，美元仍有一定上涨空间。",
-        "time": 1796299160,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 183980,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552343,
-        "title": "266个项目开工 深圳聚力攻坚项目转化",
-        "brief": "【266个项目开工 深圳聚力攻坚项目转化】财联社12月3日电，据深圳发布消息，当前正值冲刺全年的关键窗口期，深圳正以项目建设之“进”支撑经济发展之“稳”，把一个个项目转化为高质量发展的坚实支撑。据深圳市发展改革委有关负责人介绍，今年四季度深圳先后推动266个前期工作扎实、具备开工条件的成熟储备项目全面开工，总投资1130亿元，年度计划投资154.2亿元，覆盖产业、基础设施、社会民生、城市更新四大领域。",
-        "content": "【266个项目开工 深圳聚力攻坚项目转化】财联社12月3日电，据深圳发布消息，当前正值冲刺全年的关键窗口期，深圳正以项目建设之“进”支撑经济发展之“稳”，把一个个项目转化为高质量发展的坚实支撑。据深圳市发展改革委有关负责人介绍，今年四季度深圳先后推动266个前期工作扎实、具备开工条件的成熟储备项目全面开工，总投资1130亿元，年度计划投资154.2亿元，覆盖产业、基础设施、社会民生、城市更新四大领域。",
-        "time": 1796299003,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 203642,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552342,
-        "title": "微信推送8.0.81版本 正式完成iPhone Duo适配",
-        "brief": "【微信推送8.0.81版本 正式完成iPhone Duo适配】财联社12月3日电，微信推送8.0.81版本更新，正式完成iPhone Duo适配。展屏状态下，微信界面右侧原有黑边已消除，聊天页面实现对屏幕的完整利用，消息、通讯录、发现等功能标签转移至右侧纵向排列，并应用了Liquid Glass的UI设计。",
-        "content": "【微信推送8.0.81版本 正式完成iPhone Duo适配】财联社12月3日电，微信推送8.0.81版本更新，正式完成iPhone Duo适配。展屏状态下，微信界面右侧原有黑边已消除，聊天页面实现对屏幕的完整利用，消息、通讯录、发现等功能标签转移至右侧纵向排列，并应用了Liquid Glass的UI设计。",
-        "time": 1796298978,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 206849,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
         "id": 2552340,
         "title": "12月3日周四《新闻联播》要闻21条",
         "brief": "【12月3日周四《新闻联播》要闻21条】财联社12月3日电，今天《新闻联播》主要内容有：\n1、【勇毅前行开新局——2026年中国经济回望】加快建设先进制造业集群 拓展中国制造新优势；\n2、携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响；\n3、《二十大以来重要文献选编》中册出版发行；\n4、王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津；\n5、中央军委印发《关于加强和改进选人用人工作的若干措施》；\n6、我国机械工业持续向新向优 量质齐升；\n7、中老铁路开通五年 “黄金大通道”效应持续显现；\n8、我国国际安全执法合作取得扎实成效；\n9、国务院新闻办举行“新征程",
@@ -18794,7 +18794,7 @@
         "time": 1796298968,
         "level": "B",
         "is_red": true,
-        "reading_num": 215541,
+        "reading_num": 226092,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18807,7 +18807,7 @@
         "time": 1796297381,
         "level": "B",
         "is_red": true,
-        "reading_num": 288595,
+        "reading_num": 298658,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18825,7 +18825,7 @@
         "time": 1796297161,
         "level": "B",
         "is_red": true,
-        "reading_num": 283272,
+        "reading_num": 292160,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18843,7 +18843,7 @@
         "time": 1796297002,
         "level": "B",
         "is_red": true,
-        "reading_num": 306107,
+        "reading_num": 316596,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18861,7 +18861,7 @@
         "time": 1796296051,
         "level": "B",
         "is_red": true,
-        "reading_num": 345152,
+        "reading_num": 355087,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18879,7 +18879,7 @@
         "time": 1796295667,
         "level": "B",
         "is_red": true,
-        "reading_num": 385294,
+        "reading_num": 395557,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18897,7 +18897,7 @@
         "time": 1796294242,
         "level": "B",
         "is_red": true,
-        "reading_num": 451585,
+        "reading_num": 460518,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18910,7 +18910,7 @@
         "time": 1796293432,
         "level": "B",
         "is_red": true,
-        "reading_num": 468995,
+        "reading_num": 477573,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18928,7 +18928,7 @@
         "time": 1796292097,
         "level": "B",
         "is_red": true,
-        "reading_num": 506898,
+        "reading_num": 516094,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18941,7 +18941,7 @@
         "time": 1796291627,
         "level": "B",
         "is_red": true,
-        "reading_num": 574326,
+        "reading_num": 583191,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18959,7 +18959,7 @@
         "time": 1796291544,
         "level": "B",
         "is_red": true,
-        "reading_num": 538201,
+        "reading_num": 546285,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18972,7 +18972,7 @@
         "time": 1796290662,
         "level": "B",
         "is_red": true,
-        "reading_num": 621668,
+        "reading_num": 630327,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18985,7 +18985,7 @@
         "time": 1796289737,
         "level": "B",
         "is_red": true,
-        "reading_num": 598734,
+        "reading_num": 607041,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19003,7 +19003,7 @@
         "time": 1796289079,
         "level": "B",
         "is_red": true,
-        "reading_num": 625846,
+        "reading_num": 633466,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19016,7 +19016,7 @@
         "time": 1796288584,
         "level": "B",
         "is_red": true,
-        "reading_num": 722074,
+        "reading_num": 731693,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19029,7 +19029,7 @@
         "time": 1796288374,
         "level": "B",
         "is_red": true,
-        "reading_num": 650674,
+        "reading_num": 658155,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19047,7 +19047,7 @@
         "time": 1796288107,
         "level": "B",
         "is_red": true,
-        "reading_num": 671495,
+        "reading_num": 679549,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19060,7 +19060,7 @@
         "time": 1796287381,
         "level": "B",
         "is_red": true,
-        "reading_num": 713574,
+        "reading_num": 721754,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19078,7 +19078,7 @@
         "time": 1796286202,
         "level": "B",
         "is_red": true,
-        "reading_num": 778536,
+        "reading_num": 787375,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19091,7 +19091,7 @@
         "time": 1796282588,
         "level": "B",
         "is_red": true,
-        "reading_num": 1023863,
+        "reading_num": 1030657,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19104,7 +19104,7 @@
         "time": 1796282182,
         "level": "B",
         "is_red": true,
-        "reading_num": 1079134,
+        "reading_num": 1085495,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19130,7 +19130,7 @@
         "time": 1796281299,
         "level": "B",
         "is_red": true,
-        "reading_num": 1203587,
+        "reading_num": 1210442,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19148,7 +19148,7 @@
         "time": 1796278200,
         "level": "B",
         "is_red": true,
-        "reading_num": 1398336,
+        "reading_num": 1403535,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19202,7 +19202,7 @@
         "time": 1796277434,
         "level": "B",
         "is_red": true,
-        "reading_num": 1484310,
+        "reading_num": 1490036,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19215,7 +19215,7 @@
         "time": 1796277114,
         "level": "B",
         "is_red": true,
-        "reading_num": 1472075,
+        "reading_num": 1477168,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19233,7 +19233,7 @@
         "time": 1796270773,
         "level": "B",
         "is_red": true,
-        "reading_num": 1854852,
+        "reading_num": 1859769,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19246,7 +19246,7 @@
         "time": 1796269720,
         "level": "B",
         "is_red": true,
-        "reading_num": 1693014,
+        "reading_num": 1697149,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19272,7 +19272,7 @@
         "time": 1796268711,
         "level": "B",
         "is_red": true,
-        "reading_num": 1884661,
+        "reading_num": 1889190,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19290,7 +19290,7 @@
         "time": 1796268085,
         "level": "B",
         "is_red": true,
-        "reading_num": 1933629,
+        "reading_num": 1938309,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19303,7 +19303,7 @@
         "time": 1796266073,
         "level": "B",
         "is_red": true,
-        "reading_num": 1887295,
+        "reading_num": 1891316,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19316,7 +19316,7 @@
         "time": 1796263315,
         "level": "B",
         "is_red": true,
-        "reading_num": 2054594,
+        "reading_num": 2058452,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19370,7 +19370,7 @@
         "time": 1796262430,
         "level": "B",
         "is_red": true,
-        "reading_num": 2207027,
+        "reading_num": 2210948,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19383,7 +19383,7 @@
         "time": 1796261250,
         "level": "B",
         "is_red": true,
-        "reading_num": 2280471,
+        "reading_num": 2284272,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19430,66 +19430,6 @@
           {
             "code": "sz002261",
             "name": "拓维信息"
-          }
-        ]
-      },
-      {
-        "id": 2551447,
-        "title": "三大指数集体低开",
-        "brief": "【三大指数集体低开】财联社12月3日电，沪指低开0.27%，深成指低开0.47%，创业板指低开0.80%，民爆、工业气体、环氧丙烷等板块指数涨幅居前，先进封装、CPO、网络安全等板块指数跌幅居前。",
-        "content": "【三大指数集体低开】财联社12月3日电，沪指低开0.27%，深成指低开0.47%，创业板指低开0.80%，先进封装、CPO、网络安全等板块指数跌幅居前。",
-        "time": 1796261244,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2210701,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": [
-          {
-            "code": "sz399006",
-            "name": "创业板指"
-          }
-        ]
-      },
-      {
-        "id": 2551448,
-        "title": "民爆概念大面积高开 江南化工等多股一字涨停",
-        "brief": "【民爆概念大面积高开 江南化工等多股一字涨停】财联社12月3日电，早盘民爆概念大面积高开，江南化工、北化股份、保利联合、易普力竞价涨停，金奥博、国泰集团、广东宏大等涨幅靠前。消息面上，12月2日国资委正式完成中国特种化工集团工商登记并列入直属央企名录，同步落地兵器系对北化股份控股股东北化研究院集团100%股权及江南化工21.74%股份的托管与拟无偿划转，两家公司实控人将变更为新央企。",
-        "content": "【民爆概念大面积高开 江南化工等多股一字涨停】财联社12月3日电，早盘民爆概念大面积高开，江南化工、北化股份、保利联合、易普力竞价涨停，金奥博、国泰集团、广东宏大等涨幅靠前。消息面上，12月2日国资委正式完成中国特种化工集团工商登记并列入直属央企名录，同步落地兵器系对北化股份控股股东北化研究院集团100%股权及江南化工21.74%股份的托管与拟无偿划转，两家公司实控人将变更为新央企。",
-        "time": 1796261168,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2224485,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": [
-          {
-            "code": "sz002037",
-            "name": "保利联合"
-          },
-          {
-            "code": "sz002246",
-            "name": "北化股份"
-          },
-          {
-            "code": "sh603977",
-            "name": "国泰集团"
-          },
-          {
-            "code": "sz002917",
-            "name": "金奥博"
-          },
-          {
-            "code": "sz002683",
-            "name": "广东宏大"
-          },
-          {
-            "code": "sz002226",
-            "name": "江南化工"
-          },
-          {
-            "code": "sz002096",
-            "name": "易普力"
           }
         ]
       }
@@ -20526,7 +20466,7 @@
                 "id": 2551435,
                 "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
                 "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-                "read_count": "669871",
+                "read_count": "671318",
                 "time": 1796260302
               }
             }
@@ -66441,7 +66381,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 215541,
+          "reading_num": 226092,
           "stock_list": [],
           "plate_list": []
         },
@@ -66455,7 +66395,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 722074,
+          "reading_num": 731693,
           "stock_list": [],
           "plate_list": []
         },
@@ -66469,13 +66409,13 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 1854852,
+          "reading_num": 1859769,
           "stock_list": [],
           "plate_list": []
         }
       ],
       "red_count": 40,
-      "total_count": 75
+      "total_count": 73
     },
     "live_broadcast": {
       "commentary": {
@@ -67041,6 +66981,6 @@
     },
     "unavailable": [],
     "degraded": false,
-    "generated_at": "2026-12-03 21:07:53"
+    "generated_at": "2026-12-03 21:34:31"
   }
 }
