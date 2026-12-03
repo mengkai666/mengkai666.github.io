@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-03 21:34:09",
+    "generated_at": "2026-12-03 22:29:59",
     "report_date": "2026-12-03",
     "target_date": "2026-12-04",
     "market_date": "2026-12-03",
@@ -457,8 +457,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "6bf4e80cfd991982ea29",
-  "observed_at": "2026-12-03T21:34:48+08:00",
+  "snapshot_id": "97cc2b7877b554e54065",
+  "observed_at": "2026-12-03T22:30:32+08:00",
   "alerts": {
     "active": [
       {
