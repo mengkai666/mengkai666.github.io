@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-03 22:29:59",
+    "updated_at": "2026-12-03 22:37:46",
     "date": "2026-12-03",
     "report_date": "2026-12-03",
     "target_date": "2026-12-04",
@@ -1351,7 +1351,7 @@
               "id": 2551435,
               "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
               "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-              "read_count": "674411",
+              "read_count": "674856",
               "time": 1796260302
             }
           }
@@ -6974,10 +6974,10 @@
           "name": "化工",
           "sector_type": "主升连板主线",
           "max_height": 3,
-          "count": 14,
+          "count": 15,
           "continuation_count": 1,
           "sector_up_ratio_pct": 86.5,
-          "composite_score": 98.95
+          "composite_score": 101.95
         },
         {
           "name": "量子科技",
@@ -16138,11 +16138,11 @@
     "mainline_matrix": [
       {
         "name": "化工",
-        "score": 99.0,
+        "score": 102.0,
         "stage": "主升连板主线",
         "tier": "核心强主线",
-        "count": 14,
-        "lead": "最高 3 板 · 涨停 14 家 · 晋级 1 家",
+        "count": 15,
+        "lead": "最高 3 板 · 涨停 15 家 · 晋级 1 家",
         "guide": "聚焦板块前排放量换手活口与均线承接，淘汰后排掉队跟风。"
       },
       {
@@ -17833,7 +17833,7 @@
     "abnormal": {
       "available": true,
       "date": "2026-12-03",
-      "time": 1796308220,
+      "time": 1796308683,
       "many_abnormal_count": 20,
       "tomorrow_triggers": [
         {
@@ -18238,6 +18238,84 @@
     ],
     "live": [
       {
+        "id": 2552465,
+        "title": "财联社12月3日电，日本财务大臣片山皋月表示，已与美国财政部长贝森特举行线上会谈。",
+        "brief": "财联社12月3日电，日本财务大臣片山皋月表示，已与美国财政部长贝森特举行线上会谈。",
+        "content": "财联社12月3日电，日本财务大臣片山皋月表示，已与美国财政部长贝森特举行线上会谈。",
+        "time": 1796308544,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 6830,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552464,
+        "title": "财联社12月3日电，美股KBW银行指数下跌2.2%，势创11月20日以来最大跌幅。",
+        "brief": "财联社12月3日电，美股KBW银行指数下跌2.2%，势创11月20日以来最大跌幅。",
+        "content": "财联社12月3日电，美股KBW银行指数下跌2.2%，势创11月20日以来最大跌幅。",
+        "time": 1796308487,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 6817,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552462,
+        "title": "Anthropic股价上涨6.3% 创上市以来新高",
+        "brief": "【Anthropic股价上涨6.3% 创上市以来新高】财联社12月3日电，Anthropic股价上涨6.3%，报118.855美元/股，创上市以来新高，总市值报1.57万亿美元。",
+        "content": "【Anthropic股价上涨6.3% 创上市以来新高】财联社12月3日电，Anthropic股价上涨6.3%，报118.855美元/股，创上市以来新高，总市值报1.57万亿美元。",
+        "time": 1796308379,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 3409,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552461,
+        "title": "美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前",
+        "brief": "【美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前】美股开盘后，AI硬件及半导体板块表现分化。费城半导体指数涨0.82%，存储芯片股表现强势，闪迪涨6.57%，美光科技涨3.75%，SK海力士涨3.62%，西部数据涨2.64%；AMD涨1.81%，英特尔涨1.83%，博通涨0.26%，台积电涨0.77%。光通信股普遍上涨，Lumentum涨1.74%，Coherent涨1.17%。英伟达逆势跌2.90%，希捷科技跌1.10%。三倍做多半导体ETF（SOXL）涨2.84%。",
+        "content": "【美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前】美股开盘后，AI硬件及半导体板块表现分化。费城半导体指数涨0.82%，存储芯片股表现强势，闪迪涨6.57%，美光科技涨3.75%，SK海力士涨3.62%，西部数据涨2.64%；AMD涨1.81%，英特尔涨1.83%，博通涨0.26%，台积电涨0.77%。光通信股普遍上涨，Lumentum涨1.74%，Coherent涨1.17%。英伟达逆势跌2.90%，希捷科技跌1.10%。三倍做多半导体ETF（SOXL）涨2.84%。",
+        "time": 1796308310,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 11240,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552460,
+        "title": "利弗莫尔中概股龙头指数盘初下跌0.5%",
+        "brief": "财联社12月3日电，利弗莫尔中概股龙头指数盘初下跌0.5%。",
+        "content": "【利弗莫尔中概股龙头指数盘初下跌0.5%】财联社12月3日电，利弗莫尔中概股龙头指数盘初下跌0.5%。成分股中，富途跌3.62%，理想汽车跌2.72%，金山云跌2.26%，名创优品跌2.24%，携程跌2.16%。",
+        "time": 1796308286,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 11341,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2552459,
+        "title": "美股纳指低开0.5% 加密货币概念股大幅下挫",
+        "brief": "【美股纳指低开0.5% 加密货币概念股大幅下挫】美股三大指数集体低开，道琼斯指数跌0.95%，标普500指数跌0.69%，纳斯达克综合指数跌0.50%。加密货币概念股大幅下挫，Strategy跌超13%，Circle跌超8%，Coinbase跌超10%。美股量子计算、网络安全板块走强，IonQ涨超6%，D-Wave Quantum涨超6%，Cloudflare涨超10%，派拓网络涨超10%。美股“科技七巨头”普跌，苹果股价下跌0.81%，英伟达股价下跌2.91%，谷歌-C股价下跌0.47%，微软股价下跌1.61%，亚马逊股价下跌1.68%，特斯拉股价下跌0.89%，Meta股价下跌1.68%。",
+        "content": "【美股纳指低开0.5% 加密货币概念股大幅下挫】财联社12月3日电，美股三大指数集体低开，道琼斯指数跌0.95%，标普500指数跌0.69%，纳斯达克综合指数跌0.50%。加密货币概念股大幅下挫，Strategy跌超13%，Circle跌超8%，Coinbase跌超10%。美股量子计算、网络安全板块走强，IonQ涨超6%，D-Wave Quantum涨超6%，Cloudflare涨超10%，派拓网络涨超10%。美股“科技七巨头”普跌，苹果股价下跌0.81%，英伟达股价下跌2.91%，谷歌-C股价下跌0.47%，微软股价下跌1.61%，亚马逊股价下跌1.68%，特斯拉股价下跌0.89%，Meta股价下跌1.68%。",
+        "time": 1796308247,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 4932,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2552457,
         "title": "墨西哥总统辛鲍姆：对与美国达成贸易协议持乐观态度 寻求降低汽车、铝和钢铁关税",
         "brief": "【墨西哥总统辛鲍姆：对与美国达成贸易协议持乐观态度 寻求降低汽车、铝和钢铁关税】财联社12月3日电，墨西哥总统辛鲍姆表示，墨西哥经济部长在会谈后称，对墨西哥与美国达成贸易协议持乐观态度。辛鲍姆表示，墨方正寻求美国降低对汽车、铝和钢铁产品征收的关税。",
@@ -18245,7 +18323,7 @@
         "time": 1796307764,
         "level": "C",
         "is_red": false,
-        "reading_num": 8547,
+        "reading_num": 11744,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18258,7 +18336,7 @@
         "time": 1796307666,
         "level": "C",
         "is_red": false,
-        "reading_num": 12588,
+        "reading_num": 15757,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18271,7 +18349,7 @@
         "time": 1796307211,
         "level": "C",
         "is_red": false,
-        "reading_num": 7745,
+        "reading_num": 9848,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18284,7 +18362,7 @@
         "time": 1796307130,
         "level": "C",
         "is_red": false,
-        "reading_num": 9590,
+        "reading_num": 11726,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18310,7 +18388,7 @@
         "time": 1796306768,
         "level": "C",
         "is_red": false,
-        "reading_num": 13600,
+        "reading_num": 16668,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18323,7 +18401,7 @@
         "time": 1796306645,
         "level": "C",
         "is_red": false,
-        "reading_num": 11258,
+        "reading_num": 14296,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18336,7 +18414,7 @@
         "time": 1796306477,
         "level": "C",
         "is_red": false,
-        "reading_num": 19739,
+        "reading_num": 22055,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18354,7 +18432,7 @@
         "time": 1796306463,
         "level": "C",
         "is_red": false,
-        "reading_num": 12959,
+        "reading_num": 17129,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18367,7 +18445,7 @@
         "time": 1796306193,
         "level": "C",
         "is_red": false,
-        "reading_num": 16447,
+        "reading_num": 19578,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18380,7 +18458,7 @@
         "time": 1796306180,
         "level": "C",
         "is_red": false,
-        "reading_num": 16930,
+        "reading_num": 20555,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18393,7 +18471,7 @@
         "time": 1796305954,
         "level": "C",
         "is_red": false,
-        "reading_num": 16149,
+        "reading_num": 20643,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18406,7 +18484,7 @@
         "time": 1796305837,
         "level": "C",
         "is_red": false,
-        "reading_num": 23913,
+        "reading_num": 26315,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18432,7 +18510,7 @@
         "time": 1796305757,
         "level": "C",
         "is_red": false,
-        "reading_num": 23631,
+        "reading_num": 26505,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18445,7 +18523,7 @@
         "time": 1796305704,
         "level": "C",
         "is_red": false,
-        "reading_num": 21784,
+        "reading_num": 24298,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18458,7 +18536,7 @@
         "time": 1796305525,
         "level": "C",
         "is_red": false,
-        "reading_num": 18958,
+        "reading_num": 21512,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18471,7 +18549,7 @@
         "time": 1796305453,
         "level": "C",
         "is_red": false,
-        "reading_num": 23227,
+        "reading_num": 25700,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18489,7 +18567,7 @@
         "time": 1796305362,
         "level": "B",
         "is_red": true,
-        "reading_num": 21902,
+        "reading_num": 24729,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18502,7 +18580,7 @@
         "time": 1796305046,
         "level": "C",
         "is_red": false,
-        "reading_num": 22132,
+        "reading_num": 25293,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18515,7 +18593,7 @@
         "time": 1796305038,
         "level": "C",
         "is_red": false,
-        "reading_num": 26000,
+        "reading_num": 30006,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18528,7 +18606,7 @@
         "time": 1796304712,
         "level": "C",
         "is_red": false,
-        "reading_num": 25415,
+        "reading_num": 27314,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18541,7 +18619,7 @@
         "time": 1796304614,
         "level": "B",
         "is_red": true,
-        "reading_num": 24109,
+        "reading_num": 27114,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18554,7 +18632,7 @@
         "time": 1796303970,
         "level": "C",
         "is_red": false,
-        "reading_num": 31945,
+        "reading_num": 35422,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18567,7 +18645,7 @@
         "time": 1796303960,
         "level": "C",
         "is_red": false,
-        "reading_num": 32317,
+        "reading_num": 35001,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18580,7 +18658,7 @@
         "time": 1796303876,
         "level": "C",
         "is_red": false,
-        "reading_num": 34803,
+        "reading_num": 37027,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18593,7 +18671,7 @@
         "time": 1796303539,
         "level": "B",
         "is_red": true,
-        "reading_num": 32703,
+        "reading_num": 34803,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18606,7 +18684,7 @@
         "time": 1796303505,
         "level": "C",
         "is_red": false,
-        "reading_num": 35321,
+        "reading_num": 37618,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18619,7 +18697,7 @@
         "time": 1796303411,
         "level": "C",
         "is_red": false,
-        "reading_num": 37785,
+        "reading_num": 42594,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18632,7 +18710,7 @@
         "time": 1796303060,
         "level": "C",
         "is_red": false,
-        "reading_num": 42082,
+        "reading_num": 44632,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18645,7 +18723,7 @@
         "time": 1796302953,
         "level": "B",
         "is_red": true,
-        "reading_num": 42189,
+        "reading_num": 45130,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18667,7 +18745,7 @@
         "time": 1796302862,
         "level": "C",
         "is_red": false,
-        "reading_num": 42795,
+        "reading_num": 46913,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18680,7 +18758,7 @@
         "time": 1796302803,
         "level": "C",
         "is_red": false,
-        "reading_num": 38337,
+        "reading_num": 42148,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18693,7 +18771,7 @@
         "time": 1796302759,
         "level": "B",
         "is_red": true,
-        "reading_num": 40768,
+        "reading_num": 43103,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18706,7 +18784,7 @@
         "time": 1796302575,
         "level": "B",
         "is_red": true,
-        "reading_num": 53944,
+        "reading_num": 57790,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18717,71 +18795,6 @@
         ]
       },
       {
-        "id": 2552401,
-        "title": "财联社12月3日电，美元/日元延续跌势，下跌0.4%，至160.19，创日内新低。",
-        "brief": "财联社12月3日电，美元/日元延续跌势，下跌0.4%，至160.19，创日内新低。",
-        "content": "财联社12月3日电，美元/日元延续跌势，下跌0.4%，至160.19，创日内新低。",
-        "time": 1796302517,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 60218,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552399,
-        "title": "财联社12月3日电，Quantum X Labs响应美国政府推动抗量子加密的号召，利用IBM和IonQ技术展示加密破解突破。",
-        "brief": "财联社12月3日电，Quantum X Labs响应美国政府推动抗量子加密的号召，利用IBM和IonQ技术展示加密破解突破。",
-        "content": "财联社12月3日电，Quantum X Labs响应美国政府推动抗量子加密的号召，利用IBM和IonQ技术展示加密破解突破。",
-        "time": 1796302218,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 70925,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552398,
-        "title": "粤港澳大湾区五大机场在香港签署备忘录推动入境游合作",
-        "brief": "【粤港澳大湾区五大机场在香港签署备忘录推动入境游合作】财联社12月3日电，粤港澳大湾区五大机场管理层3日在香港举行会议并签署备忘录，探讨加强入境旅游合作。本次会议由香港国际机场主办，以“加强大湾区机场联动 推动入境旅游高质量增长”为主题。香港、广州、深圳、澳门及珠海五大机场管理机构负责人出席会议。根据备忘录，五大机场将在航线网络、客源组织及跨境通达等方面建立更紧密的合作关系，促进“航空+旅游”融合，全面提升区域接待能力与国际竞争力。同时，各方将增强大湾区整体对外连接能力，联合开发跨城市旅游产品，加强机场与口岸、交通及旅游服务协作。",
-        "content": "【粤港澳大湾区五大机场在香港签署备忘录推动入境游合作】财联社12月3日电，粤港澳大湾区五大机场管理层3日在香港举行会议并签署备忘录，探讨加强入境旅游合作。本次会议由香港国际机场主办，以“加强大湾区机场联动 推动入境旅游高质量增长”为主题。香港、广州、深圳、澳门及珠海五大机场管理机构负责人出席会议。根据备忘录，五大机场将在航线网络、客源组织及跨境通达等方面建立更紧密的合作关系，促进“航空+旅游”融合，全面提升区域接待能力与国际竞争力。同时，各方将增强大湾区整体对外连接能力，联合开发跨城市旅游产品，加强机场与口岸、交通及旅游服务协作。 （新华社）",
-        "time": 1796302134,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 77259,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552396,
-        "title": "财联社12月3日电，英伟达盘前跌幅扩大至4%，报145.6美元/股。",
-        "brief": "财联社12月3日电，英伟达盘前跌幅扩大至4%，报145.6美元/股。",
-        "content": "财联社12月3日电，英伟达盘前跌幅扩大至4%，报145.6美元/股。",
-        "time": 1796301972,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 78846,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2552395,
-        "title": "以太坊基金会关联钱包抛售2800枚以太坊",
-        "brief": "【以太坊基金会关联钱包抛售2800枚以太坊】财联社12月3日电，据监测，在过去25分钟内，与以太坊基金会关联的钱包（0x5CBC）以1501美元的均价抛售了2800枚ETH，价值420万美元。",
-        "content": "【以太坊基金会关联钱包抛售2800枚以太坊】财联社12月3日电，据监测，在过去25分钟内，与以太坊基金会关联的钱包（0x5CBC）以1501美元的均价抛售了2800枚ETH，价值420万美元。",
-        "time": 1796301871,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 92001,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
         "id": 2552375,
         "title": "先导基电：子公司签署9.72亿元SOFC金属连接体采购订单",
         "brief": "【先导基电：子公司签署9.72亿元SOFC金属连接体采购订单】财联社12月3日电，先导基电(600641.SH)公告称，公司子公司香港万导近日与重要客户签订日常经营采购订单，向其销售固体氧化物燃料电池(SOFC)金属连接体，订单总金额1.45亿美元，折合人民币约9.72亿元。订单履约期限至2027年12月31日。本次交易为公司子公司承接境外重要客户的采购订单，有助于提升公司全球供应链核心竞争力，预计将在订单履行期内对公司经营业绩有积极影响。",
@@ -18789,7 +18802,7 @@
         "time": 1796300134,
         "level": "B",
         "is_red": true,
-        "reading_num": 168724,
+        "reading_num": 171833,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18807,7 +18820,7 @@
         "time": 1796299863,
         "level": "B",
         "is_red": true,
-        "reading_num": 183959,
+        "reading_num": 186517,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18820,7 +18833,7 @@
         "time": 1796298968,
         "level": "B",
         "is_red": true,
-        "reading_num": 247696,
+        "reading_num": 250205,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18833,7 +18846,7 @@
         "time": 1796297381,
         "level": "B",
         "is_red": true,
-        "reading_num": 318512,
+        "reading_num": 321272,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18851,7 +18864,7 @@
         "time": 1796297161,
         "level": "B",
         "is_red": true,
-        "reading_num": 311442,
+        "reading_num": 314025,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18869,7 +18882,7 @@
         "time": 1796297002,
         "level": "B",
         "is_red": true,
-        "reading_num": 335436,
+        "reading_num": 339813,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18887,7 +18900,7 @@
         "time": 1796296051,
         "level": "B",
         "is_red": true,
-        "reading_num": 374155,
+        "reading_num": 376970,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18905,7 +18918,7 @@
         "time": 1796295667,
         "level": "B",
         "is_red": true,
-        "reading_num": 414519,
+        "reading_num": 418419,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18923,7 +18936,7 @@
         "time": 1796294242,
         "level": "B",
         "is_red": true,
-        "reading_num": 480622,
+        "reading_num": 483510,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18936,7 +18949,7 @@
         "time": 1796293432,
         "level": "B",
         "is_red": true,
-        "reading_num": 497716,
+        "reading_num": 499416,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18954,7 +18967,7 @@
         "time": 1796292097,
         "level": "B",
         "is_red": true,
-        "reading_num": 532605,
+        "reading_num": 535801,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18967,7 +18980,7 @@
         "time": 1796291627,
         "level": "B",
         "is_red": true,
-        "reading_num": 601676,
+        "reading_num": 605120,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18985,7 +18998,7 @@
         "time": 1796291544,
         "level": "B",
         "is_red": true,
-        "reading_num": 563985,
+        "reading_num": 567681,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18998,7 +19011,7 @@
         "time": 1796290662,
         "level": "B",
         "is_red": true,
-        "reading_num": 649292,
+        "reading_num": 652728,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19011,7 +19024,7 @@
         "time": 1796289737,
         "level": "B",
         "is_red": true,
-        "reading_num": 623578,
+        "reading_num": 626468,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19029,7 +19042,7 @@
         "time": 1796289079,
         "level": "B",
         "is_red": true,
-        "reading_num": 650153,
+        "reading_num": 653176,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19042,7 +19055,7 @@
         "time": 1796288584,
         "level": "B",
         "is_red": true,
-        "reading_num": 750369,
+        "reading_num": 752715,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19055,7 +19068,7 @@
         "time": 1796288374,
         "level": "B",
         "is_red": true,
-        "reading_num": 675128,
+        "reading_num": 677501,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19073,7 +19086,7 @@
         "time": 1796288107,
         "level": "B",
         "is_red": true,
-        "reading_num": 696210,
+        "reading_num": 698786,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19086,7 +19099,7 @@
         "time": 1796287381,
         "level": "B",
         "is_red": true,
-        "reading_num": 738334,
+        "reading_num": 740295,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19104,7 +19117,7 @@
         "time": 1796286202,
         "level": "B",
         "is_red": true,
-        "reading_num": 804056,
+        "reading_num": 806331,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19117,7 +19130,7 @@
         "time": 1796282588,
         "level": "B",
         "is_red": true,
-        "reading_num": 1046489,
+        "reading_num": 1048233,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19130,7 +19143,7 @@
         "time": 1796282182,
         "level": "B",
         "is_red": true,
-        "reading_num": 1101052,
+        "reading_num": 1102628,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19156,7 +19169,7 @@
         "time": 1796281299,
         "level": "B",
         "is_red": true,
-        "reading_num": 1226118,
+        "reading_num": 1227985,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19174,7 +19187,7 @@
         "time": 1796278200,
         "level": "B",
         "is_red": true,
-        "reading_num": 1416207,
+        "reading_num": 1418503,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19228,7 +19241,7 @@
         "time": 1796277434,
         "level": "B",
         "is_red": true,
-        "reading_num": 1503486,
+        "reading_num": 1504848,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19241,7 +19254,7 @@
         "time": 1796277114,
         "level": "B",
         "is_red": true,
-        "reading_num": 1489296,
+        "reading_num": 1491493,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19259,7 +19272,7 @@
         "time": 1796270773,
         "level": "B",
         "is_red": true,
-        "reading_num": 1871316,
+        "reading_num": 1872486,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19272,7 +19285,7 @@
         "time": 1796269720,
         "level": "B",
         "is_red": true,
-        "reading_num": 1706200,
+        "reading_num": 1707839,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19298,7 +19311,7 @@
         "time": 1796268711,
         "level": "B",
         "is_red": true,
-        "reading_num": 1899105,
+        "reading_num": 1900901,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19316,87 +19329,7 @@
         "time": 1796268085,
         "level": "B",
         "is_red": true,
-        "reading_num": 1948557,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2551558,
-        "title": "财联社12月3日电，广期所钯期货主力合约大涨9%，报229.25元/克。",
-        "brief": "财联社12月3日电，广期所钯期货主力合约大涨9%，报229.25元/克。",
-        "content": "财联社12月3日电，广期所钯期货主力合约大涨9%，报229.25元/克。",
-        "time": 1796266073,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 1900118,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2551488,
-        "title": "化工板块持续走高 十余只成分股涨停",
-        "brief": "【化工板块持续走高 十余只成分股涨停】财联社12月3日电，化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停，康普化学、雅本化学、美邦科技、佳先股份均涨超10%。",
-        "content": "【化工板块持续走高 十余只成分股涨停】财联社12月3日电，化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停，康普化学、雅本化学、美邦科技、佳先股份均涨超10%。消息面上，国务院国资委发布公告，经国务院批准，组建中国特种化工集团有限公司。",
-        "time": 1796263315,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2066901,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": [
-          {
-            "code": "920489.BJ",
-            "name": "佳先股份"
-          },
-          {
-            "code": "sz301518",
-            "name": "长华化学"
-          },
-          {
-            "code": "sz301212",
-            "name": "联盛化学"
-          },
-          {
-            "code": "920033.BJ",
-            "name": "康普化学"
-          },
-          {
-            "code": "sz300641",
-            "name": "正丹股份"
-          },
-          {
-            "code": "920471.BJ",
-            "name": "美邦科技"
-          },
-          {
-            "code": "sz300261",
-            "name": "雅本化学"
-          },
-          {
-            "code": "sh600722",
-            "name": "金牛化工"
-          },
-          {
-            "code": "920304.BJ",
-            "name": "迪尔化工"
-          },
-          {
-            "code": "sz000525",
-            "name": "红太阳"
-          }
-        ]
-      },
-      {
-        "id": 2551479,
-        "title": "潘功胜：进一步完善人工智能企业融资支持体系 提升融资对科技创新的支持强度和多元化水平",
-        "brief": "【潘功胜：稳妥推进人工智能在金融领域的应用】财联社12月3日电，中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上表示，中国人民银行将继续加强研究，分析评估人工智能对经济增长、货币政策和金融稳定的影响。进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。稳妥推进人工智能在金融领域的应用，包括在辅助开展货币政策形势分析，金融风险识别，金融监管服务等领域的应用。",
-        "content": "【潘功胜：进一步完善人工智能企业融资支持体系 提升融资对科技创新的支持强度和多元化水平】财联社12月3日电，中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上表示，中国人民银行将继续加强研究，分析评估人工智能对经济增长、货币政策和金融稳定的影响。进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。稳妥推进人工智能在金融领域的应用，包括在辅助开展货币政策形势分析，金融风险识别，金融监管服务等领域的应用。",
-        "time": 1796262430,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2219847,
+        "reading_num": 1950413,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20434,7 +20367,7 @@
                 "id": 2551435,
                 "title": "国产算力链热度持续扩散，留意华为算力短期分化加剧",
                 "img": "https://image.cls.cn/images/20261203/0Pa17u0cXj_2500x1500.jpg",
-                "read_count": "674437",
+                "read_count": "674905",
                 "time": 1796260302
               }
             }
@@ -66349,7 +66282,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 247696,
+          "reading_num": 250205,
           "stock_list": [],
           "plate_list": []
         },
@@ -66363,7 +66296,7 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 750369,
+          "reading_num": 752715,
           "stock_list": [],
           "plate_list": []
         },
@@ -66377,13 +66310,13 @@
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 1871316,
+          "reading_num": 1872486,
           "stock_list": [],
           "plate_list": []
         }
       ],
       "red_count": 40,
-      "total_count": 74
+      "total_count": 72
     },
     "live_broadcast": {
       "commentary": {
@@ -66700,113 +66633,128 @@
           "name": "纳斯达克",
           "kind": "index",
           "a_theme": "AI算力/科技成长",
-          "last_px": 24689.01,
-          "chg_pct": 0.0,
-          "chg_str": "+0.00%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 24604.32,
+          "chg_pct": -0.34,
+          "chg_str": "-0.34%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "us.INX",
           "name": "标普500",
           "kind": "index",
           "a_theme": "全球风险偏好",
-          "last_px": 7401.26,
-          "chg_pct": 0.0,
-          "chg_str": "+0.00%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 7360.38,
+          "chg_pct": -0.55,
+          "chg_str": "-0.55%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "us.DJI",
           "name": "道琼斯",
           "kind": "index",
           "a_theme": "传统周期/价值",
-          "last_px": 51257.32,
-          "chg_pct": 0.0,
-          "chg_str": "+0.00%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 50823.78,
+          "chg_pct": -0.85,
+          "chg_str": "-0.85%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usNVDA",
           "name": "英伟达",
           "kind": "stock",
           "a_theme": "GPU/算力芯片/CPO",
-          "last_px": 146.12,
-          "chg_pct": -3.69,
-          "chg_str": "-3.69%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 147.55,
+          "chg_pct": -2.75,
+          "chg_str": "-2.75%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usTSLA",
           "name": "特斯拉",
           "kind": "stock",
           "a_theme": "人形机器人/智能驾驶",
-          "last_px": 420.12,
-          "chg_pct": -1.05,
-          "chg_str": "-1.05%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 422.08,
+          "chg_pct": -0.59,
+          "chg_str": "-0.59%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usMU",
           "name": "美光科技",
           "kind": "stock",
           "a_theme": "存储芯片/HBM",
-          "last_px": 738.25,
-          "chg_pct": 2.6,
-          "chg_str": "+2.60%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 744.72,
+          "chg_pct": 3.5,
+          "chg_str": "+3.50%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usAMD",
           "name": "超威半导体",
           "kind": "stock",
           "a_theme": "AI芯片/服务器",
-          "last_px": 465.13,
-          "chg_pct": 1.61,
-          "chg_str": "+1.61%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 474.8,
+          "chg_pct": 3.72,
+          "chg_str": "+3.72%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usAVGO",
           "name": "博通",
           "kind": "stock",
           "a_theme": "光通信/高速互联/ASIC",
-          "last_px": 342.97,
-          "chg_pct": 0.77,
-          "chg_str": "+0.77%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 341.7,
+          "chg_pct": 0.39,
+          "chg_str": "+0.39%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usTSM",
           "name": "台积电",
           "kind": "stock",
           "a_theme": "晶圆代工/光刻机设备",
-          "last_px": 370.73,
-          "chg_pct": 0.03,
-          "chg_str": "+0.03%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 374.48,
+          "chg_pct": 1.04,
+          "chg_str": "+1.04%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usAAPL",
           "name": "苹果",
           "kind": "stock",
           "a_theme": "消费电子/端侧AI",
-          "last_px": 348.99,
-          "chg_pct": -0.56,
-          "chg_str": "-0.56%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 347.56,
+          "chg_pct": -0.97,
+          "chg_str": "-0.97%",
+          "time": "2026-12-03 09:37:59"
         },
         {
           "symbol": "usBABA",
           "name": "阿里巴巴",
           "kind": "stock",
           "a_theme": "中概电商/国产AI云",
-          "last_px": 88.32,
-          "chg_pct": 0.08,
-          "chg_str": "+0.08%",
-          "time": "2026-12-03 09:30:00"
+          "last_px": 87.06,
+          "chg_pct": -1.34,
+          "chg_str": "-1.34%",
+          "time": "2026-12-03 09:37:59"
         }
       ],
       "news": [
+        {
+          "title": "Anthropic股价上涨6.3% 创上市以来新高",
+          "time": 1796308379,
+          "level": "B"
+        },
+        {
+          "title": "美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前",
+          "time": 1796308310,
+          "level": "B"
+        },
+        {
+          "title": "美股纳指低开0.5% 加密货币概念股大幅下挫",
+          "time": 1796308247,
+          "level": "B"
+        },
         {
           "title": "美股盘前要闻一览：比特币跳水失守5.1万美元；量子计算、网络安全概念股大涨；马斯克旗下晶圆厂拟向阿斯麦订购400亿美元光刻机",
           "time": 1796302759,
@@ -66816,21 +66764,6 @@
           "title": "财联社12月3日电，加密货币概念股美股盘前走低，Strategy大跌近10%，Circle跌超8%，Coinbase跌超7%。",
           "time": 1796289079,
           "level": "B"
-        },
-        {
-          "title": "高盛上调美光评级至“买入” 目标价却下调至1100美元",
-          "time": 1796306180,
-          "level": "C"
-        },
-        {
-          "title": "美联储2027年票委轮换在即 两大地区联储人事存悬念",
-          "time": 1796305757,
-          "level": "C"
-        },
-        {
-          "title": "财联社12月3日电，英伟达盘前跌幅扩大至4%，报145.6美元/股。",
-          "time": 1796301972,
-          "level": "C"
         }
       ],
       "mappings": [
@@ -66839,11 +66772,11 @@
           "direction": "外盘承压警示",
           "is_positive": false,
           "us_drivers": [
-            "纳斯达克 +0.00%",
-            "英伟达 -3.69%",
-            "博通 +0.77%"
+            "纳斯达克 -0.34%",
+            "英伟达 -2.75%",
+            "博通 +0.39%"
           ],
-          "news_headline": "财联社12月3日电，英伟达盘前跌幅扩大至4%，报145.6美元/股。",
+          "news_headline": "Anthropic股价上涨6.3% 创上市以来新高",
           "a_sectors": [
             "华为概念",
             "算力",
@@ -66862,11 +66795,11 @@
           "direction": "强催化共振",
           "is_positive": true,
           "us_drivers": [
-            "美光科技 +2.60%",
-            "超威半导体 +1.61%",
-            "台积电 +0.03%"
+            "美光科技 +3.50%",
+            "超威半导体 +3.72%",
+            "台积电 +1.04%"
           ],
-          "news_headline": "",
+          "news_headline": "美股AI硬件股开盘多数上涨 闪迪、美光及SK海力士涨幅居前",
           "a_sectors": [
             "芯片",
             "半导体材料(+1.80%)",
@@ -66885,8 +66818,8 @@
           "direction": "外盘承压警示",
           "is_positive": false,
           "us_drivers": [
-            "特斯拉 -1.05%",
-            "苹果 -0.56%"
+            "特斯拉 -0.59%",
+            "苹果 -0.97%"
           ],
           "news_headline": "",
           "a_sectors": [
@@ -66902,19 +66835,19 @@
           "tactic": "外盘相关品种走弱，早盘警惕 A 股对应方向低开分歧，避免逆势抄底。"
         },
         {
-          "theme": "美联储政策动向 · 宽流动性偏暖",
-          "direction": "强催化共振",
-          "is_positive": true,
+          "theme": "美联储政策动向 · 流动性收紧承压",
+          "direction": "外盘承压警示",
+          "is_positive": false,
           "us_drivers": [
-            "道琼斯 +0.00%",
-            "标普500 +0.00%"
+            "道琼斯 -0.85%",
+            "标普500 -0.55%"
           ],
           "news_headline": "美联储2027年票委轮换在即 两大地区联储人事存悬念",
           "a_sectors": [
             "贵金属 / 有色资源"
           ],
           "a_stocks": [],
-          "tactic": "隔夜催化显著，早盘观察 A 股对应板块竞价高开后换手承接，只做前排核心拒绝后排跟风兑现。"
+          "tactic": "外盘相关品种走弱，早盘警惕 A 股对应方向低开分歧，避免逆势抄底。"
         }
       ]
     },
@@ -66949,6 +66882,6 @@
     },
     "unavailable": [],
     "degraded": false,
-    "generated_at": "2026-12-03 22:30:20"
+    "generated_at": "2026-12-03 22:38:03"
   }
 }
