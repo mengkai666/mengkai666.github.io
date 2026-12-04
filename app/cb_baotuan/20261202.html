@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-report-date="2026-12-02" data-report-theme="mainline" data-report-theme-revision="76c1bdd2ffa14eb9"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh-CN" data-report-date="2026-12-02" data-report-theme="mainline" data-report-theme-revision="94c764d064dc8ed3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>可转债同日观察与条件预案 · 2026-12-02</title><style>html,body{margin:0;background:#0d1117}
 .cb-report{--cb-bg:#161b22;--cb-panel:#0d1117;--cb-line:#30363d;--cb-text:#f0f6fc;--cb-muted:#8b949e;--cb-accent:#58a6ff;--cb-warn:#e3b341;color:var(--cb-text);font:14px/1.75 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Microsoft YaHei UI','Microsoft YaHei',sans-serif;overflow-wrap:anywhere}
 .cb-report *{box-sizing:border-box;min-width:0}.cb-report a{color:var(--cb-accent);text-underline-offset:4px}.cb-report a:focus-visible,.cb-report summary:focus-visible,.cb-scroll:focus-visible{outline:2px solid var(--cb-warn);outline-offset:4px}
@@ -72,7 +72,13 @@ html[data-report-theme="mainline"] {
   --border-color: var(--rt-border);
   --text: var(--rt-text);
   --text-primary: var(--rt-text);
+  --text-main: var(--rt-text);
+  --text-bright: var(--rt-text);
+  --text-white: var(--rt-text);
   --text-secondary: var(--rt-muted);
+  --text-sub: var(--rt-muted);
+  --bg-secondary: var(--rt-well);
+  --border-subtle: var(--rt-border);
   --muted: var(--rt-muted);
   --accent-blue: var(--rt-link);
   --accent-red: var(--rt-up);
@@ -231,14 +237,14 @@ html[data-report-theme="mainline"] h2[id] {
   scroll-margin-top: 76px;
 }
 
-/* Top Navigation Dock (Unified Glass Zinc Utility Bar) */
-html[data-report-theme="mainline"] .top-nav,
+/* Top Navigation Dock (Unified Glass Zinc Utility Bar - higher specificity to beat body styles) */
+html[data-report-theme="mainline"]:root body .top-nav,
 html[data-report-theme="mainline"] .report-nav,
 html[data-report-theme="mainline"] .topbar,
 html[data-report-theme="mainline"] .nav-bar,
 html[data-report-theme="mainline"] header.nav,
 html[data-report-theme="mainline"] body > nav {
-  background: color-mix(in srgb, var(--rt-surface) 90%, transparent) !important;
+  background: color-mix(in srgb, var(--rt-surface) 92%, transparent) !important;
   border: 1px solid var(--rt-border) !important;
   border-radius: 10px !important;
   backdrop-filter: blur(12px);
@@ -247,13 +253,8 @@ html[data-report-theme="mainline"] body > nav {
   padding: 8px 14px !important;
 }
 
-html[data-report-theme="mainline"] .top-nav {
+html[data-report-theme="mainline"]:root body .top-nav {
   max-width: 1420px;
-  display: flex !important;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
 }
 
 html[data-report-theme="mainline"] .top-nav-pills,
@@ -265,7 +266,7 @@ html[data-report-theme="mainline"] .nav-links {
   gap: 6px;
 }
 
-html[data-report-theme="mainline"] .top-nav a,
+html[data-report-theme="mainline"]:root body .top-nav a,
 html[data-report-theme="mainline"] .report-nav a,
 html[data-report-theme="mainline"] .top-nav .nav-item,
 html[data-report-theme="mainline"] body > nav a {
@@ -276,24 +277,24 @@ html[data-report-theme="mainline"] body > nav a {
   padding: 4px 10px !important;
   border-radius: 6px !important;
   border: 1px solid var(--rt-border) !important;
-  background: transparent !important;
+  background: var(--rt-well) !important;
   color: var(--rt-text-sec) !important;
   font-size: 12px !important;
-  font-weight: 500 !important;
+  font-weight: 550 !important;
   text-decoration: none !important;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
-html[data-report-theme="mainline"] .top-nav a:hover,
+html[data-report-theme="mainline"]:root body .top-nav a:hover,
 html[data-report-theme="mainline"] .report-nav a:hover,
 html[data-report-theme="mainline"] body > nav a:hover {
-  background: var(--rt-soft) !important;
+  background: var(--rt-hover) !important;
   border-color: var(--rt-border-strong) !important;
   color: var(--rt-text) !important;
   transform: none !important;
 }
 
-html[data-report-theme="mainline"] .top-nav a.active,
+html[data-report-theme="mainline"]:root body .top-nav a.active,
 html[data-report-theme="mainline"] .top-nav .nav-item.active,
 html[data-report-theme="mainline"] .top-nav span[style*="rgba(88,166,255"],
 html[data-report-theme="mainline"] .report-nav a.active {
@@ -607,8 +608,9 @@ html[data-report-theme="mainline"] .dbd-kpi.dbd-yellow {
   color: var(--rt-warn) !important;
 }
 
-html[data-report-theme="mainline"] .dbd-pb-title {
+html[data-report-theme="mainline"]:root body .dbd-pb-title {
   border-left: none !important;
+  border-left-width: 0 !important;
   padding-left: 0 !important;
   color: var(--rt-text) !important;
 }
@@ -673,6 +675,24 @@ html[data-report-theme="mainline"] td {
 
 html[data-report-theme="mainline"] tbody tr:hover td {
   background: var(--rt-hover) !important;
+}
+
+/* Override global legacy tr:nth-child(2n) { background:#1b2128 } in both Dark & Light modes */
+html[data-report-theme="mainline"]:root body table tr,
+html[data-report-theme="mainline"]:root body table tr:nth-child(2n),
+html[data-report-theme="mainline"]:root body table tr:nth-child(even),
+html[data-report-theme="mainline"]:root body table tr:nth-child(odd) {
+  background: transparent !important;
+}
+html[data-report-theme="mainline"]:root body table tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--rt-soft) 50%, transparent) !important;
+}
+html[data-report-theme="mainline"]:root body table tbody tr:hover td {
+  background: var(--rt-hover) !important;
+}
+html[data-report-theme="mainline"]:root body table th {
+  background: var(--rt-soft) !important;
+  color: var(--rt-muted) !important;
 }
 
 html[data-report-theme="mainline"] td.report-num,
@@ -823,6 +843,9 @@ html[data-report-theme="mainline"] [style*="border: 1px solid #54718f"] {
   border-color: var(--rt-border) !important;
 }
 
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0f6fc"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #f0f6fc"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#dbe7f3"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf3"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #e6edf3"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#c9d1d9"],
@@ -835,6 +858,7 @@ html[data-report-theme="mainline"][data-color-mode="light"] [data-wc-preserve-sk
   color: var(--rt-text) !important;
 }
 
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#b1bac4"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#8b949e"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #8b949e"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#9aa7b4"],
@@ -845,19 +869,112 @@ html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #9aa
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#58a6ff"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #58a6ff"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79b8ff"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79c0ff"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#00cccc"],
 html[data-report-theme="mainline"][data-color-mode="light"] .fp-plate {
   color: var(--rt-link) !important;
 }
 
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#bc8cff"] {
+  color: #7c3aed !important;
+}
+
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffcc00"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffd700"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e3b341"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#d29922"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0883e"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8b66a"],
 html[data-report-theme="mainline"][data-color-mode="light"] .fp-name {
   color: var(--rt-warn) !important;
 }
 
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff8888"],
 html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff7b72"],
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f85149"],
 html[data-report-theme="mainline"][data-color-mode="light"] .fp-stop {
   color: var(--rt-up) !important;
+}
+
+/* Hot Theme Section (.hot-theme-section) dual-mode overrides */
+html[data-report-theme="mainline"]:root body .hot-theme-section {
+  --ht-bg: var(--rt-surface) !important;
+  --ht-card: var(--rt-well) !important;
+  --ht-line: var(--rt-border) !important;
+  --ht-text: var(--rt-text-sec) !important;
+  --ht-accent: var(--rt-link) !important;
+  --ht-muted: var(--rt-muted) !important;
+  background: var(--rt-surface) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-radius: 10px !important;
+  color: var(--rt-text-sec) !important;
+}
+html[data-report-theme="mainline"]:root body .hot-theme-section h2,
+html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card h3,
+html[data-report-theme="mainline"]:root body .hot-theme-section .theme-verdict {
+  color: var(--rt-text) !important;
+}
+html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card,
+html[data-report-theme="mainline"]:root body .hot-theme-section .theme-focus-item,
+html[data-report-theme="mainline"]:root body .hot-theme-section .theme-thesis {
+  background: var(--rt-well) !important;
+  border: 1px solid var(--rt-border) !important;
+  border-left-width: 1px !important;
+}
+html[data-report-theme="mainline"]:root body .hot-theme-section .theme-follow {
+  color: var(--rt-muted) !important;
+}
+html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .learned-theme-card header span,
+html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-metric,
+html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-cooling b {
+  color: var(--rt-warn) !important;
+}
+
+/* Portal Page (.wrap / publish_site.py) dual-mode overrides */
+html[data-report-theme="mainline"]:root body .hero,
+html[data-report-theme="mainline"]:root body .verdict,
+html[data-report-theme="mainline"]:root body .dashboard-entry,
+html[data-report-theme="mainline"]:root body .dragon-entry,
+html[data-report-theme="mainline"]:root body a[style*="linear-gradient"],
+html[data-report-theme="mainline"]:root body div[style*="linear-gradient"]:not(.dbd-gauge-track):not([data-wc-stage]),
+html[data-report-theme="mainline"]:root body section[style*="linear-gradient"] {
+  background: var(--rt-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--rt-border) !important;
+  border-left-width: 1px !important;
+  box-shadow: none !important;
+}
+html[data-report-theme="mainline"]:root body .dashboard-entry:hover,
+html[data-report-theme="mainline"]:root body .dragon-entry:hover,
+html[data-report-theme="mainline"]:root body a[style*="linear-gradient"]:hover {
+  background: var(--rt-card) !important;
+  border-color: var(--rt-border-strong) !important;
+  transform: none !important;
+}
+html[data-report-theme="mainline"]:root body .day {
+  background: var(--rt-surface) !important;
+  border: 1px solid var(--rt-border) !important;
+  color: var(--rt-link) !important;
+}
+html[data-report-theme="mainline"]:root body .day:hover {
+  background: var(--rt-link-soft) !important;
+  border-color: var(--rt-link-border) !important;
+}
+html[data-report-theme="mainline"]:root body .de-title,
+html[data-report-theme="mainline"]:root body .verdict-head,
+html[data-report-theme="mainline"]:root body .verdict-play,
+html[data-report-theme="mainline"]:root body .verdict-reads b,
+html[data-report-theme="mainline"]:root body .hero-info .date {
+  color: var(--rt-text) !important;
+}
+html[data-report-theme="mainline"]:root body .de-label,
+html[data-report-theme="mainline"]:root body .de-right {
+  color: var(--rt-link) !important;
+}
+html[data-report-theme="mainline"]:root body .de-sub,
+html[data-report-theme="mainline"]:root body .tagline,
+html[data-report-theme="mainline"]:root body .hero-info .sub {
+  color: var(--rt-muted) !important;
 }
 
 /* Re-apply subtle borderless spacing & clean conclusion cards */
@@ -902,19 +1019,119 @@ html[data-report-theme="mainline"] #sec-crowding-opportunity > a {
   text-decoration: none;
 }
 
-/* Highest specificity guard for dark wordcloud stages in both Dark & Light modes */
-html[data-report-theme="mainline"] div[data-wc-stage],
-html[data-report-theme="mainline"] section[data-wc-stage],
-html[data-report-theme="mainline"] div.wc-stage,
-html[data-report-theme="mainline"][data-color-mode="light"] div[data-wc-stage],
-html[data-report-theme="mainline"][data-color-mode="light"] div.wc-stage {
+/* Daily Fupan Section + Recap + Next-Day Plan + Zhao Subpage Parity */
+html[data-report-theme="mainline"]:root body .daily-fupan-section,
+html[data-report-theme="mainline"]:root body .trend-regime,
+html[data-report-theme="mainline"]:root body .phase-resonance-block,
+html[data-report-theme="mainline"]:root body .law-card,
+html[data-report-theme="mainline"]:root body .summary-item,
+html[data-report-theme="mainline"]:root body .top-part-navigator {
+  background: var(--rt-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--rt-border) !important;
+  color: var(--rt-text-sec) !important;
+  box-shadow: none !important;
+}
+
+html[data-report-theme="mainline"]:root body .top-part-navigator a {
+  background: var(--rt-well) !important;
+  border: 1px solid var(--rt-border) !important;
+  color: var(--rt-text-sec) !important;
+}
+
+html[data-report-theme="mainline"]:root body .top-part-navigator a:hover {
+  background: var(--rt-hover) !important;
+  border-color: var(--rt-border-strong) !important;
+  color: var(--rt-text) !important;
+}
+
+html[data-report-theme="mainline"]:root body .part-banner {
+  background: var(--rt-surface) !important;
+  background-image: none !important;
+  border: 1px solid var(--rt-border-strong) !important;
+  border-top: 2px solid var(--rt-link) !important;
+  color: var(--rt-text) !important;
+}
+
+html[data-report-theme="mainline"][data-color-mode="light"] .hero-title,
+html[data-report-theme="mainline"][data-color-mode="light"] .sec-title,
+html[data-report-theme="mainline"][data-color-mode="light"] .part-title,
+html[data-report-theme="mainline"][data-color-mode="light"] .law-title,
+html[data-report-theme="mainline"][data-color-mode="light"] .chart-title,
+html[data-report-theme="mainline"][data-color-mode="light"] .stock-name,
+html[data-report-theme="mainline"][data-color-mode="light"] .card .v,
+html[data-report-theme="mainline"][data-color-mode="light"] .sum-val,
+html[data-report-theme="mainline"][data-color-mode="light"] .sum-action-box {
+  color: var(--rt-text) !important;
+}
+
+html[data-report-theme="mainline"][data-color-mode="light"] .part-subtitle,
+html[data-report-theme="mainline"][data-color-mode="light"] .top-part-navigator {
+  color: var(--rt-muted) !important;
+}
+
+html[data-report-theme="mainline"]:root body .nav-cur {
+  background: var(--rt-link-soft) !important;
+  border: 1px solid var(--rt-link-border) !important;
+  color: var(--rt-link) !important;
+}
+
+html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.red {
+  color: var(--rt-up) !important;
+  background: var(--rt-up-soft) !important;
+}
+html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.blue {
+  color: var(--rt-link) !important;
+  background: var(--rt-link-soft) !important;
+}
+html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.amber {
+  color: var(--rt-warn) !important;
+  background: var(--rt-warn-soft) !important;
+}
+html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.green {
+  color: var(--rt-down) !important;
+  background: var(--rt-down-soft) !important;
+}
+
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *),
+html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *) {
+  color: var(--rt-text) !important;
+}
+
+html[data-report-theme="mainline"] [style*="background:#30363d"],
+html[data-report-theme="mainline"] [style*="background: #30363d"],
+html[data-report-theme="mainline"] [style*="background:rgba(48,54,61"],
+html[data-report-theme="mainline"] [style*="background: rgba(48, 54, 61"],
+html[data-report-theme="mainline"] [style*="background:rgba(13,17,23"],
+html[data-report-theme="mainline"] [style*="background: rgba(13, 17, 23"] {
+  background: var(--rt-well) !important;
+  color: var(--rt-text-sec) !important;
+}
+
+/* Highest specificity guard for dark wordcloud stages & inner concept strip */
+html[data-report-theme="mainline"]:root body div[data-wc-stage],
+html[data-report-theme="mainline"]:root body section[data-wc-stage],
+html[data-report-theme="mainline"]:root body div.wc-stage {
   background: var(--rt-wc-bg) !important;
   border: 1px solid var(--rt-wc-border) !important;
   color: #f4f4f5 !important;
 }
-html[data-report-theme="mainline"][data-color-mode="light"] div[data-wc-stage] h3,
-html[data-report-theme="mainline"][data-color-mode="light"] div[data-wc-stage] h4,
-html[data-report-theme="mainline"][data-color-mode="light"] div[data-wc-stage] summary {
+html[data-report-theme="mainline"]:root body div[data-wc-stage] h3,
+html[data-report-theme="mainline"]:root body div[data-wc-stage] summary {
+  color: #f4f4f5 !important;
+  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+}
+html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] {
+  background: #18181f !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] h4 {
+  color: #38bdf8 !important;
+}
+html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span {
+  background: #0d0d10 !important;
+}
+html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span b {
   color: #f4f4f5 !important;
 }
 
@@ -1097,8 +1314,8 @@ html[data-report-theme="mainline"][data-color-mode="light"] div[data-wc-stage] s
   },true);
 })();</script><!-- mainline-report-theme:end --></head><body>
 <main class="cb-report cb-shell" data-as-of="2026-12-02" data-report-date="2026-12-02" data-status="ready"><header class="cb-header">
-<a href="site/reports/2026-12-02.html">← 返回同日主线追踪</a><h1>可转债 · 同日观察</h1><p>比较债股联动、近期收益与转股溢价，再跟踪下一交易日的承接。</p>
+<a href="../reports/2026-12-02.html">← 返回同日主线追踪</a><h1>可转债 · 同日观察</h1><p>比较债股联动、近期收益与转股溢价，再跟踪下一交易日的承接。</p>
 <div class="cb-date"><span class="cb-muted">数据基准日</span><strong>2026-12-02</strong><span class="cb-status">同日字段已核对</span></div></header>
 <div class="cb-summary"><div><span>本页观察样本</span><b>25</b> <small>只</small></div><div><span>当日有成交转债</span><b>310</b> <small>只</small></div><div><span>同日样本总成交</span><b>1030.39</b> <small>亿元</small></div><div><span>成交前15只占比</span><b>49.48</b> <small>%</small></div></div><section class="cb-section"><h2>债股联动与近期表现</h2><p class="cb-muted">区间收益按交易日计算。按成交额展示；缺失值为“—”。</p><div class="cb-scroll" tabindex="0" role="region" aria-label="可横向滚动的同日转债数据表"><table class="cb-table"><thead><tr><th scope="col">转债 / 代码</th><th scope="col">收盘</th><th scope="col">当日</th><th scope="col">5日</th><th scope="col">10日</th><th scope="col">20日</th><th scope="col">成交 / 亿</th><th scope="col">转股溢价</th><th scope="col">余额 / 亿</th><th scope="col">正股 / 当日</th></tr></thead><tbody><tr data-source-date="2026-12-02"><td><b>中贝转债</b><small>113678</small></td><td>144.044</td><td><span class="cb-rise">+1.14%</span></td><td><span class="cb-rise">+19.49%</span></td><td><span class="cb-rise">+7.33%</span></td><td><span class="cb-rise">+11.89%</span></td><td>53.69</td><td>69.56%</td><td>5.105</td><td>中贝通信<small>603220 · <span class="cb-rise">+5.14%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>微导转债</b><small>118058</small></td><td>248.028</td><td><span class="cb-rise">+7.50%</span></td><td><span class="cb-rise">+30.37%</span></td><td><span class="cb-rise">+4.05%</span></td><td><span class="cb-fall">-6.48%</span></td><td>50.92</td><td>25.10%</td><td>11.696</td><td>微导纳米<small>688147 · <span class="cb-rise">+11.98%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>福新转债</b><small>111012</small></td><td>734.879</td><td><span class="cb-rise">+1.38%</span></td><td><span class="cb-fall">-7.43%</span></td><td><span class="cb-rise">+2.59%</span></td><td><span class="cb-rise">+24.89%</span></td><td>47.51</td><td>50.80%</td><td>1.016</td><td>福莱新材<small>605488 · <span class="cb-fall">-2.50%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>山石转债</b><small>118007</small></td><td>141.904</td><td><span class="cb-rise">+8.23%</span></td><td><span class="cb-rise">+17.55%</span></td><td><span class="cb-rise">+11.92%</span></td><td><span class="cb-rise">+4.32%</span></td><td>46.00</td><td>37.73%</td><td>2.671</td><td>山石网科<small>688030 · <span class="cb-rise">+19.97%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>三江转债</b><small>123273</small></td><td>499.230</td><td><span class="cb-fall">-2.05%</span></td><td><span class="cb-rise">+6.67%</span></td><td><span class="cb-rise">+45.91%</span></td><td><span class="cb-rise">+95.16%</span></td><td>44.18</td><td>535.26%</td><td>2.900</td><td>金三江<small>301059 · <span class="cb-fall">-1.48%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>欧通转债</b><small>123241</small></td><td>430.908</td><td><span class="cb-rise">+11.06%</span></td><td><span class="cb-rise">+31.54%</span></td><td><span class="cb-rise">+11.85%</span></td><td><span class="cb-rise">+11.92%</span></td><td>39.26</td><td>27.81%</td><td>2.603</td><td>欧陆通<small>300870 · <span class="cb-rise">+6.23%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>炬申转债</b><small>127115</small></td><td>189.000</td><td><span class="cb-rise">+13.17%</span></td><td><span class="cb-rise">+18.44%</span></td><td><span class="cb-rise">+27.36%</span></td><td><span class="cb-rise">+25.00%</span></td><td>38.05</td><td>122.86%</td><td>3.800</td><td>炬申股份<small>001202 · <span class="cb-rise">+1.59%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>精测转2</b><small>123176</small></td><td>241.756</td><td><span class="cb-rise">+6.74%</span></td><td><span class="cb-rise">+34.62%</span></td><td><span class="cb-rise">+12.55%</span></td><td><span class="cb-fall">-5.93%</span></td><td>30.43</td><td>21.37%</td><td>12.753</td><td>精测电子<small>300567 · <span class="cb-rise">+7.11%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>澳弘转债</b><small>111024</small></td><td>198.968</td><td><span class="cb-fall">-1.14%</span></td><td><span class="cb-rise">+13.17%</span></td><td><span class="cb-rise">+5.24%</span></td><td><span class="cb-fall">-14.89%</span></td><td>30.31</td><td>40.49%</td><td>5.798</td><td>澳弘电子<small>605058 · <span class="cb-fall">-1.36%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>宏图转债</b><small>118027</small></td><td>78.524</td><td><span class="cb-rise">+1.24%</span></td><td><span class="cb-fall">-5.09%</span></td><td><span class="cb-fall">-4.57%</span></td><td><span class="cb-fall">-8.54%</span></td><td>22.65</td><td>18.35%</td><td>5.520</td><td>*ST航图<small>688066 · <span class="cb-fall">-2.24%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>奥士转债</b><small>127117</small></td><td>179.500</td><td><span class="cb-rise">+1.41%</span></td><td><span class="cb-rise">+0.67%</span></td><td><span class="cb-rise">+8.06%</span></td><td><span class="cb-rise">+18.09%</span></td><td>22.08</td><td>97.70%</td><td>10.000</td><td>奥士康<small>002913 · <span class="cb-rise">+5.79%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>联瑞转债</b><small>118064</small></td><td>254.028</td><td><span class="cb-rise">+3.19%</span></td><td><span class="cb-rise">+36.53%</span></td><td><span class="cb-rise">+48.03%</span></td><td><span class="cb-rise">+12.20%</span></td><td>21.49</td><td>35.57%</td><td>6.944</td><td>联瑞新材<small>688300 · <span class="cb-rise">+3.38%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>盛德转债</b><small>123270</small></td><td>304.999</td><td><span class="cb-fall">-5.87%</span></td><td><span class="cb-rise">+1.63%</span></td><td><span class="cb-fall">-2.87%</span></td><td><span class="cb-rise">+53.58%</span></td><td>21.24</td><td>611.00%</td><td>4.050</td><td>盛德鑫泰<small>300881 · <span class="cb-rise">+0.97%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>风语转债</b><small>113643</small></td><td>151.216</td><td><span class="cb-rise">+1.78%</span></td><td><span class="cb-rise">+5.64%</span></td><td><span class="cb-rise">+4.33%</span></td><td><span class="cb-rise">+1.30%</span></td><td>21.18</td><td>6.97%</td><td>4.991</td><td>风语筑<small>603466 · <span class="cb-rise">+2.52%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>祥和转债</b><small>113701</small></td><td>146.696</td><td><span class="cb-fall">-4.51%</span></td><td><span class="cb-rise">+17.96%</span></td><td><span class="cb-rise">+11.18%</span></td><td><span class="cb-rise">+6.73%</span></td><td>20.85</td><td>60.37%</td><td>3.999</td><td>祥和实业<small>603500 · <span class="cb-rise">+6.07%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>丰茂转债</b><small>123283</small></td><td>188.437</td><td><span class="cb-fall">-2.87%</span></td><td><span class="cb-fall">-7.17%</span></td><td><span class="cb-rise">+20.59%</span></td><td><span class="cb-rise">+15.71%</span></td><td>20.12</td><td>113.11%</td><td>6.075</td><td>丰茂股份<small>301459 · <span class="cb-fall">-0.57%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>奥飞转债</b><small>123131</small></td><td>187.398</td><td><span class="cb-rise">+5.40%</span></td><td><span class="cb-rise">+16.67%</span></td><td><span class="cb-fall">-0.16%</span></td><td><span class="cb-fall">-10.70%</span></td><td>19.51</td><td>16.98%</td><td>3.159</td><td>奥飞数据<small>300738 · <span class="cb-rise">+5.85%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>鼎龙转债</b><small>123255</small></td><td>308.820</td><td><span class="cb-rise">+4.83%</span></td><td><span class="cb-rise">+24.19%</span></td><td><span class="cb-rise">+44.07%</span></td><td><span class="cb-rise">+23.48%</span></td><td>15.66</td><td>31.77%</td><td>9.095</td><td>鼎龙股份<small>300054 · <span class="cb-rise">+2.43%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>满坤转债</b><small>123287</small></td><td>169.666</td><td><span class="cb-fall">-0.78%</span></td><td><span class="cb-rise">+14.48%</span></td><td><span class="cb-rise">+14.43%</span></td><td><span class="cb-rise">+8.07%</span></td><td>14.94</td><td>85.36%</td><td>7.600</td><td>满坤科技<small>301132 · <span class="cb-rise">+1.19%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>集智转债</b><small>123245</small></td><td>265.880</td><td><span class="cb-rise">+10.02%</span></td><td><span class="cb-rise">+23.38%</span></td><td><span class="cb-fall">-3.50%</span></td><td><span class="cb-fall">-13.42%</span></td><td>14.55</td><td>31.59%</td><td>1.537</td><td>集智股份<small>300553 · <span class="cb-rise">+8.28%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>金帝转债</b><small>113706</small></td><td>155.496</td><td><span class="cb-rise">+4.07%</span></td><td><span class="cb-rise">+17.28%</span></td><td><span class="cb-rise">+11.54%</span></td><td><span class="cb-rise">+2.90%</span></td><td>14.27</td><td>65.90%</td><td>9.700</td><td>金帝股份<small>603270 · <span class="cb-rise">+10.00%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>华懋转债</b><small>113677</small></td><td>188.669</td><td><span class="cb-fall">-1.02%</span></td><td><span class="cb-rise">+23.84%</span></td><td><span class="cb-rise">+20.14%</span></td><td><span class="cb-fall">-3.71%</span></td><td>13.82</td><td>30.67%</td><td>10.488</td><td>华懋科技<small>603306 · <span class="cb-rise">+1.40%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>惠城转债</b><small>123118</small></td><td>514.976</td><td><span class="cb-fall">-2.28%</span></td><td><span class="cb-rise">+19.20%</span></td><td><span class="cb-rise">+25.31%</span></td><td><span class="cb-fall">-0.58%</span></td><td>13.77</td><td>92.12%</td><td>0.653</td><td>惠城环保<small>300779 · <span class="cb-fall">-1.11%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>振26转债</b><small>113709</small></td><td>141.705</td><td><span class="cb-fall">-4.43%</span></td><td><span class="cb-rise">+11.33%</span></td><td><span class="cb-rise">+9.10%</span></td><td><span class="cb-fall">-7.32%</span></td><td>13.49</td><td>153.10%</td><td>8.780</td><td>振华股份<small>603067 · <span class="cb-rise">+2.36%</span></small></td></tr><tr data-source-date="2026-12-02"><td><b>京源转债</b><small>118016</small></td><td>144.369</td><td><span class="cb-rise">+6.47%</span></td><td><span class="cb-rise">+14.51%</span></td><td><span class="cb-rise">+10.64%</span></td><td><span class="cb-rise">+2.52%</span></td><td>3.95</td><td>62.21%</td><td>1.675</td><td>京源环保<small>688096 · <span class="cb-rise">+0.82%</span></small></td></tr></tbody></table></div></section>
 <section class="cb-section"><h2>下一交易日 · 条件预案速查</h2><p class="cb-muted">先核对正股与转债是否同步承接。以下均为待观察条件，尚未确认触发。</p><div class="cb-plans"><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>中贝转债</h3><div class="cb-muted">113678 · 正股 中贝通信</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2024-04-25</p><p>安全期 · 强赎计数 0/15 天（30日窗口）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>微导转债</h3><div class="cb-muted">118058 · 正股 微导纳米</div><p>本日转债与正股同涨。近20个交易日转债仍为负收益，先按修复观察。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2026-02-12</p><p>暂不赎回 · 距重算日还有 42 个自然日（2027-01-13）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察</div><h3>福新转债</h3><div class="cb-muted">111012 · 正股 福莱新材</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2023-07-10</p><p>暂不赎回 · 距重算日还有 61 个自然日（2027-02-01）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>山石转债</h3><div class="cb-muted">118007 · 正股 山石网科</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2022-09-28</p><p>安全期 · 强赎计数 0/15 天（30日窗口）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债同弱 · 高溢价纯筹码T+0</div><h3>三江转债</h3><div class="cb-muted">123273 · 正股 金三江</div><p>本日转债与正股均下跌，先观察负反馈是否收敛。尚未进入转股期（2026-12-24起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>正股与转债共同止跌后，再观察承接是否持续。</dd><dt>失效情形</dt><dd>正股继续下探、转债反弹无法维持，撤销修复观察。</dd></dl><footer><p>转股起始：2026-12-24</p><p>未到转股期（2026-12-24起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>欧通转债</h3><div class="cb-muted">123241 · 正股 欧陆通</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2025-01-13</p><p>强赎计数 3/15 天 · 至少还需 12 个交易日</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察 · 高溢价纯筹码T+0</div><h3>炬申转债</h3><div class="cb-muted">127115 · 正股 炬申股份</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。尚未进入转股期（2027-02-01起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2027-02-01</p><p>未到转股期（2027-02-01起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>精测转2</h3><div class="cb-muted">123176 · 正股 精测电子</div><p>本日转债与正股同涨。近20个交易日转债仍为负收益，先按修复观察。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2023-09-08</p><p>暂不赎回 · 距重算日还有 68 个自然日（2027-02-08）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债同弱</div><h3>澳弘转债</h3><div class="cb-muted">111024 · 正股 澳弘电子</div><p>本日转债与正股均下跌，先观察负反馈是否收敛。</p><dl><dt>下一交易日观察</dt><dd>正股与转债共同止跌后，再观察承接是否持续。</dd><dt>失效情形</dt><dd>正股继续下探、转债反弹无法维持，撤销修复观察。</dd></dl><footer><p>转股起始：2026-06-17</p><p>暂不赎回 · 距重算日还有 44 个自然日（2027-01-15）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察</div><h3>宏图转债</h3><div class="cb-muted">118027 · 正股 *ST航图</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2023-06-02</p><p>安全期 · 强赎计数 0/15 天（30日窗口）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>奥士转债</h3><div class="cb-muted">127117 · 正股 奥士康</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。尚未进入转股期（2027-03-30起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2027-03-30</p><p>未到转股期（2027-03-30起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>联瑞转债</h3><div class="cb-muted">118064 · 正股 联瑞新材</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2026-07-14</p><p>暂不赎回 · 距重算日还有 85 个自然日（2027-02-25）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察 · 高溢价纯筹码T+0</div><h3>盛德转债</h3><div class="cb-muted">123270 · 正股 盛德鑫泰</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。尚未进入转股期（2026-12-07起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2026-12-07</p><p>未到转股期（2026-12-07起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>风语转债</h3><div class="cb-muted">113643 · 正股 风语筑</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2022-10-10</p><p>强赎计数 9/15 天 · 至少还需 6 个交易日</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察</div><h3>祥和转债</h3><div class="cb-muted">113701 · 正股 祥和实业</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2026-09-09</p><p>安全期 · 强赎计数 0/15 天（30日窗口）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债同弱 · 高溢价纯筹码T+0</div><h3>丰茂转债</h3><div class="cb-muted">123283 · 正股 丰茂股份</div><p>本日转债与正股均下跌，先观察负反馈是否收敛。尚未进入转股期（2027-02-24起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>正股与转债共同止跌后，再观察承接是否持续。</dd><dt>失效情形</dt><dd>正股继续下探、转债反弹无法维持，撤销修复观察。</dd></dl><footer><p>转股起始：2027-02-24</p><p>未到转股期（2027-02-24起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>奥飞转债</h3><div class="cb-muted">123131 · 正股 奥飞数据</div><p>本日转债与正股同涨。近20个交易日转债仍为负收益，先按修复观察。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2022-06-09</p><p>暂不赎回 · 距重算日还有 9 个自然日（2026-12-11）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>鼎龙转债</h3><div class="cb-muted">123255 · 正股 鼎龙股份</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2025-10-09</p><p>暂不赎回 · 距重算日还有 168 个自然日（2027-05-19）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察</div><h3>满坤转债</h3><div class="cb-muted">123287 · 正股 满坤科技</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。尚未进入转股期（2027-04-09起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2027-04-09</p><p>未到转股期（2027-04-09起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>集智转债</h3><div class="cb-muted">123245 · 正股 集智股份</div><p>本日转债与正股同涨。近20个交易日转债仍为负收益，先按修复观察。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2025-02-20</p><p>暂不赎回 · 距重算日还有 54 个自然日（2027-01-25）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>金帝转债</h3><div class="cb-muted">113706 · 正股 金帝股份</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。尚未进入转股期（2026-12-22起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2026-12-22</p><p>未到转股期（2026-12-22起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察</div><h3>华懋转债</h3><div class="cb-muted">113677 · 正股 华懋科技</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2024-03-20</p><p>暂不赎回 · 距重算日还有 68 个自然日（2027-02-08）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债同弱</div><h3>惠城转债</h3><div class="cb-muted">123118 · 正股 惠城环保</div><p>本日转债与正股均下跌，先观察负反馈是否收敛。</p><dl><dt>下一交易日观察</dt><dd>正股与转债共同止跌后，再观察承接是否持续。</dd><dt>失效情形</dt><dd>正股继续下探、转债反弹无法维持，撤销修复观察。</dd></dl><footer><p>转股起始：2022-01-13</p><p>暂不赎回 · 距重算日还有 15 个自然日（2026-12-17）</p></footer></article><article class="cb-plan"><div class="cb-kind">债股分化观察 · 高溢价纯筹码T+0</div><h3>振26转债</h3><div class="cb-muted">113709 · 正股 振华股份</div><p>本日债股方向或强度分化，不能仅凭转债上涨认定共振。尚未进入转股期（2027-02-05起），理论转股价值不能立即兑现。</p><dl><dt>下一交易日观察</dt><dd>观察正股能否补强，以及转债溢价变化能否获得正股表现支持。</dd><dt>失效情形</dt><dd>正股继续转弱、债端独立拉升后无法维持，撤销观察。</dd></dl><footer><p>转股起始：2027-02-05</p><p>未到转股期（2027-02-05起转股）</p></footer></article><article class="cb-plan"><div class="cb-kind">股债共振观察</div><h3>京源转债</h3><div class="cb-muted">118016 · 正股 京源环保</div><p>本日转债与正股同涨。后续需核对共同承接与持续性。</p><dl><dt>下一交易日观察</dt><dd>观察正股维持强势、转债回落有承接，且溢价未单独快速扩张。</dd><dt>失效情形</dt><dd>正股转弱、转债跟随中断或回落失去承接，撤销共振观察。</dd></dl><footer><p>转股起始：2023-02-13</p><p>安全期 · 强赎计数 0/15 天（30日窗口）</p></footer></article></div></section>
-<section class="cb-section"><aside class="cb-notes"><b>数据口径与使用边界</b><ul><li>收盘与区间收益均以本页基准日为准；金额为当日累计成交，余额为尚未转股的面值余额。</li><li>转股溢价以同日债价、正股价和当前转股价计算。未到转股期时，理论转股价值不能立即兑现。</li><li>条件预案用于观察，尚无下一交易日盘中确认。T+0不保证成交或退出价格；交易限制、临时停牌与赎回安排按交易所及发行人公告核对。</li></ul></aside></section><details class="cb-sources"><summary>查看日期与来源记录</summary><p>来源采集时间：2026-12-02T10:32:34.494745+00:00</p><ul><li>redemption · 2026-12-02T10:32:34.156428+00:00 · https://www.jisilu.cn/data/cbnew/redeem_list/</li><li>market · 2026-12-02 · 2026-12-02T10:32:34.494745+00:00 · https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData</li><li>base · 2026-12-02T10:32:34.784911+00:00 · https://datacenter-web.eastmoney.com/api/data/v1/get</li><li>stock_quotes · 2026-12-02 · 2026-12-02T10:32:34.859378+00:00 · https://hq.sinajs.cn/list=</li><li>本次公开源原始记录 · C:\Users\mengk\Desktop\quant_factor_tutorial\data\cb_daily_snapshots\evidence\2026-12-02</li></ul></details><footer class="cb-foot"><a href="site/reports/2026-12-02.html">返回同日主线追踪 →</a></footer></main></body></html>
+<section class="cb-section"><aside class="cb-notes"><b>数据口径与使用边界</b><ul><li>收盘与区间收益均以本页基准日为准；金额为当日累计成交，余额为尚未转股的面值余额。</li><li>转股溢价以同日债价、正股价和当前转股价计算。未到转股期时，理论转股价值不能立即兑现。</li><li>条件预案用于观察，尚无下一交易日盘中确认。T+0不保证成交或退出价格；交易限制、临时停牌与赎回安排按交易所及发行人公告核对。</li></ul></aside></section><details class="cb-sources"><summary>查看日期与来源记录</summary><p>来源采集时间：2026-12-02T10:32:34.494745+00:00</p><ul><li>redemption · 2026-12-02T10:32:34.156428+00:00 · https://www.jisilu.cn/data/cbnew/redeem_list/</li><li>market · 2026-12-02 · 2026-12-02T10:32:34.494745+00:00 · https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData</li><li>base · 2026-12-02T10:32:34.784911+00:00 · https://datacenter-web.eastmoney.com/api/data/v1/get</li><li>stock_quotes · 2026-12-02 · 2026-12-02T10:32:34.859378+00:00 · https://hq.sinajs.cn/list=</li><li>本次公开源原始记录 · C:\Users\mengk\Desktop\quant_factor_tutorial\data\cb_daily_snapshots\evidence\2026-12-02</li></ul></details><footer class="cb-foot"><a href="../reports/2026-12-02.html">返回同日主线追踪 →</a></footer></main></body></html>
