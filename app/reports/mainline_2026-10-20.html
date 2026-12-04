@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="94c764d064dc8ed3"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="9f6179f06843d55f"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-10-20">
 <script type="application/json" id="report-integrity">{"market_date":"2026-10-20","metrics":{"chinese_name_coverage":100.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth"],"price_coverage_pct":100.0,"quadrant_rows":54,"quality_disclosures":["breadth: price_cache / 2026-10-20"],"representative_rows":24},"report_date":"2026-10-20","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -216,54 +216,113 @@
     }
 </style>
 <!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
-   主线强度追踪终端 · OpenBB Borderless Zinc Design System
-   默认：深炭锌灰终端 (Dark Zinc-950) · 顶部一键切换：高对比纸感浅色 (Light Zinc)
-   核心克制：去重边框与霓虹光晕，以微表面阶梯层级 + 等宽右对齐数值 + 语义克制替代装饰
+   主线强度追踪终端 · Ant Design 5.x 紧凑金融工作台设计系统
+   默认：Ant Design 经典浅色工作台 (#f5f5f5 画布 + #ffffff 纯白卡片 + #1677ff 拂晓蓝)
+   支持：顶部 Segmented 一键切换 Ant Design Dark 暗黑算法 (#141414 + #1f1f1f)
+   规范：Ant Card / Statistic / Alert / Tag / Table Compact + A股红涨绿跌
    ========================================================================== */
 
 html[data-report-theme="mainline"] {
-  color-scheme: dark;
-  --rt-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --rt-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  color-scheme: light;
+  --rt-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --rt-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, "JetBrains Mono", monospace;
 
-  /* Dark Palette: OpenBB Zinc */
-  --rt-bg: #09090b;
-  --rt-surface: #111114;
-  --rt-card: #16161a;
-  --rt-well: #0d0d10;
-  --rt-soft: #1d1d22;
-  --rt-hover: #27272e;
-  --rt-border: rgba(255, 255, 255, 0.08);
-  --rt-border-strong: rgba(255, 255, 255, 0.14);
-  --rt-divider: rgba(255, 255, 255, 0.055);
+  /* Ant Design 5.x Seed & Alias Tokens (Light Default) */
+  --ant-color-primary: #1677ff;
+  --ant-color-primary-text: #0958d9;
+  --ant-color-primary-btn: #0958d9;
+  --ant-color-primary-btn-hover: #003eb3;
+  --ant-color-primary-hover: #4096ff;
+  --ant-color-primary-active: #0958d9;
+  --ant-color-primary-bg: #e6f4ff;
+  --ant-color-primary-bg-hover: #d6e4ff;
+  --ant-color-primary-text-hover: #003eb3;
+  --ant-color-primary-border: #91caff;
 
-  --rt-text: #f4f4f5;
-  --rt-text-sec: #d4d4d8;
-  --rt-muted: #a1a1aa;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #f5f5f5;
+  --ant-color-bg-container: #ffffff;
+  --ant-color-bg-elevated: #ffffff;
+  --ant-color-fill-alter: #fafafa;
+  --ant-color-fill-tertiary: rgba(0, 0, 0, 0.04);
+  --ant-color-fill-secondary: rgba(0, 0, 0, 0.06);
 
-  /* Semantic & Terminal Accents (严格克制，保留A股红涨绿跌) */
-  --rt-link: #38bdf8;
-  --rt-link-soft: rgba(56, 189, 248, 0.12);
-  --rt-link-border: rgba(56, 189, 248, 0.30);
+  --ant-color-border: #d9d9d9;
+  --ant-color-border-secondary: #f0f0f0;
 
-  --rt-up: #f43f5e;
-  --rt-up-soft: rgba(244, 63, 94, 0.12);
-  --rt-red: #f43f5e;
-  --rt-down: #10b981;
-  --rt-down-soft: rgba(16, 185, 129, 0.12);
-  --rt-warn: #f59e0b;
-  --rt-warn-soft: rgba(245, 158, 11, 0.12);
+  --ant-color-text: rgba(0, 0, 0, 0.88);
+  --ant-color-text-secondary: rgba(0, 0, 0, 0.65);
+  --ant-color-text-tertiary: #595959;
 
-  /* Preserve dark stage for pastel SVG wordclouds */
-  --rt-wc-bg: #121216;
-  --rt-wc-border: rgba(255, 255, 255, 0.09);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px 0 rgba(0, 0, 0, 0.02);
+  --ant-shadow-control: 0 2px 0 rgba(0, 0, 0, 0.02);
+  --ant-radius: 6px;
+  --ant-radius-lg: 8px;
 
-  /* Bridge legacy inline variables across all report modules */
+  /* A股语义色（Ant Design 5.x Dust Red / Polar Green / Gold / Purple，确保白底>=4.5:1） */
+  --ant-red: #cf1322;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: #fff1f0;
+  --ant-red-border: #ffa39e;
+
+  --ant-volcano: #ad2102;
+  --ant-volcano-bg: #fff2e8;
+  --ant-volcano-border: #ffbb96;
+
+  --ant-green: #237804;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: #f6ffed;
+  --ant-green-border: #b7eb8f;
+
+  --ant-cyan: #08979c;
+  --ant-cyan-bg: #e6fffb;
+  --ant-cyan-border: #87e8de;
+
+  --ant-gold: #874d00;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: #fffbe6;
+  --ant-gold-border: #ffe58f;
+
+  --ant-purple: #531dab;
+  --ant-purple-bg: #f9f0ff;
+  --ant-purple-border: #d3adf7;
+
+  /* 桥接全站既有 --rt-* 变量 */
+  --rt-bg: var(--ant-color-bg-layout);
+  --rt-surface: var(--ant-color-bg-container);
+  --rt-card: var(--ant-color-bg-elevated);
+  --rt-well: var(--ant-color-fill-alter);
+  --rt-soft: var(--ant-color-fill-alter);
+  --rt-hover: var(--ant-color-primary-bg);
+  --rt-border: var(--ant-color-border-secondary);
+  --rt-border-strong: var(--ant-color-border);
+  --rt-divider: var(--ant-color-border-secondary);
+
+  --rt-text: var(--ant-color-text);
+  --rt-text-sec: var(--ant-color-text-secondary);
+  --rt-muted: var(--ant-color-text-tertiary);
+  --rt-dim: var(--ant-color-text-tertiary);
+
+  --rt-link: var(--ant-color-primary-text);
+  --rt-link-soft: var(--ant-color-primary-bg);
+  --rt-link-border: var(--ant-color-primary-border);
+
+  --rt-up: var(--ant-red);
+  --rt-up-soft: var(--ant-red-bg);
+  --rt-red: var(--ant-red);
+  --rt-down: var(--ant-green);
+  --rt-down-soft: var(--ant-green-bg);
+  --rt-warn: var(--ant-gold);
+  --rt-warn-soft: var(--ant-gold-bg);
+
+  --rt-wc-bg: #141414;
+  --rt-wc-border: #303030;
+
+  /* 兼容历史页面变量 */
   --bg: var(--rt-bg);
   --bg-color: var(--rt-bg);
   --bg-primary: var(--rt-bg);
   --bg-main: var(--rt-bg);
+  --bg-secondary: var(--rt-well);
   --surface: var(--rt-surface);
   --card: var(--rt-surface);
   --card-bg: var(--rt-surface);
@@ -273,72 +332,95 @@ html[data-report-theme="mainline"] {
   --soft: var(--rt-soft);
   --line: var(--rt-border);
   --border-color: var(--rt-border);
+  --border-subtle: var(--rt-border);
   --text: var(--rt-text);
   --text-primary: var(--rt-text);
   --text-main: var(--rt-text);
   --text-bright: var(--rt-text);
   --text-white: var(--rt-text);
-  --text-secondary: var(--rt-muted);
+  --text-secondary: var(--rt-text-sec);
   --text-sub: var(--rt-muted);
-  --bg-secondary: var(--rt-well);
-  --border-subtle: var(--rt-border);
   --muted: var(--rt-muted);
   --accent-blue: var(--rt-link);
   --accent-red: var(--rt-up);
   --accent-red-deep: var(--rt-text);
   --accent-green: var(--rt-down);
+  --accent-yellow: var(--rt-warn);
   --accent-gold: var(--rt-warn);
   --red: var(--rt-up);
   --green: var(--rt-down);
   --amber: var(--rt-warn);
   --up: var(--rt-up);
   --down: var(--rt-down);
-  --glass-blur: blur(10px);
+  --glass-blur: none;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] {
-  color-scheme: light;
-  --rt-bg: #f8fafc;
-  --rt-surface: #ffffff;
-  --rt-card: #ffffff;
-  --rt-well: #f1f5f9;
-  --rt-soft: #eef2f6;
-  --rt-hover: #e2e8f0;
-  --rt-border: rgba(15, 23, 42, 0.09);
-  --rt-border-strong: rgba(15, 23, 42, 0.17);
-  --rt-divider: rgba(15, 23, 42, 0.06);
+/* Ant Design 5.x Dark Algorithm Tokens */
+html[data-report-theme="mainline"][data-color-mode="dark"] {
+  color-scheme: dark;
+  --ant-color-primary: #1668dc;
+  --ant-color-primary-text: #4096ff;
+  --ant-color-primary-hover: #3c89e8;
+  --ant-color-primary-active: #1554ad;
+  --ant-color-primary-bg: #111a2c;
+  --ant-color-primary-bg-hover: #15325b;
+  --ant-color-primary-text-hover: #69b1ff;
+  --ant-color-primary-border: #15325b;
 
-  --rt-text: #09090b;
-  --rt-text-sec: #27272a;
-  --rt-muted: #52525b;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #0d0d0d;
+  --ant-color-bg-container: #141414;
+  --ant-color-bg-elevated: #1f1f1f;
+  --ant-color-fill-alter: #1d1d1d;
+  --ant-color-fill-tertiary: rgba(255, 255, 255, 0.06);
+  --ant-color-fill-secondary: rgba(255, 255, 255, 0.10);
 
-  --rt-link: #0284c7;
-  --rt-link-soft: rgba(2, 132, 199, 0.10);
-  --rt-link-border: rgba(2, 132, 199, 0.30);
+  --ant-color-border: #424242;
+  --ant-color-border-secondary: #303030;
 
-  --rt-up: #dc2626;
-  --rt-up-soft: rgba(220, 38, 38, 0.08);
-  --rt-red: #dc2626;
-  --rt-down: #059669;
-  --rt-down-soft: rgba(5, 150, 105, 0.09);
-  --rt-warn: #b45309;
-  --rt-warn-soft: rgba(180, 83, 9, 0.10);
+  --ant-color-text: rgba(255, 255, 255, 0.88);
+  --ant-color-text-secondary: rgba(255, 255, 255, 0.72);
+  --ant-color-text-tertiary: rgba(255, 255, 255, 0.56);
 
-  /* Wordcloud SVGs contain bright pastel ink calibrated for #161b22 */
-  --rt-wc-bg: #141418;
-  --rt-wc-border: rgba(15, 23, 42, 0.14);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.35), 0 1px 6px -1px rgba(0, 0, 0, 0.25);
+  --ant-shadow-control: none;
+
+  --ant-red: #ff7875;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: rgba(255, 77, 79, 0.14);
+  --ant-red-border: rgba(255, 77, 79, 0.36);
+
+  --ant-volcano: #ff9c6e;
+  --ant-volcano-bg: rgba(250, 84, 28, 0.14);
+  --ant-volcano-border: rgba(250, 84, 28, 0.36);
+
+  --ant-green: #73d13d;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: rgba(82, 196, 26, 0.14);
+  --ant-green-border: rgba(82, 196, 26, 0.36);
+
+  --ant-cyan: #36cfc9;
+  --ant-cyan-bg: rgba(19, 194, 194, 0.14);
+  --ant-cyan-border: rgba(19, 194, 194, 0.36);
+
+  --ant-gold: #ffc53d;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: rgba(250, 173, 20, 0.14);
+  --ant-gold-border: rgba(250, 173, 20, 0.36);
+
+  --ant-purple: #b37feb;
+  --ant-purple-bg: rgba(114, 46, 209, 0.16);
+  --ant-purple-border: rgba(179, 127, 235, 0.36);
 }
 
-/* Global reset & typographic precision */
+/* Global Reset & Typography */
 html[data-report-theme="mainline"],
 html[data-report-theme="mainline"] body {
-  background: var(--rt-bg) !important;
-  color: var(--rt-text) !important;
+  background: var(--ant-color-bg-layout) !important;
+  color: var(--ant-color-text) !important;
   font-family: var(--rt-font-sans) !important;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
-  line-height: 1.62;
-  letter-spacing: -0.005em;
+  line-height: 1.5714;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -351,70 +433,69 @@ html[data-report-theme="mainline"] *::after {
 }
 
 html[data-report-theme="mainline"] ::selection {
-  background: rgba(56, 189, 248, 0.28);
-  color: var(--rt-text);
+  background: var(--ant-color-primary-bg);
+  color: var(--ant-color-primary-text);
 }
 
 html[data-report-theme="mainline"] :focus-visible {
-  outline: 2px solid var(--rt-link) !important;
-  outline-offset: 2px;
+  outline: 2px solid var(--ant-color-primary) !important;
+  outline-offset: 1px;
 }
 
-/* Subtle terminal scrollbars */
 html[data-report-theme="mainline"] ::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-track {
-  background: var(--rt-bg);
+  background: transparent;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.28);
+  background: rgba(140, 140, 140, 0.35);
   border-radius: 999px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb:hover {
-  background: rgba(161, 161, 170, 0.48);
+  background: rgba(140, 140, 140, 0.55);
 }
 
-/* Container width rhythm */
+/* Layout Containers */
+html[data-report-theme="mainline"] .wrapper,
 html[data-report-theme="mainline"] .container,
 html[data-report-theme="mainline"] .wrap,
 html[data-report-theme="mainline"] main {
-  max-width: 1420px;
+  max-width: 1320px;
   margin-left: auto;
   margin-right: auto;
   overflow-wrap: anywhere;
 }
 
-/* Headings: Neutral crisp ink, zero heavy left border stripe or red-flooded headers */
+/* Ant Design Typography Hierarchy */
 html[data-report-theme="mainline"] h1,
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] h3,
 html[data-report-theme="mainline"] h4 {
   font-family: var(--rt-font-sans);
-  letter-spacing: -0.018em;
+  color: var(--ant-color-text);
   text-wrap: balance;
 }
 
 html[data-report-theme="mainline"] h1 {
-  color: var(--rt-text) !important;
-  font-size: clamp(22px, 2.3vw, 28px);
-  font-weight: 700;
-  line-height: 1.24;
+  color: var(--ant-color-text) !important;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
   text-shadow: none !important;
 }
 
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] .section-title {
-  color: var(--rt-text) !important;
-  font-size: 17px !important;
-  font-weight: 650 !important;
-  line-height: 1.38 !important;
-  margin: 34px 0 14px !important;
+  color: var(--ant-color-text) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  margin: 20px 0 12px !important;
   padding: 0 0 10px 0 !important;
   border: none !important;
-  border-left: none !important;
-  border-bottom: 1px solid var(--rt-border) !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
   background: transparent !important;
   box-shadow: none !important;
   display: flex;
@@ -423,41 +504,59 @@ html[data-report-theme="mainline"] .section-title {
 }
 
 html[data-report-theme="mainline"] h3 {
-  color: var(--rt-text) !important;
-  font-size: 14.5px;
+  color: var(--ant-color-text) !important;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 html[data-report-theme="mainline"] a {
-  color: var(--rt-link);
+  color: var(--ant-color-primary-text);
+  transition: color 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+html[data-report-theme="mainline"] a:hover {
+  color: var(--ant-color-primary-hover);
 }
 
-/* Scroll targets under sticky nav */
 html[data-report-theme="mainline"] section[id],
 html[data-report-theme="mainline"] [id^="sec-"],
 html[data-report-theme="mainline"] h2[id] {
-  scroll-margin-top: 76px;
+  scroll-margin-top: 72px;
 }
 
-/* Top Navigation Dock (Unified Glass Zinc Utility Bar - higher specificity to beat body styles) */
+/* Ant Design Card & Global Surface Normalization */
+html[data-report-theme="mainline"] .card,
+html[data-report-theme="mainline"] .panel,
+html[data-report-theme="mainline"] .summary-card,
+html[data-report-theme="mainline"] .conclusion-card,
+html[data-report-theme="mainline"] .chart-container,
+html[data-report-theme="mainline"] .sub-tracks-drawer,
+html[data-report-theme="mainline"] .section-card,
+html[data-report-theme="mainline"] .box,
+html[data-report-theme="mainline"] .ant-card,
+html[data-report-theme="mainline"] .qt-concl-card {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  color: var(--ant-color-text) !important;
+}
+
+/* Top Navigation Dock (Ant Card + Ant Default Buttons) */
 html[data-report-theme="mainline"]:root body .top-nav,
 html[data-report-theme="mainline"] .report-nav,
 html[data-report-theme="mainline"] .topbar,
 html[data-report-theme="mainline"] .nav-bar,
 html[data-report-theme="mainline"] header.nav,
 html[data-report-theme="mainline"] body > nav {
-  background: color-mix(in srgb, var(--rt-surface) 92%, transparent) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  backdrop-filter: blur(12px);
-  box-shadow: none !important;
-  margin: 0 auto 14px !important;
-  padding: 8px 14px !important;
-}
-
-html[data-report-theme="mainline"]:root body .top-nav {
-  max-width: 1420px;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  backdrop-filter: none !important;
+  margin: 0 auto 12px !important;
+  padding: 10px 14px !important;
+  max-width: 1320px;
 }
 
 html[data-report-theme="mainline"] .top-nav-pills,
@@ -466,7 +565,7 @@ html[data-report-theme="mainline"] .nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a,
@@ -476,24 +575,25 @@ html[data-report-theme="mainline"] body > nav a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 30px;
-  padding: 4px 10px !important;
-  border-radius: 6px !important;
-  border: 1px solid var(--rt-border) !important;
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
-  font-weight: 550 !important;
+  min-height: 32px;
+  padding: 4px 12px !important;
+  border-radius: var(--ant-radius) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  box-shadow: var(--ant-shadow-control) !important;
+  transition: all 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a:hover,
 html[data-report-theme="mainline"] .report-nav a:hover,
 html[data-report-theme="mainline"] body > nav a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
 
@@ -501,198 +601,149 @@ html[data-report-theme="mainline"]:root body .top-nav a.active,
 html[data-report-theme="mainline"] .top-nav .nav-item.active,
 html[data-report-theme="mainline"] .top-nav span[style*="rgba(88,166,255"],
 html[data-report-theme="mainline"] .report-nav a.active {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
-  font-weight: 650 !important;
-}
-
-html[data-report-theme="mainline"] .top-nav .nav-title,
-html[data-report-theme="mainline"] .top-nav-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
-/* Segmented Dark / Light Theme Switcher */
+html[data-report-theme="mainline"] .top-nav > .qt-theme-switch {
+  grid-column: 1 / -1;
+  justify-self: end;
+}
+
+/* Ant Design Segmented Light/Dark Theme Switcher */
 html[data-report-theme="mainline"] .qt-theme-switch {
   display: inline-flex;
   align-items: center;
   gap: 2px;
   padding: 2px;
-  border-radius: 8px;
-  background: var(--rt-well);
-  border: 1px solid var(--rt-border);
+  border-radius: var(--ant-radius);
+  background: var(--ant-color-fill-tertiary);
+  border: 1px solid var(--ant-color-border-secondary);
   flex-shrink: 0;
   margin-left: auto;
 }
 
 html[data-report-theme="mainline"] .qt-theme-switch.qt-theme-floating {
   position: fixed;
-  top: 12px;
-  right: 16px;
+  top: 14px;
+  right: 18px;
   z-index: 9999;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  background: var(--ant-color-bg-elevated);
+  border-color: var(--ant-color-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn {
   appearance: none;
   border: 1px solid transparent;
   background: transparent;
-  color: var(--rt-muted);
+  color: var(--ant-color-text-secondary);
   font-family: var(--rt-font-sans);
-  font-size: 11.5px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 500;
   line-height: 1;
-  padding: 6px 10px;
-  border-radius: 6px;
+  padding: 5px 10px;
+  border-radius: 4px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  gap: 5px;
+  transition: all 160ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn:hover {
-  color: var(--rt-text);
-  background: var(--rt-soft);
+  color: var(--ant-color-text);
+  background: var(--ant-color-fill-tertiary);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn[aria-pressed="true"] {
-  background: var(--rt-surface);
-  color: var(--rt-text);
-  border-color: var(--rt-border-strong);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text);
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
 }
 
-/* Masthead / Dashboard Header */
-html[data-report-theme="mainline"] .dashboard-header {
-  max-width: 1420px;
-  margin: 0 auto 18px !important;
-  padding: 16px 20px !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  text-align: left !important;
-  box-shadow: none !important;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header h1 {
-  margin: 0 !important;
-  font-size: 22px !important;
-  color: var(--rt-text) !important;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header .nav-links,
-html[data-report-theme="mainline"] .dashboard-header .meta-row {
+/* Ant Design Pro PageHeader (.dashboard-header) */
+html[data-report-theme="mainline"]:root body .dashboard-header {
+  max-width: 1320px;
+  margin: 0 auto 14px !important;
+  padding: 12px 18px !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
   justify-content: flex-start !important;
-  color: var(--rt-muted) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 12px !important;
+  flex-wrap: wrap !important;
+  gap: 10px 14px !important;
+  text-align: left !important;
 }
 
-html[data-report-theme="mainline"] .dashboard-header .nav-links a,
-html[data-report-theme="mainline"] .dashboard-header .nav-links span {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  border-radius: 6px !important;
-  padding: 4px 10px !important;
-  font-family: var(--rt-font-sans);
-  font-size: 12px !important;
-}
-
-/* In-Page Quick Directory (.report-toc) */
-html[data-report-theme="mainline"] .report-toc {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 10px 14px !important;
-  margin: 12px 0 18px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .report-toc strong {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-html[data-report-theme="mainline"] .report-toc a {
+html[data-report-theme="mainline"]:root body .dashboard-header h1 {
+  margin: 0 !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 3px 10px !important;
-  border-radius: 6px !important;
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
+  gap: 8px;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry {
+  margin: 0 !important;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px !important;
+  font-size: 13px !important;
   font-weight: 500 !important;
+  line-height: 1.5 !important;
+  border-radius: var(--ant-radius) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  transition: all 180ms ease;
 }
 
-html[data-report-theme="mainline"] .report-toc a:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a:hover {
+  border-color: var(--ant-color-primary-hover) !important;
+  background: var(--ant-color-primary-bg-hover, #d6e4ff) !important;
+  color: var(--ant-color-primary-text-hover, #003eb3) !important;
 }
 
-/* OpenBB Borderless Surface Panels & Cards (No Glowing Halos, No Thick Side Bars) */
-html[data-report-theme="mainline"] .card,
-html[data-report-theme="mainline"] .panel,
-html[data-report-theme="mainline"] .summary-card,
-html[data-report-theme="mainline"] .conclusion-card,
-html[data-report-theme="mainline"] .chart-container,
-html[data-report-theme="mainline"] .sub-tracks-drawer,
-html[data-report-theme="mainline"] .section-card,
-html[data-report-theme="mainline"] .box {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] .summary-card:hover {
-  transform: none !important;
-  border-color: var(--rt-border-strong) !important;
-  background: var(--rt-card) !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .label {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+  margin: 0 0 0 auto !important;
   font-size: 12px !important;
-  font-weight: 500 !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .value {
+  color: var(--ant-color-text-tertiary) !important;
   font-family: var(--rt-font-mono);
-  font-variant-numeric: tabular-nums;
 }
 
-/* Enforce <=1px borders on cards/callouts to satisfy Craft Floor */
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle + .qt-theme-switch,
+html[data-report-theme="mainline"]:root body .dashboard-header .qt-theme-switch {
+  margin-left: 4px !important;
+}
+
+/* Enforce Craft Floor: <=1px Borders, Zero Glowing Box Shadows */
 html[data-report-theme="mainline"] [style*="border-left:4px"],
 html[data-report-theme="mainline"] [style*="border-left: 4px"],
 html[data-report-theme="mainline"] [style*="border-left:5px"],
 html[data-report-theme="mainline"] [style*="border-left: 5px"],
 html[data-report-theme="mainline"] [style*="border-left:3px"],
 html[data-report-theme="mainline"] [style*="border-left: 3px"],
+html[data-report-theme="mainline"] .verdict,
 html[data-report-theme="mainline"] .r-body,
 html[data-report-theme="mainline"] .fp-block-title,
+html[data-report-theme="mainline"] .dbd-card h3,
 html[data-report-theme="mainline"] .dbd-card h4,
+html[data-report-theme="mainline"] .dbd-section-title,
 html[data-report-theme="mainline"] .dbd-pb-title,
 html[data-report-theme="mainline"] .dbd-pb-cmd,
 html[data-report-theme="mainline"] .phase {
@@ -701,201 +752,246 @@ html[data-report-theme="mainline"] .phase {
 
 html[data-report-theme="mainline"] [style*="box-shadow: 0 0"],
 html[data-report-theme="mainline"] [style*="box-shadow:0 0"] {
-  box-shadow: none !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
-/* Decision Dashboard (.dbd-*) OpenBB Terminal Polish */
+/* Ant Design Decision Dashboard (.dbd-*) */
 html[data-report-theme="mainline"] .dbd-wrap {
-  margin: 18px 0 28px !important;
+  margin: 0 0 16px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-hero {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
-  border-radius: 10px !important;
-  padding: 18px 22px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
-  border-bottom: none !important;
-  margin: 0 0 6px !important;
-  padding: 0 !important;
-  color: var(--rt-text) !important;
-  font-size: 20px !important;
-  font-weight: 700 !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
-html[data-report-theme="mainline"] .dbd-desc {
-  color: var(--rt-text-sec) !important;
-  border-top-color: var(--rt-divider) !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-right {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-radius: 8px !important;
-  padding: 10px 16px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  font-weight: 600;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-value {
-  color: var(--rt-text) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 20px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-win {
-  color: var(--rt-warn) !important;
+html[data-report-theme="mainline"] .dbd-headline {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 html[data-report-theme="mainline"] .dbd-hbox,
 html[data-report-theme="mainline"] .dbd-card,
+html[data-report-theme="mainline"] .dbd-plan-compact,
 html[data-report-theme="mainline"] .dbd-playbook,
 html[data-report-theme="mainline"] details.dbd-evidence {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
+/* Ant Alert/Callout Style Primary Headline Card */
 html[data-report-theme="mainline"] .dbd-hbox-primary {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  background-image: linear-gradient(180deg, var(--ant-color-primary-bg) 0%, var(--ant-color-bg-container) 78px) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hlbl {
+  color: var(--ant-color-primary-text) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
 }
 
 html[data-report-theme="mainline"] .dbd-hbig {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hsub {
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-pos-value,
+html[data-report-theme="mainline"] .dbd-pos-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 2px 10px !important;
+  border-radius: 4px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+}
+
+/* Gauge Card (Ant Progress Style) */
+html[data-report-theme="mainline"] .dbd-gauge-wrap .dbd-hlbl {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-track {
+  height: 8px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #ff4d4f 0%, #faad14 48%, #52c41a 100%) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-pin {
+  background: var(--ant-color-text) !important;
+  box-shadow: 0 0 0 2px var(--ant-color-bg-container), 0 1px 4px rgba(0, 0, 0, 0.35) !important;
+  border-radius: 2px;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-legend {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+/* Ant Statistic Cards (.dbd-grid / .dbd-card) */
+html[data-report-theme="mainline"] .dbd-card {
+  padding: 12px 14px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-card h3,
+html[data-report-theme="mainline"] .dbd-card h4 {
+  border-left: none !important;
+  border-left-width: 0 !important;
+  padding-left: 0 !important;
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-bottom: 4px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-hsub,
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  color: var(--rt-text-sec) !important;
+html[data-report-theme="mainline"] .dbd-hsub span {
+  font-size: 13px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 7px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-card h4 {
-  border-left: none !important;
-  padding-left: 0 !important;
-  color: var(--rt-muted) !important;
-  font-size: 11.5px !important;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi {
   font-family: var(--rt-font-mono);
-  color: var(--rt-text) !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
+  line-height: 1.3;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi.dbd-red {
-  color: var(--rt-up) !important;
+  color: var(--ant-red) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-green {
-  color: var(--rt-down) !important;
+  color: var(--ant-green) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-yellow {
-  color: var(--rt-warn) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .dbd-kpi.dbd-blue {
+  color: var(--ant-color-primary-text) !important;
 }
 
-html[data-report-theme="mainline"]:root body .dbd-pb-title {
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-section-title {
   border-left: none !important;
   border-left-width: 0 !important;
   padding-left: 0 !important;
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .dbd-scen.dbd-base {
-  box-shadow: none !important;
-  border: 1px solid var(--dbd-sc, var(--rt-link)) !important;
+/* Standalone Dashboard Hero Compatibility */
+html[data-report-theme="mainline"] .dbd-hero {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
+  border-bottom: none !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
+html[data-report-theme="mainline"] .dbd-desc {
+  color: var(--ant-color-text-secondary) !important;
+  border-top-color: var(--ant-color-border-secondary) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-right {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-/* Wordclouds: Always maintain calibrated dark stage for pastel inks */
-html[data-report-theme="mainline"] [data-wc-stage],
-html[data-report-theme="mainline"] .wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  border-radius: 10px !important;
-  color: #f4f4f5 !important;
-}
-html[data-report-theme="mainline"] [data-wc-stage] h3,
-html[data-report-theme="mainline"] [data-wc-stage] h4,
-html[data-report-theme="mainline"] [data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
-}
-
-/* Tables: Crisp borderless horizontal hairlines + dense scannability */
+/* Ant Design Compact Bordered Tables */
 html[data-report-theme="mainline"] .table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   max-width: 100%;
-  border-radius: 8px;
+  border-radius: var(--ant-radius-lg);
 }
 
 html[data-report-theme="mainline"] table {
   width: 100%;
   border-collapse: collapse;
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   font-variant-numeric: tabular-nums;
-  border-radius: 8px;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg);
   overflow: hidden;
 }
 
+html[data-report-theme="mainline"]:root body table th,
 html[data-report-theme="mainline"] thead th,
 html[data-report-theme="mainline"] th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
-  border-bottom: 1px solid var(--rt-border-strong) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
   font-weight: 600 !important;
-  font-size: 11.5px !important;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  padding: 9px 10px !important;
+  font-size: 12.5px !important;
+  padding: 9px 12px !important;
   white-space: nowrap;
 }
 
+html[data-report-theme="mainline"] thead th:last-child,
+html[data-report-theme="mainline"] th:last-child,
+html[data-report-theme="mainline"] tbody td:last-child,
+html[data-report-theme="mainline"] td:last-child {
+  border-right: none !important;
+}
+
 html[data-report-theme="mainline"] td {
-  border-bottom: 1px solid var(--rt-divider) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12.5px;
-  padding: 8px 10px !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px;
+  padding: 8px 12px !important;
   vertical-align: middle;
 }
 
-html[data-report-theme="mainline"] tbody tr:hover td {
-  background: var(--rt-hover) !important;
-}
-
-/* Override global legacy tr:nth-child(2n) { background:#1b2128 } in both Dark & Light modes */
 html[data-report-theme="mainline"]:root body table tr,
 html[data-report-theme="mainline"]:root body table tr:nth-child(2n),
 html[data-report-theme="mainline"]:root body table tr:nth-child(even),
 html[data-report-theme="mainline"]:root body table tr:nth-child(odd) {
   background: transparent !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:nth-child(even) td {
-  background: color-mix(in srgb, var(--rt-soft) 50%, transparent) !important;
+  background: color-mix(in srgb, var(--ant-color-fill-alter) 65%, transparent) !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:hover td {
-  background: var(--rt-hover) !important;
+  background: var(--ant-color-primary-bg) !important;
 }
-html[data-report-theme="mainline"]:root body table th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
+
+html[data-report-theme="mainline"] tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+html[data-report-theme="mainline"] td b {
+  color: var(--ant-color-text);
+  font-weight: 600;
 }
 
 html[data-report-theme="mainline"] td.report-num,
@@ -906,234 +1002,136 @@ html[data-report-theme="mainline"] th.report-num {
 }
 
 html[data-report-theme="mainline"] .echelon-table .height-cell {
-  background: var(--rt-soft) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-primary-text) !important;
   font-family: var(--rt-font-mono);
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .matrix-table .sub-th {
-  background: var(--rt-well) !important;
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"] .r-body {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-
-/* Status Chips & Trend Tags */
+/* Ant Design Tag Chips (.rating-item, .pct-red, .pct-yellow, .badge, .f-tag, .qt-chip) */
 html[data-report-theme="mainline"] .rating-bar {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-}
-html[data-report-theme="mainline"] .rating-tag,
-html[data-report-theme="mainline"] .lb-item,
-html[data-report-theme="mainline"] .lb-tab {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"] .lb-tab.active {
-  background: var(--rt-up) !important;
-  border-color: var(--rt-up) !important;
-  color: #ffffff !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-bottom: 12px !important;
+  gap: 8px !important;
 }
 
-/* Specialized Subpage Hub Cards (Screenshot 5 Upgrade) */
-html[data-report-theme="mainline"] .bottom-subpage-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 12px;
-  margin: 14px 0 22px;
-}
-
-html[data-report-theme="mainline"] .hub-card {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 16px 18px !important;
-  box-shadow: none !important;
-  transition: border-color 140ms ease, background-color 140ms ease;
-}
-
-html[data-report-theme="mainline"] .hub-card:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  transform: none !important;
-}
-
-html[data-report-theme="mainline"] .hub-card::before {
-  height: 2px !important;
-  opacity: 0.85;
-}
-
-html[data-report-theme="mainline"] .hub-card h3 {
-  color: var(--rt-text) !important;
-  font-size: 15px !important;
-  margin: 0 0 6px !important;
-}
-
-html[data-report-theme="mainline"] .hub-card p {
-  color: var(--rt-muted) !important;
-  font-size: 12.5px !important;
-  line-height: 1.55 !important;
-}
-
-html[data-report-theme="mainline"] .hub-card-btn {
+html[data-report-theme="mainline"] .rating-item {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin-top: 10px;
-  padding: 7px 12px !important;
-  border-radius: 7px !important;
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  gap: 6px;
+  padding: 3px 10px !important;
+  border-radius: 4px !important;
   font-size: 12.5px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+}
+
+html[data-report-theme="mainline"] .rating-item.rating-S {
+  background: var(--ant-red-bg) !important;
+  border-color: var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
   font-weight: 600 !important;
-  text-decoration: none !important;
-  box-shadow: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+html[data-report-theme="mainline"] .rating-item.rating-A {
+  background: var(--ant-volcano-bg) !important;
+  border-color: var(--ant-volcano-border) !important;
+  color: var(--ant-volcano) !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-B\+,
+html[data-report-theme="mainline"] .rating-item.rating-B {
+  background: var(--ant-cyan-bg) !important;
+  border-color: var(--ant-cyan-border) !important;
+  color: var(--ant-cyan) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-C {
+  background: var(--ant-gold-bg) !important;
+  border-color: var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-D,
+html[data-report-theme="mainline"] .rating-item.rating-E,
+html[data-report-theme="mainline"] .rating-item.rating-N {
+  background: var(--ant-color-fill-alter) !important;
+  border-color: var(--ant-color-border) !important;
+  color: var(--ant-color-text-secondary) !important;
 }
 
-html[data-report-theme="mainline"] .hub-card-btn:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"] .trend-tag {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-left: 2px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .trend-up {
+  color: var(--ant-red) !important;
+}
+html[data-report-theme="mainline"] .trend-down {
+  color: var(--ant-green) !important;
+}
+html[data-report-theme="mainline"] .trend-flat {
+  color: var(--ant-color-text-tertiary) !important;
 }
 
-/* Subpage Conclusions & Legacy Inline Surface Bridges (Dark & Light Parity) */
-html[data-report-theme="mainline"] [style*="background:#0d1117"],
-html[data-report-theme="mainline"] [style*="background: #0d1117"],
-html[data-report-theme="mainline"] [style*="background:#0b0f19"],
-html[data-report-theme="mainline"] [style*="background:#0f141c"],
-html[data-report-theme="mainline"] [style*="background:#010409"],
-html[data-report-theme="mainline"] [style*="background:#090e15"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text) !important;
+html[data-report-theme="mainline"] .echelon-table .pct-red {
+  background: var(--ant-red-bg) !important;
+  border: 1px solid var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
+}
+html[data-report-theme="mainline"] .echelon-table .pct-yellow {
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
 }
 
-html[data-report-theme="mainline"] [style*="background:#161b22"],
-html[data-report-theme="mainline"] [style*="background: #161b22"],
-html[data-report-theme="mainline"] [style*="background:#111620"],
-html[data-report-theme="mainline"] [style*="background:rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22, 27, 34"],
-html[data-report-theme="mainline"] [style*="background:rgba(0,0,0,0.5)"],
-html[data-report-theme="mainline"] [style*="background: rgba(0,0,0,0.5)"] {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"] .qt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px !important;
+  line-height: 1.45 !important;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--ant-color-fill-alter);
+  border: 1px solid var(--ant-color-border);
+  color: var(--ant-color-text-secondary);
 }
 
-html[data-report-theme="mainline"] [style*="background:#1c2128"],
-html[data-report-theme="mainline"] [style*="background: #1c2128"],
-html[data-report-theme="mainline"] [style*="background:#21262d"],
-html[data-report-theme="mainline"] [style*="background: #21262d"],
-html[data-report-theme="mainline"] [style*="background:#182637"],
-html[data-report-theme="mainline"] [style*="background:#192a40"] {
-  background: var(--rt-soft) !important;
+/* Main Report Section Cards */
+html[data-report-theme="mainline"] #sec-mainline-echelon-card,
+html[data-report-theme="mainline"] #sec-tactics-recap-section,
+html[data-report-theme="mainline"] #sec-baotuan-cb-summary {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  padding: 16px 18px !important;
+  margin-bottom: 14px !important;
 }
 
-html[data-report-theme="mainline"] [style*="border:1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border-color:#30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #527a9c"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #54718f"] {
-  border-color: var(--rt-border) !important;
+/* Wordclouds: Always maintain dark stage if rendered on standalone pages */
+html[data-report-theme="mainline"]:root body div[data-wc-stage],
+html[data-report-theme="mainline"]:root body section[data-wc-stage],
+html[data-report-theme="mainline"]:root body div.wc-stage {
+  background: var(--rt-wc-bg) !important;
+  border: 1px solid var(--rt-wc-border) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#dbe7f3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e0e0e0"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8eef5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="background:#0d1117"] b[style*="color:#fff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [data-wc-preserve-skip] {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#b1bac4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#9aa7b4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #9aa7b4"] {
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79b8ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79c0ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#00cccc"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-plate {
-  color: var(--rt-link) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#bc8cff"] {
-  color: #7c3aed !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffcc00"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffd700"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e3b341"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#d29922"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0883e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8b66a"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-name {
-  color: var(--rt-warn) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff8888"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff7b72"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f85149"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-stop {
-  color: var(--rt-up) !important;
-}
-
-/* Hot Theme Section (.hot-theme-section) dual-mode overrides */
-html[data-report-theme="mainline"]:root body .hot-theme-section {
-  --ht-bg: var(--rt-surface) !important;
-  --ht-card: var(--rt-well) !important;
-  --ht-line: var(--rt-border) !important;
-  --ht-text: var(--rt-text-sec) !important;
-  --ht-accent: var(--rt-link) !important;
-  --ht-muted: var(--rt-muted) !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section h2,
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card h3,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-verdict {
-  color: var(--rt-text) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-focus-item,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-thesis {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-left-width: 1px !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-follow {
-  color: var(--rt-muted) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .learned-theme-card header span,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-metric,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-cooling b {
-  color: var(--rt-warn) !important;
-}
-
-/* Portal Page (.wrap / publish_site.py) dual-mode overrides */
+/* Portal Page (.wrap / publish_site.py) Ant Design Upgrade */
 html[data-report-theme="mainline"]:root body .hero,
 html[data-report-theme="mainline"]:root body .verdict,
 html[data-report-theme="mainline"]:root body .dashboard-entry,
@@ -1141,201 +1139,251 @@ html[data-report-theme="mainline"]:root body .dragon-entry,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"],
 html[data-report-theme="mainline"]:root body div[style*="linear-gradient"]:not(.dbd-gauge-track):not([data-wc-stage]),
 html[data-report-theme="mainline"]:root body section[style*="linear-gradient"] {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
   border-left-width: 1px !important;
-  box-shadow: none !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
+
 html[data-report-theme="mainline"]:root body .dashboard-entry:hover,
 html[data-report-theme="mainline"]:root body .dragon-entry:hover,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"]:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
+
+html[data-report-theme="mainline"]:root body .btn {
+  background: var(--ant-color-primary-btn, #0958d9) !important;
+  color: #ffffff !important;
+  border-radius: var(--ant-radius) !important;
+  font-weight: 500 !important;
+  box-shadow: 0 2px 0 rgba(5, 145, 255, 0.1) !important;
+}
+html[data-report-theme="mainline"]:root body .btn:hover {
+  background: var(--ant-color-primary-btn-hover, #003eb3) !important;
+  color: #ffffff !important;
+}
+
 html[data-report-theme="mainline"]:root body .day {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .day:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
 }
+
 html[data-report-theme="mainline"]:root body .de-title,
+html[data-report-theme="mainline"]:root body .verdict-stance,
 html[data-report-theme="mainline"]:root body .verdict-head,
 html[data-report-theme="mainline"]:root body .verdict-play,
 html[data-report-theme="mainline"]:root body .verdict-reads b,
 html[data-report-theme="mainline"]:root body .hero-info .date {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-stance {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-play b {
+  color: var(--ant-color-primary-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-reads {
+  border-top-color: var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"]:root body .badge {
+  border-radius: 4px !important;
+  font-weight: 500 !important;
+}
+html[data-report-theme="mainline"]:root body .badge.ok {
+  color: var(--ant-green) !important;
+  background: var(--ant-green-bg) !important;
+  border: 1px solid var(--ant-green-border) !important;
+}
+html[data-report-theme="mainline"]:root body .badge.warn {
+  color: var(--ant-gold) !important;
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
 }
 html[data-report-theme="mainline"]:root body .de-label,
 html[data-report-theme="mainline"]:root body .de-right {
-  color: var(--rt-link) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .de-sub,
 html[data-report-theme="mainline"]:root body .tagline,
-html[data-report-theme="mainline"]:root body .hero-info .sub {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .hero-info .label,
+html[data-report-theme="mainline"]:root body .hero-info .sub,
+html[data-report-theme="mainline"]:root body .verdict-label,
+html[data-report-theme="mainline"]:root body .month-label,
+html[data-report-theme="mainline"]:root body .section-title,
+html[data-report-theme="mainline"]:root body .empty,
+html[data-report-theme="mainline"]:root body footer {
+  color: var(--ant-color-text-tertiary) !important;
+}
+html[data-report-theme="mainline"]:root body .de-label,
+html[data-report-theme="mainline"]:root body .de-sub,
+html[data-report-theme="mainline"]:root body .verdict-label {
+  font-size: 12px !important;
 }
 
-/* Re-apply subtle borderless spacing & clean conclusion cards */
-html[data-report-theme="mainline"] .qt-concl-card {
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border);
-  border-radius: 10px;
-  padding: 16px 18px;
-}
-
-html[data-report-theme="mainline"] .qt-concl-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-
-html[data-report-theme="mainline"] .qt-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 600;
-  background: var(--rt-soft);
-  border: 1px solid var(--rt-border);
-  color: var(--rt-text-sec);
-}
-
-/* Keep crowding opportunity links readable */
-html[data-report-theme="mainline"] #sec-crowding-opportunity > a {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 12px;
-  border-radius: 8px;
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border-strong);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-/* Daily Fupan Section + Recap + Next-Day Plan + Zhao Subpage Parity */
+/* Subpages Compatibility: Daily Fupan, Plan, Zhao, Chan, Hot Theme, Crowding */
 html[data-report-theme="mainline"]:root body .daily-fupan-section,
 html[data-report-theme="mainline"]:root body .trend-regime,
 html[data-report-theme="mainline"]:root body .phase-resonance-block,
 html[data-report-theme="mainline"]:root body .law-card,
 html[data-report-theme="mainline"]:root body .summary-item,
-html[data-report-theme="mainline"]:root body .top-part-navigator {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"]:root body .top-part-navigator,
+html[data-report-theme="mainline"]:root body .hot-theme-section {
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  box-shadow: none !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text-secondary) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .top-part-navigator a {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-text) !important;
 }
-
 html[data-report-theme="mainline"]:root body .top-part-navigator a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 
 html[data-report-theme="mainline"]:root body .part-banner {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--rt-link) !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .hero-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .sec-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .part-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .law-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .chart-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .stock-name,
-html[data-report-theme="mainline"][data-color-mode="light"] .card .v,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-val,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-action-box {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .part-subtitle,
-html[data-report-theme="mainline"][data-color-mode="light"] .top-part-navigator {
-  color: var(--rt-muted) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .nav-cur {
-  background: var(--rt-link-soft) !important;
-  border: 1px solid var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.red {
-  color: var(--rt-up) !important;
-  background: var(--rt-up-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.blue {
-  color: var(--rt-link) !important;
-  background: var(--rt-link-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.amber {
-  color: var(--rt-warn) !important;
-  background: var(--rt-warn-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.green {
-  color: var(--rt-down) !important;
-  background: var(--rt-down-soft) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *),
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *) {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] [style*="background:#30363d"],
-html[data-report-theme="mainline"] [style*="background: #30363d"],
-html[data-report-theme="mainline"] [style*="background:rgba(48,54,61"],
-html[data-report-theme="mainline"] [style*="background: rgba(48, 54, 61"],
-html[data-report-theme="mainline"] [style*="background:rgba(13,17,23"],
-html[data-report-theme="mainline"] [style*="background: rgba(13, 17, 23"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
+/* Light-Mode Fallback Guards for Standalone Subpage Inline Dark Styles */
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0b0f19"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0f141c"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#010409"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#090e15"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#111620"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22, 27, 34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(13,17,23"] {
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
 }
 
-/* Highest specificity guard for dark wordcloud stages & inner concept strip */
-html[data-report-theme="mainline"]:root body div[data-wc-stage],
-html[data-report-theme="mainline"]:root body section[data-wc-stage],
-html[data-report-theme="mainline"]:root body div.wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  color: #f4f4f5 !important;
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border-color:#30363d"] {
+  border-color: var(--ant-color-border-secondary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] h3,
-html[data-report-theme="mainline"]:root body div[data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#dbe7f3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e0e0e0"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8eef5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .hero-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .sec-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .part-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .law-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .chart-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .stock-name {
+  color: var(--ant-color-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] {
-  background: #18181f !important;
-  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b1bac4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#9aa7b4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #9aa7b4"] {
+  color: var(--ant-color-text-tertiary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] h4 {
-  color: #38bdf8 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79b8ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79c0ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8ab4f8"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#00cccc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#a78bfa"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b9a5f4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-plate {
+  color: var(--ant-color-primary-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span {
-  background: #0d0d10 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#bc8cff"] {
+  color: var(--ant-purple) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span b {
-  color: #f4f4f5 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#3fb950"] {
+  color: var(--ant-green) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff4444"] {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:11px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 11px"] {
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffcc00"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffd700"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e3b341"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#d29922"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0883e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8b66a"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-name {
+  color: var(--ant-gold) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff8888"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff7b72"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f85149"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-stop {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *),
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *) {
+  color: var(--ant-color-text) !important;
 }
 
 /* Mobile Responsive Layout */
@@ -1343,32 +1391,20 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"] body {
     padding: 10px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header {
-    padding: 14px 14px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header {
+    padding: 12px 14px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header h1 {
-    font-size: 19px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+    margin-left: 0 !important;
   }
   html[data-report-theme="mainline"] .top-nav {
     padding: 8px 10px !important;
-    gap: 8px !important;
+    gap: 6px !important;
   }
   html[data-report-theme="mainline"] .top-nav a,
   html[data-report-theme="mainline"] .report-nav a {
     padding: 4px 8px !important;
-    font-size: 11.5px !important;
-  }
-  html[data-report-theme="mainline"] .qt-theme-btn {
-    padding: 5px 8px;
-    font-size: 11px;
-  }
-  html[data-report-theme="mainline"] h2,
-  html[data-report-theme="mainline"] .section-title {
-    font-size: 15.5px !important;
-    margin: 24px 0 12px !important;
-  }
-  html[data-report-theme="mainline"] .bottom-subpage-grid {
-    grid-template-columns: 1fr;
+    font-size: 12px !important;
   }
   html[data-report-theme="mainline"] .summary-grid,
   html[data-report-theme="mainline"] .dbd-grid,
@@ -1382,7 +1418,7 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"],
   html[data-report-theme="mainline"] body {
     background: #ffffff !important;
-    color: #111827 !important;
+    color: #141414 !important;
   }
   html[data-report-theme="mainline"] .top-nav,
   html[data-report-theme="mainline"] .report-nav,
@@ -1391,47 +1427,39 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     display: none !important;
   }
   html[data-report-theme="mainline"] .card,
-  html[data-report-theme="mainline"] .summary-card,
-  html[data-report-theme="mainline"] .dbd-hero,
+  html[data-report-theme="mainline"] .dbd-hbox,
   html[data-report-theme="mainline"] .dbd-card,
-  html[data-report-theme="mainline"] .hub-card {
-    background: #ffffff !important;
-    border: 1px solid #d1d5db !important;
+  html[data-report-theme="mainline"] .dbd-plan-compact {
+    border: 1px solid #d9d9d9 !important;
     box-shadow: none !important;
-    break-inside: avoid;
-  }
-  html[data-report-theme="mainline"] table {
-    break-inside: auto;
-  }
-  html[data-report-theme="mainline"] tr {
     break-inside: avoid;
   }
 }
 </style><script id="mainline-theme-controller">(function(){
-  var KEY='qt_theme_mode';
+  var KEY='qt_ant_theme_mode';
   function getMode(){
     try{
       var saved=localStorage.getItem(KEY);
       if(saved==='light'||saved==='dark') return saved;
     }catch(e){}
-    return 'dark';
+    return 'light';
   }
   function setRootMode(mode){
-    var m=(mode==='light')?'light':'dark';
+    var m=(mode==='dark')?'dark':'light';
     document.documentElement.setAttribute('data-color-mode',m);
     document.documentElement.style.colorScheme=m;
     return m;
   }
   function styleECharts(mode){
     if(typeof echarts==='undefined'||typeof echarts.getInstanceByDom!=='function') return;
-    var isLight=(mode==='light');
-    var bg=isLight?'#ffffff':'#111114';
-    var txt=isLight?'#09090b':'#f4f4f5';
-    var muted=isLight?'#52525b':'#a1a1aa';
-    var axisLine=isLight?'rgba(15,23,42,0.16)':'rgba(255,255,255,0.12)';
-    var splitLine=isLight?'rgba(15,23,42,0.08)':'rgba(255,255,255,0.06)';
-    var tipBg=isLight?'rgba(255,255,255,0.97)':'rgba(17,17,20,0.96)';
-    var zoomBg=isLight?'#f1f5f9':'#0d0d10';
+    var isLight=(mode!=='dark');
+    var bg=isLight?'#ffffff':'#1f1f1f';
+    var txt=isLight?'rgba(0,0,0,0.88)':'rgba(255,255,255,0.85)';
+    var muted=isLight?'rgba(0,0,0,0.58)':'rgba(255,255,255,0.56)';
+    var axisLine=isLight?'#d9d9d9':'#424242';
+    var splitLine=isLight?'#f0f0f0':'#303030';
+    var tipBg=isLight?'rgba(255,255,255,0.98)':'rgba(31,31,31,0.98)';
+    var zoomBg=isLight?'#fafafa':'#141414';
     var nodes=document.querySelectorAll('[_echarts_instance_]');
     for(var i=0;i<nodes.length;i++){
       try{
@@ -1475,22 +1503,24 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     updateButtons(m);
     styleECharts(m);
   }
+  var SUN_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  var MOON_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
   function mountToggle(){
     if(document.querySelector('.qt-theme-switch')) return;
-    var dock=document.querySelector('.top-nav')
+    var dock=document.querySelector('.dashboard-header')
+      ||document.querySelector('.top-nav')
       ||document.querySelector('.top-back')
       ||document.querySelector('.topbar')
       ||document.querySelector('.report-nav')
       ||document.querySelector('body > nav')
-      ||document.querySelector('.dashboard-header')
       ||document.body;
     if(!dock) return;
     var sw=document.createElement('div');
     sw.className='qt-theme-switch'+(dock===document.body?' qt-theme-floating':'');
     sw.setAttribute('role','group');
-    sw.setAttribute('aria-label','界面主题切换');
-    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">深色</button>'
-      +'<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="false">浅色</button>';
+    sw.setAttribute('aria-label','Ant Design 明暗模式切换');
+    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="true">'+SUN_SVG+'<span>浅色</span></button>'
+      +'<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">'+MOON_SVG+'<span>深色</span></button>';
     sw.addEventListener('click',function(ev){
       var b=ev.target&&ev.target.closest?ev.target.closest('.qt-theme-btn[data-mode]'):null;
       if(!b) return;
@@ -3502,9 +3532,125 @@ var LTM_lb = [{"name": "大有能源", "sb_idx": 0, "peak_idx": 2, "peak_h": 8, 
     </div>
     
 
-    <h2 class="section-title" id="sec-9">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="5">AI算力</th><th colspan="1">机器人</th><th colspan="2">AI应用</th><th colspan="2">新能源电网</th><th colspan="3">军工航天</th><th colspan="2">周期资源</th><th colspan="2">医药</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">电网</th><th class="sub-th">储能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">低空经济</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td></td><td></td><td></td><td><div><b>澳弘电子</b></div></td><td></td><td><div title="机器人概念<br>华为概念 | 家电+机器人概念；1. 家电：据2026年半年报，九阳股份专注于小家电系列产品的研发、生产和销售，持续聚焦小家电主业，稳步发展厨房小家电、水家电及炊具等产品线  2. 机器人概念：据2026年10月13日公告，九阳股份持有深思考人工智能机器人科技（北京）有限公司7.92%股权，该公司深耕类脑人工智能技术；九阳股份全资子公司杭州九阳小家电有限公司参股享刻智能技术（北京）有限公司，系财务性投资机器人领域，尚处早期阶段" style="cursor:help;"><b>九阳股份</b></div><br><div title="减速器<br>机器人概念 | 机器人概念；据2026年8月27日公告，公司精密传动部件板块锚定具身智能等新兴赛道，谐波减速器、精密行星减速器等核心产品批量试样及供货正稳步推进；公司精密减速器智能制造项目实施主体为宁波东力精密传动有限公司，预计年产精密减速器200万台" style="cursor:help;"><b>宁波东力</b></div></td><td><div title="空间计算<br>物理AI | 物理AI；10月19日财联社消息，当地时间10月20日至22日，英伟达GTC大会将在德国柏林举行。据官方介绍，大会覆盖完整人工智能技术栈，将聚焦加速计算、智能体AI（Agentic AI）、物理AI（Physical AI）、机器人、开源模型、AI基础设施等方向。  物理AI：据2026年9月15日投资者关系活动记录表，公司围绕物理AI与具身训练所需的空间数据、仿真交互数据、无本体数据、本体数据四大类数据构建物理AI数据基座；FunSim具身智能数据仿真平台与自研FTE引擎深度协同，具备从数据采集、仿真验证到真机部署全链路能力。" style="cursor:help;"><b>凡拓数创</b></div><br><div title="AI安全<br>数据安全 | AI安全+股权转让；1. AI安全：据2026年半年报，公司在传媒安全方向依托“慧视”大模型，持续迭代内容审核、舆情分析与融媒监管产品，推进鉴伪溯源等技术的研发与应用，提升内容安全与可信AI能力；基于“AI+视听安全”理念打造“慧X”七大系列能力矩阵，慧识运用多模态大模型，依靠水印、音视频特征及语义检测甄别AIGC与AI魔改内容.  2. 股权转让：据2026年9月11日晚公告，博汇科技控股股东、实际控制人及其一致行动人孙传明、郭忠武、博聚睿智等转让方拟通过协议转让方式，向深圳市明心泓智科技合伙企业（有限合伙）合计转让公司14.6%股份，转让价款合计2...." style="cursor:help;"><b>博汇科技</b></div></td><td><div><b>新华传媒</b></div><br><div><b>新华文轩</b></div><br><div><b>慈文传媒</b></div></td><td></td><td><div><b>时代万恒</b></div></td><td><div title="工业4.0<br>机器人概念 | 机器人概念+商业航天；1. 机器人概念：据2026年1月1日公告，公司现有主营业务仍以胎圈钢丝、钢帘线以及胶管钢丝的研发、生产和销售为主，公司机器人腱绳产品总体尚处于探索试验阶段，目前未实现批量生产，未产生实质性收益。  2. 商业航天：据2026年1月1日公告，公司持有湖北三江航天江北机械工程有限公司4.216%的股权，该公司主要从事航天动力系统、天线罩等航天产品研发生产。上述投资属于财务性投资，股权占比较小，目前净利润规模较小，对公司业绩影响甚微。" style="cursor:help;"><b>大业股份</b></div></td><td><div title="AI应用<br>无人机 | 军工+AI应用；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。  1. 军工：据2026年半年报，公司产品广泛应用于部队、公安、消防等关系到国计民生的重要基础行业。  2. AI应用：据2026年半年报，公司新技术产品在专业照明市场实现显著增长，尤其“照明+AI”融合产品引领工业照明向智能化、数字化方向发展；公司深度融合AI技术，依托自有移动摄像产品，通过AI视觉识别算法挖掘现场数据价..." style="cursor:help;"><b>海洋王</b></div><br><div title="传感器<br>专精特新 | 军工；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。  军工：据2026年7月1日公告，公司控股股东东北工业集团有限公司为有限责任公司（非自然人投资或控股的法人独资），主要股东为中国兵器工业集团有限公司，其经营范围包括军用机电产品及其零部件的科研加工制造，机械零部件表面处理，固定资产租赁。" style="cursor:help;"><b>长春一东</b></div></td><td><div title="AI安全<br>数据安全 | AI安全+低空经济；1. AI安全：据2026年半年报，吉大正元在AI安全方面围绕大模型应用中的数据安全、模型安全、内容安全等安全要求，持续研发并完善大模型安全护栏产品，并通过数据安全、保密护栏等产品为党政等AI大模型应用提供安全保障  2. 低空经济：据2026年10月19日公告，公司聚焦低空经济发展需求，参与制定“星-机-地”协同安全解决方案；配载公司安全组件的相关试验卫星于2026年4月成功发射；不过相关业务收入占比较低，尚未形成规模化收入。" style="cursor:help;"><b>吉大正元</b></div><br><div title="电机电控<br>汽车零部件 | 低空经济(飞行汽车)；财联社10月16日电，马斯克表示，将在2028年开始生产第二代Roadster跑车。当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。  飞行汽车：据2026年半年报，东安动力低空经济全速争先，增程发动机已成功配套飞行汽车；东安动力拥有低空动力/新能源车用动力转子发动机等四大发动机产品平台，致力于为低空飞行器等提供发动机、传动系统及动力总成一体化解决方案。" style="cursor:help;"><b>东安动力</b></div></td><td><div><b>善水科技</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">B级</td><td><div><b>众捷汽车</b></div><br><div title="数据安全<br>华为昇腾 | AI政务+AI视频；10月20日人民网报道，社保基金会原党组成员、副理事长王文灵严重违纪违法被开除党籍和公职  1. AI政务：据2026年10月15日互动易，南威软件自研推出WellWork组织级AI Agent操作系统平台，专门面向政务场景，具备安全合规、跨系统协同、组织级记忆、开箱即用四大核心特性，可孵化数字公务员、数字民警、数字员工等多元智能形态。  2. AI视频：据2026年10月15日互动易，公司AI短剧业务首部海外AI短剧已于8月制作完成。按照规划，2026年下半年计划出品25部高质量AI短剧，整体产能规划为年产超100部，公司海外短..." style="cursor:help;"><b>南威软件</b></div></td><td><div><b>冰山冷热</b></div></td><td><div><b>郑中设计</b></div></td><td></td><td><div title="端侧AI<br>鸿蒙概念 | 端侧AI+服装家纺；1. 端侧AI：据2026年9月15日投资者关系活动记录表，公司于2026年9月发布T12智能床，T12为行业首款端侧AI智能床，搭载10纳米制程、64位SOC处理器，集成CPU、GPU、NPU，将本地算力首次应用于智能寝具，睡眠感知与模型运算均在床垫本地完成。  2. 服装家纺：据2026年半年报，慕思股份主要从事床垫、床架、床品及其配套家居的研发、设计、生产和销售，主要产品包括中高端床垫、床架、沙发、床品和其他产品" style="cursor:help;"><b>慕思股份</b></div></td><td><div title="智能音箱<br>MIM | 机器人概念+电子烟；1. 机器人概念：据2026年9月30日公告，公司拟使用本次发行部分募集资金建设机器人与智能终端精密结构件及模组制造项目（一期），计划投资4.02亿元，用于建设机器人与智能终端精密结构件及模组生产线  2. 电子烟：据2025年6月6日互动易，科森科技生产加热不燃烧电子烟结构件，客户有PMI等。" style="cursor:help;"><b>科森科技</b></div></td><td></td><td></td><td><div><b>华瓷股份</b></div></td><td><div title="华为概念<br>锂电池 | 并购重组+电解液；10月20日复牌。  并购重组+电解液：据2026年10月19日晚公告，三峡新材拟以发行股份及支付现金方式购买珠海赛纬100%股权，并向包括当阳城投在内的不超过35名特定对象募集配套资金不超过10亿元；公告称剩余资金不低于80%用于标的公司基地建设。标的公司主要从事锂离子电池电解液的研发、生产和销售。" style="cursor:help;"><b>三峡新材</b></div></td><td></td><td><div><b>高凌信息</b></div></td><td></td><td></td><td><div title="小米机器人<br>机器人概念 | 低空经济+储气罐；10月16日财联社报道，京津冀等5个城市群将开展氢能综合应用试点工作。 当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。  1. 低空经济：据2026年5月19日互动易，公司70MPaIV型储氢瓶可以应用于氢能无人机领域，受加氢设施限制及综合竞争因素影响，该产品未在氢能无人机领域产生销售  2. 储气罐：据2026年半年报，京城股份及下属子公司具有B1级无缝气瓶、B3级纤维缠绕气瓶、B4级低温绝热气瓶的设计和A2级高压容器、B1级无缝气瓶、B3级..." style="cursor:help;"><b>京城股份</b></div></td><td><div title="DeepSeek<br>人工智能 | 医药+三季报增长；1. 医药：据2026年半年报，公司医院推广部下设心脑血管及代谢药物事业部、综合药物事业部、肿瘤药物事业部，以公司丰富的创新药、原研药及高品质仿制药产品组合为基础，持续将高质量治疗药物覆盖到国内众多医疗机构  2. 三季报增长：10月16日晚公告，预计2026年1-9月归属于上市公司股东的净利润盈利约:115,000万元,同比上年增长:149.46%左右,同比上年增长68,900万元左右。" style="cursor:help;"><b>海正药业</b></div><br><div><b>莱美药业</b></div></td><td><div><b>近岸蛋白</b></div></td></tr></table></div>
+    <h2 class="section-title" id="sec-9">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="5">AI算力</th><th colspan="1">机器人</th><th colspan="2">AI应用</th><th colspan="2">新能源电网</th><th colspan="3">军工航天</th><th colspan="2">周期资源</th><th colspan="2">医药</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">电网</th><th class="sub-th">储能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">低空经济</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td></td><td></td><td></td><td><div><b>澳弘电子</b></div></td><td></td><td><div title="机器人概念<br>华为概念 | 家电+机器人概念；1. 家电：据2026年半年报，九阳股份专注于小家电系列产品的研发、生产和销售，持续聚焦小家电主业，稳步发展厨房小家电、水家电及炊具等产品线
+ 
+ 2. 机器人概念：据2026年10月13日公告，九阳股份持有深思考人工智能机器人科技（北京）有限公司7.92%股权，该公司深耕类脑人工智能技术；九阳股份全资子公司杭州九阳小家电有限公司参股享刻智能技术（北京）有限公司，系财务性投资机器人领域，尚处早期阶段" style="cursor:help;"><b>九阳股份</b></div><br><div title="减速器<br>机器人概念 | 机器人概念；据2026年8月27日公告，公司精密传动部件板块锚定具身智能等新兴赛道，谐波减速器、精密行星减速器等核心产品批量试样及供货正稳步推进；公司精密减速器智能制造项目实施主体为宁波东力精密传动有限公司，预计年产精密减速器200万台" style="cursor:help;"><b>宁波东力</b></div></td><td><div title="空间计算<br>物理AI | 物理AI；10月19日财联社消息，当地时间10月20日至22日，英伟达GTC大会将在德国柏林举行。据官方介绍，大会覆盖完整人工智能技术栈，将聚焦加速计算、智能体AI（Agentic AI）、物理AI（Physical AI）、机器人、开源模型、AI基础设施等方向。
+ 
+ 物理AI：据2026年9月15日投资者关系活动记录表，公司围绕物理AI与具身训练所需的空间数据、仿真交互数据、无本体数据、本体数据四大类数据构建物理AI数据基座；FunSim具身智能数据仿真平台与自研FTE引擎深度协同，具备从数据采集、仿真验证到真机部署全链路能力。" style="cursor:help;"><b>凡拓数创</b></div><br><div title="AI安全<br>数据安全 | AI安全+股权转让；1. AI安全：据2026年半年报，公司在传媒安全方向依托“慧视”大模型，持续迭代内容审核、舆情分析与融媒监管产品，推进鉴伪溯源等技术的研发与应用，提升内容安全与可信AI能力；基于“AI+视听安全”理念打造“慧X”七大系列能力矩阵，慧识运用多模态大模型，依靠水印、音视频特征及语义检测甄别AIGC与AI魔改内容.
+ 
+ 2. 股权转让：据2026年9月11日晚公告，博汇科技控股股东、实际控制人及其一致行动人孙传明、郭忠武、博聚睿智等转让方拟通过协议转让方式，向深圳市明心泓智科技合伙企业（有限合伙）合计转让公司14.6%股份，转让价款合计2...." style="cursor:help;"><b>博汇科技</b></div></td><td><div><b>新华传媒</b></div><br><div><b>新华文轩</b></div><br><div><b>慈文传媒</b></div></td><td></td><td><div><b>时代万恒</b></div></td><td><div title="工业4.0<br>机器人概念 | 机器人概念+商业航天；1. 机器人概念：据2026年1月1日公告，公司现有主营业务仍以胎圈钢丝、钢帘线以及胶管钢丝的研发、生产和销售为主，公司机器人腱绳产品总体尚处于探索试验阶段，目前未实现批量生产，未产生实质性收益。
+ 
+ 2. 商业航天：据2026年1月1日公告，公司持有湖北三江航天江北机械工程有限公司4.216%的股权，该公司主要从事航天动力系统、天线罩等航天产品研发生产。上述投资属于财务性投资，股权占比较小，目前净利润规模较小，对公司业绩影响甚微。" style="cursor:help;"><b>大业股份</b></div></td><td><div title="AI应用<br>无人机 | 军工+AI应用；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。
+ 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。
+ 
+ 1. 军工：据2026年半年报，公司产品广泛应用于部队、公安、消防等关系到国计民生的重要基础行业。
+ 
+ 2. AI应用：据2026年半年报，公司新技术产品在专业照明市场实现显著增长，尤其“照明+AI”融合产品引领工业照明向智能化、数字化方向发展；公司深度融合AI技术，依托自有移动摄像产品，通过AI视觉识别算法挖掘现场数据价..." style="cursor:help;"><b>海洋王</b></div><br><div title="传感器<br>专精特新 | 军工；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。
+ 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。
+ 
+ 军工：据2026年7月1日公告，公司控股股东东北工业集团有限公司为有限责任公司（非自然人投资或控股的法人独资），主要股东为中国兵器工业集团有限公司，其经营范围包括军用机电产品及其零部件的科研加工制造，机械零部件表面处理，固定资产租赁。" style="cursor:help;"><b>长春一东</b></div></td><td><div title="AI安全<br>数据安全 | AI安全+低空经济；1. AI安全：据2026年半年报，吉大正元在AI安全方面围绕大模型应用中的数据安全、模型安全、内容安全等安全要求，持续研发并完善大模型安全护栏产品，并通过数据安全、保密护栏等产品为党政等AI大模型应用提供安全保障
+ 
+ 2. 低空经济：据2026年10月19日公告，公司聚焦低空经济发展需求，参与制定“星-机-地”协同安全解决方案；配载公司安全组件的相关试验卫星于2026年4月成功发射；不过相关业务收入占比较低，尚未形成规模化收入。" style="cursor:help;"><b>吉大正元</b></div><br><div title="电机电控<br>汽车零部件 | 低空经济(飞行汽车)；财联社10月16日电，马斯克表示，将在2028年开始生产第二代Roadster跑车。当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。
+ 
+ 飞行汽车：据2026年半年报，东安动力低空经济全速争先，增程发动机已成功配套飞行汽车；东安动力拥有低空动力/新能源车用动力转子发动机等四大发动机产品平台，致力于为低空飞行器等提供发动机、传动系统及动力总成一体化解决方案。" style="cursor:help;"><b>东安动力</b></div></td><td><div><b>善水科技</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">B级</td><td><div><b>众捷汽车</b></div><br><div title="数据安全<br>华为昇腾 | AI政务+AI视频；10月20日人民网报道，社保基金会原党组成员、副理事长王文灵严重违纪违法被开除党籍和公职
+ 
+ 1. AI政务：据2026年10月15日互动易，南威软件自研推出WellWork组织级AI Agent操作系统平台，专门面向政务场景，具备安全合规、跨系统协同、组织级记忆、开箱即用四大核心特性，可孵化数字公务员、数字民警、数字员工等多元智能形态。
+ 
+ 2. AI视频：据2026年10月15日互动易，公司AI短剧业务首部海外AI短剧已于8月制作完成。按照规划，2026年下半年计划出品25部高质量AI短剧，整体产能规划为年产超100部，公司海外短..." style="cursor:help;"><b>南威软件</b></div></td><td><div><b>冰山冷热</b></div></td><td><div><b>郑中设计</b></div></td><td></td><td><div title="端侧AI<br>鸿蒙概念 | 端侧AI+服装家纺；1. 端侧AI：据2026年9月15日投资者关系活动记录表，公司于2026年9月发布T12智能床，T12为行业首款端侧AI智能床，搭载10纳米制程、64位SOC处理器，集成CPU、GPU、NPU，将本地算力首次应用于智能寝具，睡眠感知与模型运算均在床垫本地完成。
+ 
+ 2. 服装家纺：据2026年半年报，慕思股份主要从事床垫、床架、床品及其配套家居的研发、设计、生产和销售，主要产品包括中高端床垫、床架、沙发、床品和其他产品" style="cursor:help;"><b>慕思股份</b></div></td><td><div title="智能音箱<br>MIM | 机器人概念+电子烟；1. 机器人概念：据2026年9月30日公告，公司拟使用本次发行部分募集资金建设机器人与智能终端精密结构件及模组制造项目（一期），计划投资4.02亿元，用于建设机器人与智能终端精密结构件及模组生产线
+ 
+ 2. 电子烟：据2025年6月6日互动易，科森科技生产加热不燃烧电子烟结构件，客户有PMI等。" style="cursor:help;"><b>科森科技</b></div></td><td></td><td></td><td><div><b>华瓷股份</b></div></td><td><div title="华为概念<br>锂电池 | 并购重组+电解液；10月20日复牌。
+ 
+ 并购重组+电解液：据2026年10月19日晚公告，三峡新材拟以发行股份及支付现金方式购买珠海赛纬100%股权，并向包括当阳城投在内的不超过35名特定对象募集配套资金不超过10亿元；公告称剩余资金不低于80%用于标的公司基地建设。标的公司主要从事锂离子电池电解液的研发、生产和销售。" style="cursor:help;"><b>三峡新材</b></div></td><td></td><td><div><b>高凌信息</b></div></td><td></td><td></td><td><div title="小米机器人<br>机器人概念 | 低空经济+储气罐；10月16日财联社报道，京津冀等5个城市群将开展氢能综合应用试点工作。
+ 当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。
+ 
+ 1. 低空经济：据2026年5月19日互动易，公司70MPaIV型储氢瓶可以应用于氢能无人机领域，受加氢设施限制及综合竞争因素影响，该产品未在氢能无人机领域产生销售
+ 
+ 2. 储气罐：据2026年半年报，京城股份及下属子公司具有B1级无缝气瓶、B3级纤维缠绕气瓶、B4级低温绝热气瓶的设计和A2级高压容器、B1级无缝气瓶、B3级..." style="cursor:help;"><b>京城股份</b></div></td><td><div title="DeepSeek<br>人工智能 | 医药+三季报增长；1. 医药：据2026年半年报，公司医院推广部下设心脑血管及代谢药物事业部、综合药物事业部、肿瘤药物事业部，以公司丰富的创新药、原研药及高品质仿制药产品组合为基础，持续将高质量治疗药物覆盖到国内众多医疗机构
+ 
+ 2. 三季报增长：10月16日晚公告，预计2026年1-9月归属于上市公司股东的净利润盈利约:115,000万元,同比上年增长:149.46%左右,同比上年增长68,900万元左右。" style="cursor:help;"><b>海正药业</b></div><br><div><b>莱美药业</b></div></td><td><div><b>近岸蛋白</b></div></td></tr></table></div>
 
-    <h2 class="section-title" id="sec-10">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th><th>游资战法研判与操作指引</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">40</td><td>机器人<br>27%</td><td>机器人概念<br>27%</td><td>嘉晨智能 格利尔 三峡新材 昂立教育 博通集成 移远通信 龙旗科技 日出东方 骏亚科技 华之杰 长裕集团 南威软件 春光科技 晶华新材 安记食品 瑞芯微 东亚药业 长龄液压 博汇科技 恒玄科技 永达股份 豪鹏科技 运机集团 信通电子 星光股份 鲁阳节能 粤 传 媒 九阳股份 日海智能 泰尔股份 爱仕达 富春环保 海南瑞泽 百洋股份 同为股份 美格智能 昂利康 长盈精密 迪安诊断 赛摩智能</td><td><span style="font-size:11px;color:#8b949e;">【铁律2 梯队接力】中位分流严重，去弱留强</span></td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">8</td><td><div class="pct-yellow">机器人<br>50%</div></td><td>机器人概念<br>50%</td><td>海正药业 浙江荣泰 科森科技 福莱新材 慕思股份 宁波东力 润建股份 凡拓数创</td><td><span style="font-size:11px;color:#06b6d4;"><b>【战法C模仿补涨/铁律2接力】</b>低位换手活口，重点看首板与2进3弱转强卡位</span></td></tr><tr><td class="height-cell">3连板</td><td class="count-cell">5</td><td><div class="pct-yellow">军工<br>40%</div></td><td>机器人<br>40%</td><td>长春一东 东安动力 京城股份 大业股份 海洋王</td><td><span style="font-size:11px;color:#bc8cff;"><b>【铁律3 双子星生死律】</b>5只同身位竞价PK去弱留强，只上竞价胜出的第一名</span></td></tr><tr><td class="height-cell">4连板</td><td class="count-cell">1</td><td><div class="pct-red">低空经济<br>100%</div></td><td>网络安全<br>100%</td><td>吉大正元</td><td><span style="font-size:11px;color:#22c55e;"><b>【战法A突破/铁律2空间锚】</b>突破事前P5，锚定全市场做多天花板，后排断层防守</span></td></tr></table><h2 class="section-title" id="sec-11">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="3">AI算力</th><th colspan="1">机器人</th><th colspan="2">AI应用</th><th colspan="1">新能源电网</th><th colspan="3">军工航天</th><th colspan="2">周期资源</th><th colspan="2">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">PCB</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">储能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">低空经济</th><th class="sub-th">有色</th><th class="sub-th">新材料</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[4连板] AI安全<br>数据安全 | AI安全+低空经济；1. AI安全：据2026年半年报，吉大正元在AI安全方面围绕大模型应用中的数据安全、模型安全、内容安全等安全要求，持续研发并完善大模型安全护栏产品，并通过数据安全、保密护栏等产品为党政等AI大模型应用提供安全保障  2. 低空经济：据2026年10月19日公告，公司聚焦低空经济发展需求，参与制定“星-机-地”协同安全解决方案；配载公司安全组件的相关试验卫星于2026年4月成功发射；不过相关业务收入占比较低，尚未形成规模化收入。" style="cursor:help;"><b>吉大正元</b></div></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] 工业4.0<br>机器人概念 | 机器人概念+商业航天；1. 机器人概念：据2026年1月1日公告，公司现有主营业务仍以胎圈钢丝、钢帘线以及胶管钢丝的研发、生产和销售为主，公司机器人腱绳产品总体尚处于探索试验阶段，目前未实现批量生产，未产生实质性收益。  2. 商业航天：据2026年1月1日公告，公司持有湖北三江航天江北机械工程有限公司4.216%的股权，该公司主要从事航天动力系统、天线罩等航天产品研发生产。上述投资属于财务性投资，股权占比较小，目前净利润规模较小，对公司业绩影响甚微。" style="cursor:help;"><b>大业股份</b></div></td><td><div title="[3连板] 传感器<br>专精特新 | 军工；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。  军工：据2026年7月1日公告，公司控股股东东北工业集团有限公司为有限责任公司（非自然人投资或控股的法人独资），主要股东为中国兵器工业集团有限公司，其经营范围包括军用机电产品及其零部件的科研加工制造，机械零部件表面处理，固定资产租赁。" style="cursor:help;"><b>长春一东</b></div><br><div title="[3连板] AI应用<br>无人机 | 军工+AI应用；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。  1. 军工：据2026年半年报，公司产品广泛应用于部队、公安、消防等关系到国计民生的重要基础行业。  2. AI应用：据2026年半年报，公司新技术产品在专业照明市场实现显著增长，尤其“照明+AI”融合产品引领工业照明向智能化、数字化方向发展；公司深度融合AI技术，依托自有移动摄像产品，通过AI视觉识别算法挖..." style="cursor:help;"><b>海洋王</b></div></td><td><div title="[3连板] 电机电控<br>汽车零部件 | 低空经济(飞行汽车)；财联社10月16日电，马斯克表示，将在2028年开始生产第二代Roadster跑车。当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。  飞行汽车：据2026年半年报，东安动力低空经济全速争先，增程发动机已成功配套飞行汽车；东安动力拥有低空动力/新能源车用动力转子发动机等四大发动机产品平台，致力于为低空飞行器等提供发动机、传动系统及动力总成一体化解决方案。" style="cursor:help;"><b>东安动力</b></div></td><td></td><td><div title="[3连板] 小米机器人<br>机器人概念 | 低空经济+储气罐；10月16日财联社报道，京津冀等5个城市群将开展氢能综合应用试点工作。 当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。  1. 低空经济：据2026年5月19日互动易，公司70MPaIV型储氢瓶可以应用于氢能无人机领域，受加氢设施限制及综合竞争因素影响，该产品未在氢能无人机领域产生销售  2. 储气罐：据2026年半年报，京城股份及下属子公司具有B1级无缝气瓶、B3级纤维缠绕气瓶、B4级低温绝热气瓶的设计和A2级高压容器、B1级无缝..." style="cursor:help;"><b>京城股份</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">2连板</td><td><div title="[2连板] 数据安全<br>华为昇腾 | 算力；据2026年10月18日晚公告，润建股份全资子公司五象云谷与境外X公司签订《AI词元跨境销售服务合同》，合同金额2亿美元（约合13.38亿元人民币），周期1年。五象云谷向X公司出售AI词元（Token）调用服务，开放API接口供其发起大模型推理调用，按实际消耗词元数量结算，年度采购额不低于2亿美元；算力资源部署于境内智算中心，由X公司跨境调用。该合同是公司词元工厂及词元出海业务落地闭环的重要里程碑。" style="cursor:help;"><b>润建股份</b></div></td><td></td><td></td><td><div title="[2连板] 减速器<br>机器人概念 | 机器人概念；据2026年8月25日投资者关系活动记录表，公司目前与国内外机器人厂商项目对接顺利，根据海外客户需求正积极推进泰国生产基地建设和产能搭建，2026年上半年度公司已向国内外客户交付机器人零部件相关产品，目前正根据国内外客户订单要求积极排产" style="cursor:help;"><b>浙江荣泰</b></div><br><div title="[2连板] 智能音箱<br>MIM | 机器人概念+电子烟；1. 机器人概念：据2026年9月30日公告，公司拟使用本次发行部分募集资金建设机器人与智能终端精密结构件及模组制造项目（一期），计划投资4.02亿元，用于建设机器人与智能终端精密结构件及模组生产线  2. 电子烟：据2025年6月6日互动易，科森科技生产加热不燃烧电子烟结构件，客户有PMI等。" style="cursor:help;"><b>科森科技</b></div><br><div title="[2连板] 灵巧手<br>传感器 | 机器人概念(灵巧手)；据2026年9月24日投资者关系活动记录表，福莱新材柔性传感业务现阶段重点聚焦四大主线：赋予灵巧手灵敏触觉的触觉传感系统；服务精密制造的工业检测数字感压；覆盖电池全生命周期安全监测；重塑人机交互体验的智能交互感知。" style="cursor:help;"><b>福莱新材</b></div><br><div title="[2连板] 减速器<br>机器人概念 | 机器人概念；据2026年8月27日公告，公司精密传动部件板块锚定具身智能等新兴赛道，谐波减速器、精密行星减速器等核心产品批量试样及供货正稳步推进；公司精密减速器智能制造项目实施主体为宁波东力精密传动有限公司，预计年产精密减速器200万台" style="cursor:help;"><b>宁波东力</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] DeepSeek<br>人工智能 | 医药+三季报增长；1. 医药：据2026年半年报，公司医院推广部下设心脑血管及代谢药物事业部、综合药物事业部、肿瘤药物事业部，以公司丰富的创新药、原研药及高品质仿制药产品组合为基础，持续将高质量治疗药物覆盖到国内众多医疗机构  2. 三季报增长：10月16日晚公告，预计2026年1-9月归属于上市公司股东的净利润盈利约:115,000万元,同比上年增长:149.46%左右,同比上年增长68,900万元左右。" style="cursor:help;"><b>海正药业</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[2连板] 端侧AI<br>鸿蒙概念 | 端侧AI+服装家纺；1. 端侧AI：据2026年9月15日投资者关系活动记录表，公司于2026年9月发布T12智能床，T12为行业首款端侧AI智能床，搭载10纳米制程、64位SOC处理器，集成CPU、GPU、NPU，将本地算力首次应用于智能寝具，睡眠感知与模型运算均在床垫本地完成。  2. 服装家纺：据2026年半年报，慕思股份主要从事床垫、床架、床品及其配套家居的研发、设计、生产和销售，主要产品包括中高端床垫、床架、沙发、床品和其他产品" style="cursor:help;"><b>慕思股份</b><br><span class="ml-tag-other">(家居)</span></div><br><div title="[2连板] 空间计算<br>物理AI | 物理AI；10月19日财联社消息，当地时间10月20日至22日，英伟达GTC大会将在德国柏林举行。据官方介绍，大会覆盖完整人工智能技术栈，将聚焦加速计算、智能体AI（Agentic AI）、物理AI（Physical AI）、机器人、开源模型、AI基础设施等方向。  物理AI：据2026年9月15日投资者关系活动记录表，公司围绕物理AI与具身训练所需的空间数据、仿真交互数据、无本体数据、本体数据四大类数据构建物理AI数据基座；FunSim具身智能数据仿真平台与自研FTE引擎深度协同，具备从数据采集、仿真验证到真机部署全链路能力。" style="cursor:help;"><b>凡拓数创</b><br><span class="ml-tag-other">(物理AI)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[3天2板] 数据安全<br>华为昇腾 | AI政务+AI视频；10月20日人民网报道，社保基金会原党组成员、副理事长王文灵严重违纪违法被开除党籍和公职  1. AI政务：据2026年10月15日互动易，南威软件自研推出WellWork组织级AI Agent操作系统平台，专门面向政务场景，具备安全合规、跨系统协同、组织级记忆、开箱即用四大核心特性，可孵化数字公务员、数字民警、数字员工等多元智能形态。  2. AI视频：据2026年10月15日互动易，公司AI短剧业务首部海外AI短剧已于8月制作完成。按照规划，2026年下半年计划出品25部高质量AI短剧，整体产能规划为年产超100..." style="cursor:help;"><b>南威软件</b></div></td><td><div title="[首板] 小米概念<br>专精特新 | 三季报增长+PCB；1. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：7804.70万元，同比上年增长：259.40%。  2. PCB：据2026年10月19日晚公告，公司PCB产品订单金额增加，PCB产品营业收入增长，叠加产品结构优化、成本价格合理传导，利润同比增加。" style="cursor:help;"><b>骏亚科技</b></div></td><td><div title="[首板] 端侧芯片<br>AI玩具 | AI眼镜+芯片；1. AI眼镜：据2026年9月10日互动易，博通集成BK7259是面向边缘AI及AIoT应用推出的新一代高性能芯片产品，整合无线连接、多媒体处理、端侧AI等能力，可面向AI眼镜、可穿戴设备等场景提供支持  2. 芯片：据2026年9月10日互动易，公司BK7258为面向AIoT智能终端应用的Wi-Fi 6低功耗芯片，具备无线连接与端侧智能应用适配能力，可面向智能门锁、智能摄像、AI玩具、智能家居等场景提供芯片及方案支持，相关产品已实现量产销售。" style="cursor:help;"><b>博通集成</b></div><br><div title="[首板] AI玩具<br>AI眼镜 | 端侧AI+三季报增长；1. 端侧AI：据2026年第三季度报告，公司构建了“1+N”业务矩阵，模组及天线、车载、物联网垂直解决方案、端侧AI及解决方案等多元化业务协同发展，其中算力模组、车载、解决方案等业务均保持较好的增长态势。  2. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：12.12亿元，同比上年增长：65.21%。" style="cursor:help;"><b>移远通信</b></div><br><div title="[首板] 智元机器人<br>空间计算 | 机器人概念+AI眼镜；1. 机器人概念：据2026年半年报，公司持续打造面向具身机器人的数据采集设备，并为机器人本体企业提供核心零部件及ODM研发制造服务，公司数据采集设备已通过客户验证，量产进程正加速推进。  2. AI眼镜：据2026年半年报，龙旗科技智能眼镜业务维持稳健增长态势，国内外头部客户项目按计划稳定推进中；公司积极融入Google Android XR生态，联合Xreal推出Puck形态全新产品，该产品已成为Android XR通用方案之一；制造端，公司SiP产线已先后在上海、马来西亚启动。" style="cursor:help;"><b>龙旗科技</b></div><br><div><b>瑞芯微</b></div><br><div title="[首板] 端侧芯片<br>AI视觉 | 端侧AI(AI眼镜)；据2026年9月11日投资者关系活动记录表，恒玄科技BES2800系列芯片上半年成功导入雷鸟、Rokid等智能眼镜领域重点新客户；BES6100已顺利流片，下半年进入测试及客户送样阶段，预计2027年进入量产阶段。" style="cursor:help;"><b>恒玄科技</b></div><br><div title="[首板] AI眼镜<br>eSIM | AI眼镜+机器人概念；1. AI眼镜：据2026年半年报，日海智能紧跟AIoT趋势，将AI技术与无线通信模组深度融合，推出端侧AI智能模组（如12TOPS算力的SIM9650W、48TOPS算力的SIM9850等），支持语音交互、图像分析、本地数据推理等能力，为AR眼镜等场景提供高算力、高可靠性的智能连接方案。  2. 机器人概念：据2026年半年报，公司智能模组集成AI算力及算法，支持端侧数据推理与本地化数据处理，适配智能车载机器人等场景；公司通过“AI+IoT”协同进化，为陪伴机器人等场景提供高算力、高可靠性的智能连接方案" style="cursor:help;"><b>日海智能</b></div><br><div title="[首板] AI玩具<br>无线耳机 | 物理AI+端侧AI；1. 物理AI：据2026年10月19日美格智能官微，美格智能基于200TOPS AI BOX实现40路视频解码+40路AI识别同步运行，以本地毫秒级处理、低功耗高稳定的边缘计算能力，让物理AI在智慧城市、工业能源等真实场景中自主感知与决策，标志着物理AI从&quot;能用&quot;迈向&quot;好用&quot;的重要突破。  2. 端侧AI：据2026年10月20日财闻报道，10月13日至15日公司亮相Network X2026展会，携Wi-Fi8网关、个人AI助手解决方案等旗舰新品及全矩阵高算力AI模组、4G/5G/..." style="cursor:help;"><b>美格智能</b></div></td><td><div><b>嘉晨智能</b></div><br><div><b>华之杰</b></div><br><div title="[首板] 传感器<br>端侧AI | 机器人概念+端侧AI；1. 机器人概念：据2026年半年报，公司控股子公司北京晶智感的核心产品包含柔性传感器薄膜、触觉传感组件，可适配人形机器人灵巧手、数据采集设备的需求；该公司已与具身智能、灵巧手领域的多家头部企业合作，相关产品已实现小批量量产。  2. 端侧AI：2025年半年报，公司聚焦AI终端用胶粘材料研发，针对AI手机、AIPC的高集成屏显、散热模组等需求，开发功能性OCA光学胶、高导热率胶带等产品，已完成贴合性能与耐候性测试。目前已与终端厂商联合验证，为AI终端轻薄化与性能升级提供材料支撑。" style="cursor:help;"><b>晶华新材</b></div><br><div title="[首板] 减速器<br>专精特新 | 机器人概念(AGV机器人)；10月19日晚公告，董事长提议不低于7000万元、不超过1.30亿元回购公司股份  AGV机器人：据2026年半年报，公司产品具体包括中央回转接头、张紧装置、工程机械回转减速器、精密铸件和光伏回转减速器等，下游产品遍及工程机械、光伏跟踪、AGV运输车等；工程机械回转减速器典型应用为高空作业平台、AGV、重型平板运输车等。" style="cursor:help;"><b>长龄液压</b></div><br><div title="[首板] 机器人概念<br>专用设备 | 机器人概念+工程机械；1. 机器人概念：据2026年8月12日互动易，公司控股子公司金源装备主营高速重载大型齿轮锻件，仅少量通用重载传动锻件可适配工业机器人传动场景，目前机器人相关配套业务体量极小，暂无明确新增机器人类客户。  2. 工程机械：据2026年半年报，在工程机械设备结构件领域，公司主攻起重机械关键结构部件，产品覆盖起重机车架、主臂架、副臂、塔式起重机整机结构件等。" style="cursor:help;"><b>永达股份</b></div><br><div title="[首板] AI眼镜<br>端侧AI | 机器人概念+AI眼镜；1. 机器人概念：据2026年10月13日投资者关系活动记录表，公司机器人电池/数据采集电池已批量出货，预计2026年机器人相关业务收入接近亿元。据2026年8月25日投资者关系活动记录表，数据采集电池是机器人数据训练场景的配套需求，豪鹏科技已实现头部客户项目的大批量出货  2. AI眼镜：据2026年10月13日投资者关系活动记录表，豪鹏科技AI眼镜电池方面，钢壳叠片电池已规模量产，并向北美头部及国内外一线AI眼镜品牌批量供货，产品覆盖带屏显示型等不同应用场景；2025年公司已位居全球AI可穿戴锂电池第一梯队" style="cursor:help;"><b>豪鹏科技</b></div><br><div title="[首板] 工业机器人<br>减速器 | 机器人概念；据2026年9月3日投资者关系活动记录表，公司与华为深度合作共建“运机集团-华为联合创新中心”，成功研发了融合AI大模型的“矿山智能工业巡检机器人V1.0”，并已在非洲几内亚矿山投入实际应用，公司正持续推进矿山智能工业巡检机器人的迭代升级与系列化开发。" style="cursor:help;"><b>运机集团</b></div><br><div title="[首板] 机器人概念<br>华为概念 | 家电+机器人概念；1. 家电：据2026年半年报，九阳股份专注于小家电系列产品的研发、生产和销售，持续聚焦小家电主业，稳步发展厨房小家电、水家电及炊具等产品线  2. 机器人概念：据2026年10月13日公告，九阳股份持有深思考人工智能机器人科技（北京）有限公司7.92%股权，该公司深耕类脑人工智能技术；九阳股份全资子公司杭州九阳小家电有限公司参股享刻智能技术（北京）有限公司，系财务性投资机器人领域，尚处早期阶段" style="cursor:help;"><b>九阳股份</b></div><br><div title="[首板] 神经网络<br>工业机器人 | 机器人概念+商业航天；1. 机器人概念：据2026年半年报，公司机器人产品包括打包机器人、焊牌机器人、挂牌机器人，其中打包机器人主要用于冶金高线、盘卷、圆钢、螺纹钢筋、扁钢、角钢的全自动捆扎，焊牌机器人应用于棒材精整线后段棒材焊牌。  2. 商业航天：据2026年5月18日投资者关系活动记录表，公司目前航空航天业务和机器人业务处于起步阶段，相关营收占公司整体营收比例较小，未达到单独披露标准。" style="cursor:help;"><b>泰尔股份</b></div><br><div title="[首板] 物理AI<br>机器视觉 | 机器人概念；据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按计划紧密推进。" style="cursor:help;"><b>爱仕达</b></div><br><div title="[首板] 灵巧手<br>无线耳机 | 机器人概念+AI眼镜；1. 机器人概念：据2026年10月8日互动易，公司与北美、欧洲、国内的头部人形机器人客户建立稳定合作关系，今年1-8月交付超110万件人形机器人精密零组件，三、四季度订单相比上半年增速更快，正根据客户需求积极扩产。  2. AI眼镜：据2025年8月1日互动易，长盈精密向Meta与rayban联名的AI眼镜提供结构件产品。" style="cursor:help;"><b>长盈精密</b></div><br><div title="[首板] 物理AI<br>机器视觉 | 机器人概念+机器视觉；1. 机器人概念：据2026年半年报，公司控股子公司洛阳赛摩科创设立巡检机器人事业部并全面开展业务，已取得防爆认证、质量管理体系等资质，与洛阳钼业签订巡检机器人项目。  2. 机器视觉：据2026年9月11日互动易，公司围绕机器视觉+AI+机器人等技术，满足客户在线质量检测、物品智能定位抓取、人员作业行为分析等场景的自动化和智能化需求，在食品行业应用机器视觉及AI智能实现软包装高速理袋统合装箱，利用机器视觉+AI+机器人实现乳品工厂原奶进场的智能化检测，在半导体领域采用机器视觉+AI+机器人实现产品的质量在线检测与分拣" style="cursor:help;"><b>赛摩智能</b></div></td><td><div title="[首板] AI安全<br>数据安全 | AI安全+股权转让；1. AI安全：据2026年半年报，公司在传媒安全方向依托“慧视”大模型，持续迭代内容审核、舆情分析与融媒监管产品，推进鉴伪溯源等技术的研发与应用，提升内容安全与可信AI能力；基于“AI+视听安全”理念打造“慧X”七大系列能力矩阵，慧识运用多模态大模型，依靠水印、音视频特征及语义检测甄别AIGC与AI魔改内容.  2. 股权转让：据2026年9月11日晚公告，博汇科技控股股东、实际控制人及其一致行动人孙传明、郭忠武、博聚睿智等转让方拟通过协议转让方式，向深圳市明心泓智科技合伙企业（有限合伙）合计转让公司14.6%股份，转让价..." style="cursor:help;"><b>博汇科技</b></div></td><td><div><b>粤 传 媒</b></div></td><td><div title="[4天2板] 华为概念<br>锂电池 | 并购重组+电解液；10月20日复牌。  并购重组+电解液：据2026年10月19日晚公告，三峡新材拟以发行股份及支付现金方式购买珠海赛纬100%股权，并向包括当阳城投在内的不超过35名特定对象募集配套资金不超过10亿元；公告称剩余资金不低于80%用于标的公司基地建设。标的公司主要从事锂离子电池电解液的研发、生产和销售。" style="cursor:help;"><b>三峡新材</b></div></td><td></td><td></td><td></td><td><div title="[首板] 次新股<br>机器人概念 | 机器人概念+氧化锆；1. 机器人概念：2026年5月25日互动，公司特种尼龙产品可在机器人面罩、关节等方面提供产品解决方案，目前处于开发验证阶段。  2. 氧化锆：据2026年7月7日投资者关系活动记录表，公司钇稳定化锆产品主要是指纳米复合氧化锆产品。随着钇稳定氧化锆市场的不断开拓，预计公司纳米复合氧化锆产品现有产能将逐步饱和，目前公司正在论证纳米复合氧化锆产品产能扩产的可行性。" style="cursor:help;"><b>长裕集团</b></div></td><td></td><td><div title="[首板] 合成生物<br>CDMO | 医药(创新药)；据2026年半年报，昂利康首个创新药品种注射用ALK-N001/QHL-1618已进入Ib/II期临床试验阶段，联合用药的临床试验申请正在同步筹备，公司并联合筹备组建小分子创新药研发平台介入早期研发" style="cursor:help;"><b>昂利康</b></div></td><td><div title="[首板] 合成生物<br>阿尔茨海默 | 医药；据2026年9月15日投资者关系活动记录表，东亚药业2026年上半年左氧氟沙星片实现首笔商业化生产和销售，新增获批富马酸伏诺拉生片、沙格列汀二甲双胍缓释片和依帕司他片等制剂批件，并新获批拉氧头孢钠、头孢美唑钠、头孢丙烯等原料药批件。" style="cursor:help;"><b>东亚药业</b></div></td><td><div><b>格利尔</b><br><span class="ml-tag-other">(北交所)</span></div><br><div title="[首板] 人工智能<br>三季报增长 | 三季报增长；10月19日晚公告，2026年1-9月归属上市公司股东的净利润：9976.21万元，同比上年增长：117.20%。" style="cursor:help;"><b>昂立教育</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 华为概念<br>华为超充 | 家电+热泵；1. 家电：据2026年半年报，公司厨电板块产品包括吸油烟机、燃气灶具、集成灶、净水机、电热水器、燃气热水器、消毒柜、嵌入式电烤箱、蒸汽炉、微波炉、蒸烤一体机、洗碗机、垃圾处理器等，通过多种厨电家电产品组合为用户提供“个性化、集成化、智能化”家居家电解决方案和服务。  2. 热泵：据2026年9月18日投资者关系活动记录表，公司顺德热泵四新工厂厂房产能面积约60000平方米，现有员工约800人，当前产能利用率约80%。" style="cursor:help;"><b>日出东方</b><br><span class="ml-tag-other">(家电)</span></div><br><div title="[首板] 小米概念<br>专精特新 | 机器人概念+家电；1. 机器人概念：据2026年8月7日募集说明书，公司主要从事清洁电器整机ODM/OEM及核心零部件业务，产品涵盖吸尘器、洗地机、扫地机器人等，终端合作品牌包括小米、美的、追觅等。  2. 家电：据2026年半年报，春光科技主要从事清洁电器整机ODM/OEM和核心零部件产品的研发、生产和销售，其中清洁电器整机ODM/OEM产品主要包括有吸尘器、洗地机、扫地机器人、布艺清洗机、除螨仪等。" style="cursor:help;"><b>春光科技</b><br><span class="ml-tag-other">(家电)</span></div><br><div title="[首板] 海峡两岸<br>中报增长 | 食品饮料+海峡两岸；据2026年9月3日互动，公司地处福建泉州，对台区位优势明显，公司积极关注并顺应两岸经贸交流政策导向，持续探索复合调味品产品对台贸易与市场拓展机会，相关拓展若达到信息披露标准的事项，将严格按照相关规定及时公告。" style="cursor:help;"><b>安记食品</b><br><span class="ml-tag-other">(福建)</span></div><br><div title="[首板] 物理AI<br>传感器 | 物理AI+机器人概念；1. 物理AI：据2026年10月14日信通电子官微，信通电子与阜时科技正式签署战略合作协议，双方将重点围绕下一代物理AI空间感知技术开展战略合作。  2. 机器人概念：据2026年8月22日公告，公司围绕电力输变配核心场景，重点推进防冰除冰机器人、具身智能巡视终端等产品研发与市场落地，“小黄人”防冰除冰机器人重点面向国内覆冰频发的省份推广，客户认可度稳步提升" style="cursor:help;"><b>信通电子</b><br><span class="ml-tag-other">(物理AI)</span></div><br><div title="[3天2板] AI安全<br>网络安全 | 数字经济(量子科技)；《科创板日报》10月20日讯，英伟达新突破：用8192块GPU刻下容错量子计算模拟里程碑  量子科技：据2026年半年报，公司旗下控股子公司广东星光神州量子信息技术有限公司等专注于智慧城市综合运营中心建设、国产化信创及信息安全解决方案（云防线安全服务、监测系统等技术领域）。" style="cursor:help;"><b>星光股份</b><br><span class="ml-tag-other">(量子科技)</span></div><br><div title="[首板] 非金属材料<br>消防 | 非金属材料+实控人变更；1. 非金属材料：据2026年半年报，鲁阳节能主要从事陶瓷纤维、可溶纤维、氧化铝纤维、轻质莫来石砖等耐火保温产品的研发、生产、销售，产品用于工业窑炉耐火保温；公司具备年产约58万吨陶瓷纤维产品的生产能力。  2. 实控人变更：据2026年9月4日公告，美国破产法院已于美国时间2026年9月3日确认公司间接控股股东Ulysses的重组计划；若本次重组成功，公司实际控制人及其相关机构将不再持有Ulysses任何股权权益，公司可能变更为无实际控制人状态" style="cursor:help;"><b>鲁阳节能</b><br><span class="ml-tag-other">(建材)</span></div><br><div title="[首板] 黄金回收<br>智慧城市 | 三季报增长；10月19日晚公告，2026年1-9月归属上市公司股东的净利润：4.73亿元，同比上年增长：94.35%。" style="cursor:help;"><b>富春环保</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 算力<br>实控人变更 | 算力+水泥；1. 算力：据2026年10月15日证券导报，海南瑞泽在不到一个月内连续成立3家智算科技公司，并将智算子公司董事推荐为上市公司非独立董事候选人，加速进军智算赛道。据2026年10月14日公告，王建锋被推荐为第六届董事会非独立董事候选人，其任职的通辽双林智算能源科技、深圳瑞泽智算科技均为海南瑞泽旗下新设公司  2. 水泥：据2026年半年报，公司从事的主要业务包括商品混凝土生产与销售、市政环卫业务以及其他业务；公司是海南省预拌混凝土行业唯一上市企业，目前在省内布局10家搅拌站、26条生产线。" style="cursor:help;"><b>海南瑞泽</b><br><span class="ml-tag-other">(海南)</span></div><br><div title="[首板] 水产品<br>土壤修复 | 农业(水产品)；据2026年10月15日公告，饲料业务方面，鱼粉是核心原料之一，价格上行将直接增加饲料生产成本，对该板块盈利形成一定压力。远洋捕捞及相关水产品加工业务则将受益于鱼粉涨价行情，产品盈利空间有望提升。" style="cursor:help;"><b>百洋股份</b><br><span class="ml-tag-other">(水产)</span></div><br><div title="[首板] AI视觉<br>ISP | 物理AI；据2026年半年报，同为股份在AI大模型方面，通过万物识别、自然语言检索、视频理解、Agent等技术，推动视频感知、搜索与理解能力升级并实现产品化。" style="cursor:help;"><b>同为股份</b><br><span class="ml-tag-other">(物理AI)</span></div><br><div title="[首板] 多模态概念<br>基因疗法 | AI医疗+三季报增长；1. AI医疗：据2026年8月24日投资者关系活动记录表，迪安诊断以自研“灵眸”多模态大模型从宫颈细胞学向组织病理、免疫组化定量等全学科延伸，支持TCT、HE、IHC等图像分析，已获二十余项NMPA/CE等注册证；宫颈细胞病理AI产品累计出具近千万份海内外临床辅助诊断报告。  2. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：4.82亿元，同比上年增长：750.28%。" style="cursor:help;"><b>迪安诊断</b><br><span class="ml-tag-other">(业绩)</span></div></td></tr></table></div>
+    <h2 class="section-title" id="sec-10">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th><th>游资战法研判与操作指引</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">40</td><td>机器人<br>27%</td><td>机器人概念<br>27%</td><td>嘉晨智能 格利尔 三峡新材 昂立教育 博通集成 移远通信 龙旗科技 日出东方 骏亚科技 华之杰 长裕集团 南威软件 春光科技 晶华新材 安记食品 瑞芯微 东亚药业 长龄液压 博汇科技 恒玄科技 永达股份 豪鹏科技 运机集团 信通电子 星光股份 鲁阳节能 粤 传 媒 九阳股份 日海智能 泰尔股份 爱仕达 富春环保 海南瑞泽 百洋股份 同为股份 美格智能 昂利康 长盈精密 迪安诊断 赛摩智能</td><td><span style="font-size:11px;color:#8b949e;">【铁律2 梯队接力】中位分流严重，去弱留强</span></td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">8</td><td><div class="pct-yellow">机器人<br>50%</div></td><td>机器人概念<br>50%</td><td>海正药业 浙江荣泰 科森科技 福莱新材 慕思股份 宁波东力 润建股份 凡拓数创</td><td><span style="font-size:11px;color:#06b6d4;"><b>【战法C模仿补涨/铁律2接力】</b>低位换手活口，重点看首板与2进3弱转强卡位</span></td></tr><tr><td class="height-cell">3连板</td><td class="count-cell">5</td><td><div class="pct-yellow">军工<br>40%</div></td><td>机器人<br>40%</td><td>长春一东 东安动力 京城股份 大业股份 海洋王</td><td><span style="font-size:11px;color:#bc8cff;"><b>【铁律3 双子星生死律】</b>5只同身位竞价PK去弱留强，只上竞价胜出的第一名</span></td></tr><tr><td class="height-cell">4连板</td><td class="count-cell">1</td><td><div class="pct-red">低空经济<br>100%</div></td><td>网络安全<br>100%</td><td>吉大正元</td><td><span style="font-size:11px;color:#22c55e;"><b>【战法A突破/铁律2空间锚】</b>突破事前P5，锚定全市场做多天花板，后排断层防守</span></td></tr></table><h2 class="section-title" id="sec-11">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="3">AI算力</th><th colspan="1">机器人</th><th colspan="2">AI应用</th><th colspan="1">新能源电网</th><th colspan="3">军工航天</th><th colspan="2">周期资源</th><th colspan="2">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">PCB</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">储能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">低空经济</th><th class="sub-th">有色</th><th class="sub-th">新材料</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[4连板] AI安全<br>数据安全 | AI安全+低空经济；1. AI安全：据2026年半年报，吉大正元在AI安全方面围绕大模型应用中的数据安全、模型安全、内容安全等安全要求，持续研发并完善大模型安全护栏产品，并通过数据安全、保密护栏等产品为党政等AI大模型应用提供安全保障
+ 
+ 2. 低空经济：据2026年10月19日公告，公司聚焦低空经济发展需求，参与制定“星-机-地”协同安全解决方案；配载公司安全组件的相关试验卫星于2026年4月成功发射；不过相关业务收入占比较低，尚未形成规模化收入。" style="cursor:help;"><b>吉大正元</b></div></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] 工业4.0<br>机器人概念 | 机器人概念+商业航天；1. 机器人概念：据2026年1月1日公告，公司现有主营业务仍以胎圈钢丝、钢帘线以及胶管钢丝的研发、生产和销售为主，公司机器人腱绳产品总体尚处于探索试验阶段，目前未实现批量生产，未产生实质性收益。
+ 
+ 2. 商业航天：据2026年1月1日公告，公司持有湖北三江航天江北机械工程有限公司4.216%的股权，该公司主要从事航天动力系统、天线罩等航天产品研发生产。上述投资属于财务性投资，股权占比较小，目前净利润规模较小，对公司业绩影响甚微。" style="cursor:help;"><b>大业股份</b></div></td><td><div title="[3连板] 传感器<br>专精特新 | 军工；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。
+ 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。
+ 
+ 军工：据2026年7月1日公告，公司控股股东东北工业集团有限公司为有限责任公司（非自然人投资或控股的法人独资），主要股东为中国兵器工业集团有限公司，其经营范围包括军用机电产品及其零部件的科研加工制造，机械零部件表面处理，固定资产租赁。" style="cursor:help;"><b>长春一东</b></div><br><div title="[3连板] AI应用<br>无人机 | 军工+AI应用；10月19日新华社报道，据日本共同社报道，日本首相高市早苗19日向供奉有二战甲级战犯的靖国神社供奉“玉串料”（祭祀费）。
+ 10月19日起至10月29日，美日等国将以日本九州和西南群岛为中心举行所谓“利剑”联合演习。
+ 
+ 1. 军工：据2026年半年报，公司产品广泛应用于部队、公安、消防等关系到国计民生的重要基础行业。
+ 
+ 2. AI应用：据2026年半年报，公司新技术产品在专业照明市场实现显著增长，尤其“照明+AI”融合产品引领工业照明向智能化、数字化方向发展；公司深度融合AI技术，依托自有移动摄像产品，通过AI视觉识别算法挖..." style="cursor:help;"><b>海洋王</b></div></td><td><div title="[3连板] 电机电控<br>汽车零部件 | 低空经济(飞行汽车)；财联社10月16日电，马斯克表示，将在2028年开始生产第二代Roadster跑车。当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。
+ 
+ 飞行汽车：据2026年半年报，东安动力低空经济全速争先，增程发动机已成功配套飞行汽车；东安动力拥有低空动力/新能源车用动力转子发动机等四大发动机产品平台，致力于为低空飞行器等提供发动机、传动系统及动力总成一体化解决方案。" style="cursor:help;"><b>东安动力</b></div></td><td></td><td><div title="[3连板] 小米机器人<br>机器人概念 | 低空经济+储气罐；10月16日财联社报道，京津冀等5个城市群将开展氢能综合应用试点工作。
+ 当地时间10月15日，特斯拉在美国得克萨斯州发布经过重新设计的第二代Roadster，现场演示倒挂行驶、短暂腾空及空中转向等功能。
+ 
+ 1. 低空经济：据2026年5月19日互动易，公司70MPaIV型储氢瓶可以应用于氢能无人机领域，受加氢设施限制及综合竞争因素影响，该产品未在氢能无人机领域产生销售
+ 
+ 2. 储气罐：据2026年半年报，京城股份及下属子公司具有B1级无缝气瓶、B3级纤维缠绕气瓶、B4级低温绝热气瓶的设计和A2级高压容器、B1级无缝..." style="cursor:help;"><b>京城股份</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">2连板</td><td><div title="[2连板] 数据安全<br>华为昇腾 | 算力；据2026年10月18日晚公告，润建股份全资子公司五象云谷与境外X公司签订《AI词元跨境销售服务合同》，合同金额2亿美元（约合13.38亿元人民币），周期1年。五象云谷向X公司出售AI词元（Token）调用服务，开放API接口供其发起大模型推理调用，按实际消耗词元数量结算，年度采购额不低于2亿美元；算力资源部署于境内智算中心，由X公司跨境调用。该合同是公司词元工厂及词元出海业务落地闭环的重要里程碑。" style="cursor:help;"><b>润建股份</b></div></td><td></td><td></td><td><div title="[2连板] 减速器<br>机器人概念 | 机器人概念；据2026年8月25日投资者关系活动记录表，公司目前与国内外机器人厂商项目对接顺利，根据海外客户需求正积极推进泰国生产基地建设和产能搭建，2026年上半年度公司已向国内外客户交付机器人零部件相关产品，目前正根据国内外客户订单要求积极排产" style="cursor:help;"><b>浙江荣泰</b></div><br><div title="[2连板] 智能音箱<br>MIM | 机器人概念+电子烟；1. 机器人概念：据2026年9月30日公告，公司拟使用本次发行部分募集资金建设机器人与智能终端精密结构件及模组制造项目（一期），计划投资4.02亿元，用于建设机器人与智能终端精密结构件及模组生产线
+ 
+ 2. 电子烟：据2025年6月6日互动易，科森科技生产加热不燃烧电子烟结构件，客户有PMI等。" style="cursor:help;"><b>科森科技</b></div><br><div title="[2连板] 灵巧手<br>传感器 | 机器人概念(灵巧手)；据2026年9月24日投资者关系活动记录表，福莱新材柔性传感业务现阶段重点聚焦四大主线：赋予灵巧手灵敏触觉的触觉传感系统；服务精密制造的工业检测数字感压；覆盖电池全生命周期安全监测；重塑人机交互体验的智能交互感知。" style="cursor:help;"><b>福莱新材</b></div><br><div title="[2连板] 减速器<br>机器人概念 | 机器人概念；据2026年8月27日公告，公司精密传动部件板块锚定具身智能等新兴赛道，谐波减速器、精密行星减速器等核心产品批量试样及供货正稳步推进；公司精密减速器智能制造项目实施主体为宁波东力精密传动有限公司，预计年产精密减速器200万台" style="cursor:help;"><b>宁波东力</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] DeepSeek<br>人工智能 | 医药+三季报增长；1. 医药：据2026年半年报，公司医院推广部下设心脑血管及代谢药物事业部、综合药物事业部、肿瘤药物事业部，以公司丰富的创新药、原研药及高品质仿制药产品组合为基础，持续将高质量治疗药物覆盖到国内众多医疗机构
+ 
+ 2. 三季报增长：10月16日晚公告，预计2026年1-9月归属于上市公司股东的净利润盈利约:115,000万元,同比上年增长:149.46%左右,同比上年增长68,900万元左右。" style="cursor:help;"><b>海正药业</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[2连板] 端侧AI<br>鸿蒙概念 | 端侧AI+服装家纺；1. 端侧AI：据2026年9月15日投资者关系活动记录表，公司于2026年9月发布T12智能床，T12为行业首款端侧AI智能床，搭载10纳米制程、64位SOC处理器，集成CPU、GPU、NPU，将本地算力首次应用于智能寝具，睡眠感知与模型运算均在床垫本地完成。
+ 
+ 2. 服装家纺：据2026年半年报，慕思股份主要从事床垫、床架、床品及其配套家居的研发、设计、生产和销售，主要产品包括中高端床垫、床架、沙发、床品和其他产品" style="cursor:help;"><b>慕思股份</b><br><span class="ml-tag-other">(家居)</span></div><br><div title="[2连板] 空间计算<br>物理AI | 物理AI；10月19日财联社消息，当地时间10月20日至22日，英伟达GTC大会将在德国柏林举行。据官方介绍，大会覆盖完整人工智能技术栈，将聚焦加速计算、智能体AI（Agentic AI）、物理AI（Physical AI）、机器人、开源模型、AI基础设施等方向。
+ 
+ 物理AI：据2026年9月15日投资者关系活动记录表，公司围绕物理AI与具身训练所需的空间数据、仿真交互数据、无本体数据、本体数据四大类数据构建物理AI数据基座；FunSim具身智能数据仿真平台与自研FTE引擎深度协同，具备从数据采集、仿真验证到真机部署全链路能力。" style="cursor:help;"><b>凡拓数创</b><br><span class="ml-tag-other">(物理AI)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[3天2板] 数据安全<br>华为昇腾 | AI政务+AI视频；10月20日人民网报道，社保基金会原党组成员、副理事长王文灵严重违纪违法被开除党籍和公职
+ 
+ 1. AI政务：据2026年10月15日互动易，南威软件自研推出WellWork组织级AI Agent操作系统平台，专门面向政务场景，具备安全合规、跨系统协同、组织级记忆、开箱即用四大核心特性，可孵化数字公务员、数字民警、数字员工等多元智能形态。
+ 
+ 2. AI视频：据2026年10月15日互动易，公司AI短剧业务首部海外AI短剧已于8月制作完成。按照规划，2026年下半年计划出品25部高质量AI短剧，整体产能规划为年产超100..." style="cursor:help;"><b>南威软件</b></div></td><td><div title="[首板] 小米概念<br>专精特新 | 三季报增长+PCB；1. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：7804.70万元，同比上年增长：259.40%。
+ 
+ 2. PCB：据2026年10月19日晚公告，公司PCB产品订单金额增加，PCB产品营业收入增长，叠加产品结构优化、成本价格合理传导，利润同比增加。" style="cursor:help;"><b>骏亚科技</b></div></td><td><div title="[首板] 端侧芯片<br>AI玩具 | AI眼镜+芯片；1. AI眼镜：据2026年9月10日互动易，博通集成BK7259是面向边缘AI及AIoT应用推出的新一代高性能芯片产品，整合无线连接、多媒体处理、端侧AI等能力，可面向AI眼镜、可穿戴设备等场景提供支持
+ 
+ 2. 芯片：据2026年9月10日互动易，公司BK7258为面向AIoT智能终端应用的Wi-Fi 6低功耗芯片，具备无线连接与端侧智能应用适配能力，可面向智能门锁、智能摄像、AI玩具、智能家居等场景提供芯片及方案支持，相关产品已实现量产销售。" style="cursor:help;"><b>博通集成</b></div><br><div title="[首板] AI玩具<br>AI眼镜 | 端侧AI+三季报增长；1. 端侧AI：据2026年第三季度报告，公司构建了“1+N”业务矩阵，模组及天线、车载、物联网垂直解决方案、端侧AI及解决方案等多元化业务协同发展，其中算力模组、车载、解决方案等业务均保持较好的增长态势。
+ 
+ 2. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：12.12亿元，同比上年增长：65.21%。" style="cursor:help;"><b>移远通信</b></div><br><div title="[首板] 智元机器人<br>空间计算 | 机器人概念+AI眼镜；1. 机器人概念：据2026年半年报，公司持续打造面向具身机器人的数据采集设备，并为机器人本体企业提供核心零部件及ODM研发制造服务，公司数据采集设备已通过客户验证，量产进程正加速推进。
+ 
+ 2. AI眼镜：据2026年半年报，龙旗科技智能眼镜业务维持稳健增长态势，国内外头部客户项目按计划稳定推进中；公司积极融入Google Android XR生态，联合Xreal推出Puck形态全新产品，该产品已成为Android XR通用方案之一；制造端，公司SiP产线已先后在上海、马来西亚启动。" style="cursor:help;"><b>龙旗科技</b></div><br><div><b>瑞芯微</b></div><br><div title="[首板] 端侧芯片<br>AI视觉 | 端侧AI(AI眼镜)；据2026年9月11日投资者关系活动记录表，恒玄科技BES2800系列芯片上半年成功导入雷鸟、Rokid等智能眼镜领域重点新客户；BES6100已顺利流片，下半年进入测试及客户送样阶段，预计2027年进入量产阶段。" style="cursor:help;"><b>恒玄科技</b></div><br><div title="[首板] AI眼镜<br>eSIM | AI眼镜+机器人概念；1. AI眼镜：据2026年半年报，日海智能紧跟AIoT趋势，将AI技术与无线通信模组深度融合，推出端侧AI智能模组（如12TOPS算力的SIM9650W、48TOPS算力的SIM9850等），支持语音交互、图像分析、本地数据推理等能力，为AR眼镜等场景提供高算力、高可靠性的智能连接方案。
+ 
+ 2. 机器人概念：据2026年半年报，公司智能模组集成AI算力及算法，支持端侧数据推理与本地化数据处理，适配智能车载机器人等场景；公司通过“AI+IoT”协同进化，为陪伴机器人等场景提供高算力、高可靠性的智能连接方案" style="cursor:help;"><b>日海智能</b></div><br><div title="[首板] AI玩具<br>无线耳机 | 物理AI+端侧AI；1. 物理AI：据2026年10月19日美格智能官微，美格智能基于200TOPS AI BOX实现40路视频解码+40路AI识别同步运行，以本地毫秒级处理、低功耗高稳定的边缘计算能力，让物理AI在智慧城市、工业能源等真实场景中自主感知与决策，标志着物理AI从&quot;能用&quot;迈向&quot;好用&quot;的重要突破。
+ 
+ 2. 端侧AI：据2026年10月20日财闻报道，10月13日至15日公司亮相Network X2026展会，携Wi-Fi8网关、个人AI助手解决方案等旗舰新品及全矩阵高算力AI模组、4G/5G/..." style="cursor:help;"><b>美格智能</b></div></td><td><div><b>嘉晨智能</b></div><br><div><b>华之杰</b></div><br><div title="[首板] 传感器<br>端侧AI | 机器人概念+端侧AI；1. 机器人概念：据2026年半年报，公司控股子公司北京晶智感的核心产品包含柔性传感器薄膜、触觉传感组件，可适配人形机器人灵巧手、数据采集设备的需求；该公司已与具身智能、灵巧手领域的多家头部企业合作，相关产品已实现小批量量产。
+ 
+ 2. 端侧AI：2025年半年报，公司聚焦AI终端用胶粘材料研发，针对AI手机、AIPC的高集成屏显、散热模组等需求，开发功能性OCA光学胶、高导热率胶带等产品，已完成贴合性能与耐候性测试。目前已与终端厂商联合验证，为AI终端轻薄化与性能升级提供材料支撑。" style="cursor:help;"><b>晶华新材</b></div><br><div title="[首板] 减速器<br>专精特新 | 机器人概念(AGV机器人)；10月19日晚公告，董事长提议不低于7000万元、不超过1.30亿元回购公司股份
+ 
+ AGV机器人：据2026年半年报，公司产品具体包括中央回转接头、张紧装置、工程机械回转减速器、精密铸件和光伏回转减速器等，下游产品遍及工程机械、光伏跟踪、AGV运输车等；工程机械回转减速器典型应用为高空作业平台、AGV、重型平板运输车等。" style="cursor:help;"><b>长龄液压</b></div><br><div title="[首板] 机器人概念<br>专用设备 | 机器人概念+工程机械；1. 机器人概念：据2026年8月12日互动易，公司控股子公司金源装备主营高速重载大型齿轮锻件，仅少量通用重载传动锻件可适配工业机器人传动场景，目前机器人相关配套业务体量极小，暂无明确新增机器人类客户。
+ 
+ 2. 工程机械：据2026年半年报，在工程机械设备结构件领域，公司主攻起重机械关键结构部件，产品覆盖起重机车架、主臂架、副臂、塔式起重机整机结构件等。" style="cursor:help;"><b>永达股份</b></div><br><div title="[首板] AI眼镜<br>端侧AI | 机器人概念+AI眼镜；1. 机器人概念：据2026年10月13日投资者关系活动记录表，公司机器人电池/数据采集电池已批量出货，预计2026年机器人相关业务收入接近亿元。据2026年8月25日投资者关系活动记录表，数据采集电池是机器人数据训练场景的配套需求，豪鹏科技已实现头部客户项目的大批量出货
+ 
+ 2. AI眼镜：据2026年10月13日投资者关系活动记录表，豪鹏科技AI眼镜电池方面，钢壳叠片电池已规模量产，并向北美头部及国内外一线AI眼镜品牌批量供货，产品覆盖带屏显示型等不同应用场景；2025年公司已位居全球AI可穿戴锂电池第一梯队" style="cursor:help;"><b>豪鹏科技</b></div><br><div title="[首板] 工业机器人<br>减速器 | 机器人概念；据2026年9月3日投资者关系活动记录表，公司与华为深度合作共建“运机集团-华为联合创新中心”，成功研发了融合AI大模型的“矿山智能工业巡检机器人V1.0”，并已在非洲几内亚矿山投入实际应用，公司正持续推进矿山智能工业巡检机器人的迭代升级与系列化开发。" style="cursor:help;"><b>运机集团</b></div><br><div title="[首板] 机器人概念<br>华为概念 | 家电+机器人概念；1. 家电：据2026年半年报，九阳股份专注于小家电系列产品的研发、生产和销售，持续聚焦小家电主业，稳步发展厨房小家电、水家电及炊具等产品线
+ 
+ 2. 机器人概念：据2026年10月13日公告，九阳股份持有深思考人工智能机器人科技（北京）有限公司7.92%股权，该公司深耕类脑人工智能技术；九阳股份全资子公司杭州九阳小家电有限公司参股享刻智能技术（北京）有限公司，系财务性投资机器人领域，尚处早期阶段" style="cursor:help;"><b>九阳股份</b></div><br><div title="[首板] 神经网络<br>工业机器人 | 机器人概念+商业航天；1. 机器人概念：据2026年半年报，公司机器人产品包括打包机器人、焊牌机器人、挂牌机器人，其中打包机器人主要用于冶金高线、盘卷、圆钢、螺纹钢筋、扁钢、角钢的全自动捆扎，焊牌机器人应用于棒材精整线后段棒材焊牌。
+ 
+ 2. 商业航天：据2026年5月18日投资者关系活动记录表，公司目前航空航天业务和机器人业务处于起步阶段，相关营收占公司整体营收比例较小，未达到单独披露标准。" style="cursor:help;"><b>泰尔股份</b></div><br><div title="[首板] 物理AI<br>机器视觉 | 机器人概念；据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按计划紧密推进。" style="cursor:help;"><b>爱仕达</b></div><br><div title="[首板] 灵巧手<br>无线耳机 | 机器人概念+AI眼镜；1. 机器人概念：据2026年10月8日互动易，公司与北美、欧洲、国内的头部人形机器人客户建立稳定合作关系，今年1-8月交付超110万件人形机器人精密零组件，三、四季度订单相比上半年增速更快，正根据客户需求积极扩产。
+ 
+ 2. AI眼镜：据2025年8月1日互动易，长盈精密向Meta与rayban联名的AI眼镜提供结构件产品。" style="cursor:help;"><b>长盈精密</b></div><br><div title="[首板] 物理AI<br>机器视觉 | 机器人概念+机器视觉；1. 机器人概念：据2026年半年报，公司控股子公司洛阳赛摩科创设立巡检机器人事业部并全面开展业务，已取得防爆认证、质量管理体系等资质，与洛阳钼业签订巡检机器人项目。
+ 
+ 2. 机器视觉：据2026年9月11日互动易，公司围绕机器视觉+AI+机器人等技术，满足客户在线质量检测、物品智能定位抓取、人员作业行为分析等场景的自动化和智能化需求，在食品行业应用机器视觉及AI智能实现软包装高速理袋统合装箱，利用机器视觉+AI+机器人实现乳品工厂原奶进场的智能化检测，在半导体领域采用机器视觉+AI+机器人实现产品的质量在线检测与分拣" style="cursor:help;"><b>赛摩智能</b></div></td><td><div title="[首板] AI安全<br>数据安全 | AI安全+股权转让；1. AI安全：据2026年半年报，公司在传媒安全方向依托“慧视”大模型，持续迭代内容审核、舆情分析与融媒监管产品，推进鉴伪溯源等技术的研发与应用，提升内容安全与可信AI能力；基于“AI+视听安全”理念打造“慧X”七大系列能力矩阵，慧识运用多模态大模型，依靠水印、音视频特征及语义检测甄别AIGC与AI魔改内容.
+ 
+ 2. 股权转让：据2026年9月11日晚公告，博汇科技控股股东、实际控制人及其一致行动人孙传明、郭忠武、博聚睿智等转让方拟通过协议转让方式，向深圳市明心泓智科技合伙企业（有限合伙）合计转让公司14.6%股份，转让价..." style="cursor:help;"><b>博汇科技</b></div></td><td><div><b>粤 传 媒</b></div></td><td><div title="[4天2板] 华为概念<br>锂电池 | 并购重组+电解液；10月20日复牌。
+ 
+ 并购重组+电解液：据2026年10月19日晚公告，三峡新材拟以发行股份及支付现金方式购买珠海赛纬100%股权，并向包括当阳城投在内的不超过35名特定对象募集配套资金不超过10亿元；公告称剩余资金不低于80%用于标的公司基地建设。标的公司主要从事锂离子电池电解液的研发、生产和销售。" style="cursor:help;"><b>三峡新材</b></div></td><td></td><td></td><td></td><td><div title="[首板] 次新股<br>机器人概念 | 机器人概念+氧化锆；1. 机器人概念：2026年5月25日互动，公司特种尼龙产品可在机器人面罩、关节等方面提供产品解决方案，目前处于开发验证阶段。
+ 
+ 2. 氧化锆：据2026年7月7日投资者关系活动记录表，公司钇稳定化锆产品主要是指纳米复合氧化锆产品。随着钇稳定氧化锆市场的不断开拓，预计公司纳米复合氧化锆产品现有产能将逐步饱和，目前公司正在论证纳米复合氧化锆产品产能扩产的可行性。" style="cursor:help;"><b>长裕集团</b></div></td><td></td><td><div title="[首板] 合成生物<br>CDMO | 医药(创新药)；据2026年半年报，昂利康首个创新药品种注射用ALK-N001/QHL-1618已进入Ib/II期临床试验阶段，联合用药的临床试验申请正在同步筹备，公司并联合筹备组建小分子创新药研发平台介入早期研发" style="cursor:help;"><b>昂利康</b></div></td><td><div title="[首板] 合成生物<br>阿尔茨海默 | 医药；据2026年9月15日投资者关系活动记录表，东亚药业2026年上半年左氧氟沙星片实现首笔商业化生产和销售，新增获批富马酸伏诺拉生片、沙格列汀二甲双胍缓释片和依帕司他片等制剂批件，并新获批拉氧头孢钠、头孢美唑钠、头孢丙烯等原料药批件。" style="cursor:help;"><b>东亚药业</b></div></td><td><div><b>格利尔</b><br><span class="ml-tag-other">(北交所)</span></div><br><div title="[首板] 人工智能<br>三季报增长 | 三季报增长；10月19日晚公告，2026年1-9月归属上市公司股东的净利润：9976.21万元，同比上年增长：117.20%。" style="cursor:help;"><b>昂立教育</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 华为概念<br>华为超充 | 家电+热泵；1. 家电：据2026年半年报，公司厨电板块产品包括吸油烟机、燃气灶具、集成灶、净水机、电热水器、燃气热水器、消毒柜、嵌入式电烤箱、蒸汽炉、微波炉、蒸烤一体机、洗碗机、垃圾处理器等，通过多种厨电家电产品组合为用户提供“个性化、集成化、智能化”家居家电解决方案和服务。
+ 
+ 2. 热泵：据2026年9月18日投资者关系活动记录表，公司顺德热泵四新工厂厂房产能面积约60000平方米，现有员工约800人，当前产能利用率约80%。" style="cursor:help;"><b>日出东方</b><br><span class="ml-tag-other">(家电)</span></div><br><div title="[首板] 小米概念<br>专精特新 | 机器人概念+家电；1. 机器人概念：据2026年8月7日募集说明书，公司主要从事清洁电器整机ODM/OEM及核心零部件业务，产品涵盖吸尘器、洗地机、扫地机器人等，终端合作品牌包括小米、美的、追觅等。
+ 
+ 2. 家电：据2026年半年报，春光科技主要从事清洁电器整机ODM/OEM和核心零部件产品的研发、生产和销售，其中清洁电器整机ODM/OEM产品主要包括有吸尘器、洗地机、扫地机器人、布艺清洗机、除螨仪等。" style="cursor:help;"><b>春光科技</b><br><span class="ml-tag-other">(家电)</span></div><br><div title="[首板] 海峡两岸<br>中报增长 | 食品饮料+海峡两岸；据2026年9月3日互动，公司地处福建泉州，对台区位优势明显，公司积极关注并顺应两岸经贸交流政策导向，持续探索复合调味品产品对台贸易与市场拓展机会，相关拓展若达到信息披露标准的事项，将严格按照相关规定及时公告。" style="cursor:help;"><b>安记食品</b><br><span class="ml-tag-other">(福建)</span></div><br><div title="[首板] 物理AI<br>传感器 | 物理AI+机器人概念；1. 物理AI：据2026年10月14日信通电子官微，信通电子与阜时科技正式签署战略合作协议，双方将重点围绕下一代物理AI空间感知技术开展战略合作。
+ 
+ 2. 机器人概念：据2026年8月22日公告，公司围绕电力输变配核心场景，重点推进防冰除冰机器人、具身智能巡视终端等产品研发与市场落地，“小黄人”防冰除冰机器人重点面向国内覆冰频发的省份推广，客户认可度稳步提升" style="cursor:help;"><b>信通电子</b><br><span class="ml-tag-other">(物理AI)</span></div><br><div title="[3天2板] AI安全<br>网络安全 | 数字经济(量子科技)；《科创板日报》10月20日讯，英伟达新突破：用8192块GPU刻下容错量子计算模拟里程碑
+ 
+ 量子科技：据2026年半年报，公司旗下控股子公司广东星光神州量子信息技术有限公司等专注于智慧城市综合运营中心建设、国产化信创及信息安全解决方案（云防线安全服务、监测系统等技术领域）。" style="cursor:help;"><b>星光股份</b><br><span class="ml-tag-other">(量子科技)</span></div><br><div title="[首板] 非金属材料<br>消防 | 非金属材料+实控人变更；1. 非金属材料：据2026年半年报，鲁阳节能主要从事陶瓷纤维、可溶纤维、氧化铝纤维、轻质莫来石砖等耐火保温产品的研发、生产、销售，产品用于工业窑炉耐火保温；公司具备年产约58万吨陶瓷纤维产品的生产能力。
+ 
+ 2. 实控人变更：据2026年9月4日公告，美国破产法院已于美国时间2026年9月3日确认公司间接控股股东Ulysses的重组计划；若本次重组成功，公司实际控制人及其相关机构将不再持有Ulysses任何股权权益，公司可能变更为无实际控制人状态" style="cursor:help;"><b>鲁阳节能</b><br><span class="ml-tag-other">(建材)</span></div><br><div title="[首板] 黄金回收<br>智慧城市 | 三季报增长；10月19日晚公告，2026年1-9月归属上市公司股东的净利润：4.73亿元，同比上年增长：94.35%。" style="cursor:help;"><b>富春环保</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 算力<br>实控人变更 | 算力+水泥；1. 算力：据2026年10月15日证券导报，海南瑞泽在不到一个月内连续成立3家智算科技公司，并将智算子公司董事推荐为上市公司非独立董事候选人，加速进军智算赛道。据2026年10月14日公告，王建锋被推荐为第六届董事会非独立董事候选人，其任职的通辽双林智算能源科技、深圳瑞泽智算科技均为海南瑞泽旗下新设公司
+ 
+ 2. 水泥：据2026年半年报，公司从事的主要业务包括商品混凝土生产与销售、市政环卫业务以及其他业务；公司是海南省预拌混凝土行业唯一上市企业，目前在省内布局10家搅拌站、26条生产线。" style="cursor:help;"><b>海南瑞泽</b><br><span class="ml-tag-other">(海南)</span></div><br><div title="[首板] 水产品<br>土壤修复 | 农业(水产品)；据2026年10月15日公告，饲料业务方面，鱼粉是核心原料之一，价格上行将直接增加饲料生产成本，对该板块盈利形成一定压力。远洋捕捞及相关水产品加工业务则将受益于鱼粉涨价行情，产品盈利空间有望提升。" style="cursor:help;"><b>百洋股份</b><br><span class="ml-tag-other">(水产)</span></div><br><div title="[首板] AI视觉<br>ISP | 物理AI；据2026年半年报，同为股份在AI大模型方面，通过万物识别、自然语言检索、视频理解、Agent等技术，推动视频感知、搜索与理解能力升级并实现产品化。" style="cursor:help;"><b>同为股份</b><br><span class="ml-tag-other">(物理AI)</span></div><br><div title="[首板] 多模态概念<br>基因疗法 | AI医疗+三季报增长；1. AI医疗：据2026年8月24日投资者关系活动记录表，迪安诊断以自研“灵眸”多模态大模型从宫颈细胞学向组织病理、免疫组化定量等全学科延伸，支持TCT、HE、IHC等图像分析，已获二十余项NMPA/CE等注册证；宫颈细胞病理AI产品累计出具近千万份海内外临床辅助诊断报告。
+ 
+ 2. 三季报增长：10月19日晚公告，2026年1-9月归属上市公司股东的净利润：4.82亿元，同比上年增长：750.28%。" style="cursor:help;"><b>迪安诊断</b><br><span class="ml-tag-other">(业绩)</span></div></td></tr></table></div>
 
 <h2 class="section-title" id="sec-12">📊 主线方向状态 (评级 × 趋势 × 分支)</h2><div class="ml-table-wrap"><table class="ml-data-table"><tr><th>方向</th><th colspan="9" class="ml-header rating-C">AI算力 (C级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="3" class="ml-header rating-C">机器人 (C级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="4" class="ml-header rating-S">AI应用 (S级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">绝对核心 (独占全场强度)</span></th><th colspan="7" class="ml-header rating-C">新能源电网 (C级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="6" class="ml-header rating-B">军工航天 (B级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th><th colspan="7" class="ml-header rating-C">周期资源 (C级) <span class="trend-tag trend-flat">→走平</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="2" class="ml-header rating-D">医药 (D级) <span class="trend-tag trend-flat">→走平</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th></tr><tr><th>分支</th><td class="sub-cell rating-C">PCB<br><small>C级</small></td><td class="sub-cell rating-E">元件<br><small>E级</small></td><td class="sub-cell rating-E">光通信<br><small>E级</small></td><td class="sub-cell rating-E">半导体<br><small>E级</small></td><td class="sub-cell rating-E">存储<br><small>E级</small></td><td class="sub-cell rating-D">消费电子<br><small>D级</small></td><td class="sub-cell rating-D">液冷<br><small>D级</small></td><td class="sub-cell rating-E">算力<br><small>E级</small></td><td class="sub-cell rating-D">芯片<br><small>D级</small></td><td class="sub-cell rating-E">PEEK<br><small>E级</small></td><td class="sub-cell rating-E">减速器<br><small>E级</small></td><td class="sub-cell rating-B+">机器人<br><small>B+级</small></td><td class="sub-cell rating-D">AI应用<br><small>D级</small></td><td class="sub-cell rating-S">传媒<br><small>S级</small></td><td class="sub-cell rating-E">智能驾驶<br><small>E级</small></td><td class="sub-cell rating-E">金融科技<br><small>E级</small></td><td class="sub-cell rating-E">储能<br><small>E级</small></td><td class="sub-cell rating-E">光伏<br><small>E级</small></td><td class="sub-cell rating-E">核电<br><small>E级</small></td><td class="sub-cell rating-E">氢能<br><small>E级</small></td><td class="sub-cell rating-D">电力<br><small>D级</small></td><td class="sub-cell rating-E">电网<br><small>E级</small></td><td class="sub-cell rating-E">风电<br><small>E级</small></td><td class="sub-cell rating-B+">低空经济<br><small>B+级</small></td><td class="sub-cell rating-B+">军工<br><small>B+级</small></td><td class="sub-cell rating-E">卫星<br><small>E级</small></td><td class="sub-cell rating-E">无人机<br><small>E级</small></td><td class="sub-cell rating-D">航天<br><small>D级</small></td><td class="sub-cell rating-E">船舶<br><small>E级</small></td><td class="sub-cell rating-D">化工<br><small>D级</small></td><td class="sub-cell rating-D">新材料<br><small>D级</small></td><td class="sub-cell rating-E">有色<br><small>E级</small></td><td class="sub-cell rating-E">油气<br><small>E级</small></td><td class="sub-cell rating-E">煤炭<br><small>E级</small></td><td class="sub-cell rating-E">航运<br><small>E级</small></td><td class="sub-cell rating-E">黑色<br><small>E级</small></td><td class="sub-cell rating-E">创新药<br><small>E级</small></td><td class="sub-cell rating-D">医药<br><small>D级</small></td></tr></table></div>
 

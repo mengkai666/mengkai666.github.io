@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-04 18:30:04",
+    "generated_at": "2026-12-04 21:30:04",
     "report_date": "2026-12-04",
     "target_date": "2026-12-07",
     "market_date": "2026-12-04",
@@ -403,28 +403,28 @@
     }
   ],
   "job": {
-    "job_id": "a38567f7fd2c4cfb97c178349fca7b52",
+    "job_id": "82ab5938f25b4ac3a784c56c8319e916",
     "name": "盘后每日更新",
     "status": "running",
-    "started_at": "2026-12-04T18:30:01+08:00",
+    "started_at": "2026-12-04T21:30:01+08:00",
     "finished_at": null,
     "steps": [
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-04T18:30:01+08:00",
-        "finished_at": "2026-12-04T18:30:26+08:00"
+        "started_at": "2026-12-04T21:30:01+08:00",
+        "finished_at": "2026-12-04T21:31:19+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
         "status": "succeeded",
-        "started_at": "2026-12-04T18:30:26+08:00",
-        "finished_at": "2026-12-04T18:30:32+08:00"
+        "started_at": "2026-12-04T21:31:19+08:00",
+        "finished_at": "2026-12-04T21:31:25+08:00"
       },
       {
         "name": "推送云端 GitHub Pages",
         "status": "running",
-        "started_at": "2026-12-04T18:30:32+08:00"
+        "started_at": "2026-12-04T21:31:25+08:00"
       }
     ],
     "message": ""
@@ -472,8 +472,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "17cd2bec9284f0204165",
-  "observed_at": "2026-12-04T18:30:37+08:00",
+  "snapshot_id": "241b6f4d824f0e20bb7e",
+  "observed_at": "2026-12-04T21:31:31+08:00",
   "alerts": {
     "active": [
       {

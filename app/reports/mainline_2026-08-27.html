@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="94c764d064dc8ed3"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="9f6179f06843d55f"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-08-27">
 <script type="application/json" id="report-integrity">{"market_date":"2026-08-27","metrics":{"chinese_name_coverage":100.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth"],"price_coverage_pct":100.0,"quadrant_rows":54,"quality_disclosures":["breadth: price_cache / 2026-08-27"],"representative_rows":24},"report_date":"2026-08-27","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -191,54 +191,113 @@
     }
 </style>
 <!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
-   主线强度追踪终端 · OpenBB Borderless Zinc Design System
-   默认：深炭锌灰终端 (Dark Zinc-950) · 顶部一键切换：高对比纸感浅色 (Light Zinc)
-   核心克制：去重边框与霓虹光晕，以微表面阶梯层级 + 等宽右对齐数值 + 语义克制替代装饰
+   主线强度追踪终端 · Ant Design 5.x 紧凑金融工作台设计系统
+   默认：Ant Design 经典浅色工作台 (#f5f5f5 画布 + #ffffff 纯白卡片 + #1677ff 拂晓蓝)
+   支持：顶部 Segmented 一键切换 Ant Design Dark 暗黑算法 (#141414 + #1f1f1f)
+   规范：Ant Card / Statistic / Alert / Tag / Table Compact + A股红涨绿跌
    ========================================================================== */
 
 html[data-report-theme="mainline"] {
-  color-scheme: dark;
-  --rt-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --rt-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  color-scheme: light;
+  --rt-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --rt-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, "JetBrains Mono", monospace;
 
-  /* Dark Palette: OpenBB Zinc */
-  --rt-bg: #09090b;
-  --rt-surface: #111114;
-  --rt-card: #16161a;
-  --rt-well: #0d0d10;
-  --rt-soft: #1d1d22;
-  --rt-hover: #27272e;
-  --rt-border: rgba(255, 255, 255, 0.08);
-  --rt-border-strong: rgba(255, 255, 255, 0.14);
-  --rt-divider: rgba(255, 255, 255, 0.055);
+  /* Ant Design 5.x Seed & Alias Tokens (Light Default) */
+  --ant-color-primary: #1677ff;
+  --ant-color-primary-text: #0958d9;
+  --ant-color-primary-btn: #0958d9;
+  --ant-color-primary-btn-hover: #003eb3;
+  --ant-color-primary-hover: #4096ff;
+  --ant-color-primary-active: #0958d9;
+  --ant-color-primary-bg: #e6f4ff;
+  --ant-color-primary-bg-hover: #d6e4ff;
+  --ant-color-primary-text-hover: #003eb3;
+  --ant-color-primary-border: #91caff;
 
-  --rt-text: #f4f4f5;
-  --rt-text-sec: #d4d4d8;
-  --rt-muted: #a1a1aa;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #f5f5f5;
+  --ant-color-bg-container: #ffffff;
+  --ant-color-bg-elevated: #ffffff;
+  --ant-color-fill-alter: #fafafa;
+  --ant-color-fill-tertiary: rgba(0, 0, 0, 0.04);
+  --ant-color-fill-secondary: rgba(0, 0, 0, 0.06);
 
-  /* Semantic & Terminal Accents (严格克制，保留A股红涨绿跌) */
-  --rt-link: #38bdf8;
-  --rt-link-soft: rgba(56, 189, 248, 0.12);
-  --rt-link-border: rgba(56, 189, 248, 0.30);
+  --ant-color-border: #d9d9d9;
+  --ant-color-border-secondary: #f0f0f0;
 
-  --rt-up: #f43f5e;
-  --rt-up-soft: rgba(244, 63, 94, 0.12);
-  --rt-red: #f43f5e;
-  --rt-down: #10b981;
-  --rt-down-soft: rgba(16, 185, 129, 0.12);
-  --rt-warn: #f59e0b;
-  --rt-warn-soft: rgba(245, 158, 11, 0.12);
+  --ant-color-text: rgba(0, 0, 0, 0.88);
+  --ant-color-text-secondary: rgba(0, 0, 0, 0.65);
+  --ant-color-text-tertiary: #595959;
 
-  /* Preserve dark stage for pastel SVG wordclouds */
-  --rt-wc-bg: #121216;
-  --rt-wc-border: rgba(255, 255, 255, 0.09);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px 0 rgba(0, 0, 0, 0.02);
+  --ant-shadow-control: 0 2px 0 rgba(0, 0, 0, 0.02);
+  --ant-radius: 6px;
+  --ant-radius-lg: 8px;
 
-  /* Bridge legacy inline variables across all report modules */
+  /* A股语义色（Ant Design 5.x Dust Red / Polar Green / Gold / Purple，确保白底>=4.5:1） */
+  --ant-red: #cf1322;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: #fff1f0;
+  --ant-red-border: #ffa39e;
+
+  --ant-volcano: #ad2102;
+  --ant-volcano-bg: #fff2e8;
+  --ant-volcano-border: #ffbb96;
+
+  --ant-green: #237804;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: #f6ffed;
+  --ant-green-border: #b7eb8f;
+
+  --ant-cyan: #08979c;
+  --ant-cyan-bg: #e6fffb;
+  --ant-cyan-border: #87e8de;
+
+  --ant-gold: #874d00;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: #fffbe6;
+  --ant-gold-border: #ffe58f;
+
+  --ant-purple: #531dab;
+  --ant-purple-bg: #f9f0ff;
+  --ant-purple-border: #d3adf7;
+
+  /* 桥接全站既有 --rt-* 变量 */
+  --rt-bg: var(--ant-color-bg-layout);
+  --rt-surface: var(--ant-color-bg-container);
+  --rt-card: var(--ant-color-bg-elevated);
+  --rt-well: var(--ant-color-fill-alter);
+  --rt-soft: var(--ant-color-fill-alter);
+  --rt-hover: var(--ant-color-primary-bg);
+  --rt-border: var(--ant-color-border-secondary);
+  --rt-border-strong: var(--ant-color-border);
+  --rt-divider: var(--ant-color-border-secondary);
+
+  --rt-text: var(--ant-color-text);
+  --rt-text-sec: var(--ant-color-text-secondary);
+  --rt-muted: var(--ant-color-text-tertiary);
+  --rt-dim: var(--ant-color-text-tertiary);
+
+  --rt-link: var(--ant-color-primary-text);
+  --rt-link-soft: var(--ant-color-primary-bg);
+  --rt-link-border: var(--ant-color-primary-border);
+
+  --rt-up: var(--ant-red);
+  --rt-up-soft: var(--ant-red-bg);
+  --rt-red: var(--ant-red);
+  --rt-down: var(--ant-green);
+  --rt-down-soft: var(--ant-green-bg);
+  --rt-warn: var(--ant-gold);
+  --rt-warn-soft: var(--ant-gold-bg);
+
+  --rt-wc-bg: #141414;
+  --rt-wc-border: #303030;
+
+  /* 兼容历史页面变量 */
   --bg: var(--rt-bg);
   --bg-color: var(--rt-bg);
   --bg-primary: var(--rt-bg);
   --bg-main: var(--rt-bg);
+  --bg-secondary: var(--rt-well);
   --surface: var(--rt-surface);
   --card: var(--rt-surface);
   --card-bg: var(--rt-surface);
@@ -248,72 +307,95 @@ html[data-report-theme="mainline"] {
   --soft: var(--rt-soft);
   --line: var(--rt-border);
   --border-color: var(--rt-border);
+  --border-subtle: var(--rt-border);
   --text: var(--rt-text);
   --text-primary: var(--rt-text);
   --text-main: var(--rt-text);
   --text-bright: var(--rt-text);
   --text-white: var(--rt-text);
-  --text-secondary: var(--rt-muted);
+  --text-secondary: var(--rt-text-sec);
   --text-sub: var(--rt-muted);
-  --bg-secondary: var(--rt-well);
-  --border-subtle: var(--rt-border);
   --muted: var(--rt-muted);
   --accent-blue: var(--rt-link);
   --accent-red: var(--rt-up);
   --accent-red-deep: var(--rt-text);
   --accent-green: var(--rt-down);
+  --accent-yellow: var(--rt-warn);
   --accent-gold: var(--rt-warn);
   --red: var(--rt-up);
   --green: var(--rt-down);
   --amber: var(--rt-warn);
   --up: var(--rt-up);
   --down: var(--rt-down);
-  --glass-blur: blur(10px);
+  --glass-blur: none;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] {
-  color-scheme: light;
-  --rt-bg: #f8fafc;
-  --rt-surface: #ffffff;
-  --rt-card: #ffffff;
-  --rt-well: #f1f5f9;
-  --rt-soft: #eef2f6;
-  --rt-hover: #e2e8f0;
-  --rt-border: rgba(15, 23, 42, 0.09);
-  --rt-border-strong: rgba(15, 23, 42, 0.17);
-  --rt-divider: rgba(15, 23, 42, 0.06);
+/* Ant Design 5.x Dark Algorithm Tokens */
+html[data-report-theme="mainline"][data-color-mode="dark"] {
+  color-scheme: dark;
+  --ant-color-primary: #1668dc;
+  --ant-color-primary-text: #4096ff;
+  --ant-color-primary-hover: #3c89e8;
+  --ant-color-primary-active: #1554ad;
+  --ant-color-primary-bg: #111a2c;
+  --ant-color-primary-bg-hover: #15325b;
+  --ant-color-primary-text-hover: #69b1ff;
+  --ant-color-primary-border: #15325b;
 
-  --rt-text: #09090b;
-  --rt-text-sec: #27272a;
-  --rt-muted: #52525b;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #0d0d0d;
+  --ant-color-bg-container: #141414;
+  --ant-color-bg-elevated: #1f1f1f;
+  --ant-color-fill-alter: #1d1d1d;
+  --ant-color-fill-tertiary: rgba(255, 255, 255, 0.06);
+  --ant-color-fill-secondary: rgba(255, 255, 255, 0.10);
 
-  --rt-link: #0284c7;
-  --rt-link-soft: rgba(2, 132, 199, 0.10);
-  --rt-link-border: rgba(2, 132, 199, 0.30);
+  --ant-color-border: #424242;
+  --ant-color-border-secondary: #303030;
 
-  --rt-up: #dc2626;
-  --rt-up-soft: rgba(220, 38, 38, 0.08);
-  --rt-red: #dc2626;
-  --rt-down: #059669;
-  --rt-down-soft: rgba(5, 150, 105, 0.09);
-  --rt-warn: #b45309;
-  --rt-warn-soft: rgba(180, 83, 9, 0.10);
+  --ant-color-text: rgba(255, 255, 255, 0.88);
+  --ant-color-text-secondary: rgba(255, 255, 255, 0.72);
+  --ant-color-text-tertiary: rgba(255, 255, 255, 0.56);
 
-  /* Wordcloud SVGs contain bright pastel ink calibrated for #161b22 */
-  --rt-wc-bg: #141418;
-  --rt-wc-border: rgba(15, 23, 42, 0.14);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.35), 0 1px 6px -1px rgba(0, 0, 0, 0.25);
+  --ant-shadow-control: none;
+
+  --ant-red: #ff7875;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: rgba(255, 77, 79, 0.14);
+  --ant-red-border: rgba(255, 77, 79, 0.36);
+
+  --ant-volcano: #ff9c6e;
+  --ant-volcano-bg: rgba(250, 84, 28, 0.14);
+  --ant-volcano-border: rgba(250, 84, 28, 0.36);
+
+  --ant-green: #73d13d;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: rgba(82, 196, 26, 0.14);
+  --ant-green-border: rgba(82, 196, 26, 0.36);
+
+  --ant-cyan: #36cfc9;
+  --ant-cyan-bg: rgba(19, 194, 194, 0.14);
+  --ant-cyan-border: rgba(19, 194, 194, 0.36);
+
+  --ant-gold: #ffc53d;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: rgba(250, 173, 20, 0.14);
+  --ant-gold-border: rgba(250, 173, 20, 0.36);
+
+  --ant-purple: #b37feb;
+  --ant-purple-bg: rgba(114, 46, 209, 0.16);
+  --ant-purple-border: rgba(179, 127, 235, 0.36);
 }
 
-/* Global reset & typographic precision */
+/* Global Reset & Typography */
 html[data-report-theme="mainline"],
 html[data-report-theme="mainline"] body {
-  background: var(--rt-bg) !important;
-  color: var(--rt-text) !important;
+  background: var(--ant-color-bg-layout) !important;
+  color: var(--ant-color-text) !important;
   font-family: var(--rt-font-sans) !important;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
-  line-height: 1.62;
-  letter-spacing: -0.005em;
+  line-height: 1.5714;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -326,70 +408,69 @@ html[data-report-theme="mainline"] *::after {
 }
 
 html[data-report-theme="mainline"] ::selection {
-  background: rgba(56, 189, 248, 0.28);
-  color: var(--rt-text);
+  background: var(--ant-color-primary-bg);
+  color: var(--ant-color-primary-text);
 }
 
 html[data-report-theme="mainline"] :focus-visible {
-  outline: 2px solid var(--rt-link) !important;
-  outline-offset: 2px;
+  outline: 2px solid var(--ant-color-primary) !important;
+  outline-offset: 1px;
 }
 
-/* Subtle terminal scrollbars */
 html[data-report-theme="mainline"] ::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-track {
-  background: var(--rt-bg);
+  background: transparent;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.28);
+  background: rgba(140, 140, 140, 0.35);
   border-radius: 999px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb:hover {
-  background: rgba(161, 161, 170, 0.48);
+  background: rgba(140, 140, 140, 0.55);
 }
 
-/* Container width rhythm */
+/* Layout Containers */
+html[data-report-theme="mainline"] .wrapper,
 html[data-report-theme="mainline"] .container,
 html[data-report-theme="mainline"] .wrap,
 html[data-report-theme="mainline"] main {
-  max-width: 1420px;
+  max-width: 1320px;
   margin-left: auto;
   margin-right: auto;
   overflow-wrap: anywhere;
 }
 
-/* Headings: Neutral crisp ink, zero heavy left border stripe or red-flooded headers */
+/* Ant Design Typography Hierarchy */
 html[data-report-theme="mainline"] h1,
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] h3,
 html[data-report-theme="mainline"] h4 {
   font-family: var(--rt-font-sans);
-  letter-spacing: -0.018em;
+  color: var(--ant-color-text);
   text-wrap: balance;
 }
 
 html[data-report-theme="mainline"] h1 {
-  color: var(--rt-text) !important;
-  font-size: clamp(22px, 2.3vw, 28px);
-  font-weight: 700;
-  line-height: 1.24;
+  color: var(--ant-color-text) !important;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
   text-shadow: none !important;
 }
 
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] .section-title {
-  color: var(--rt-text) !important;
-  font-size: 17px !important;
-  font-weight: 650 !important;
-  line-height: 1.38 !important;
-  margin: 34px 0 14px !important;
+  color: var(--ant-color-text) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  margin: 20px 0 12px !important;
   padding: 0 0 10px 0 !important;
   border: none !important;
-  border-left: none !important;
-  border-bottom: 1px solid var(--rt-border) !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
   background: transparent !important;
   box-shadow: none !important;
   display: flex;
@@ -398,41 +479,59 @@ html[data-report-theme="mainline"] .section-title {
 }
 
 html[data-report-theme="mainline"] h3 {
-  color: var(--rt-text) !important;
-  font-size: 14.5px;
+  color: var(--ant-color-text) !important;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 html[data-report-theme="mainline"] a {
-  color: var(--rt-link);
+  color: var(--ant-color-primary-text);
+  transition: color 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+html[data-report-theme="mainline"] a:hover {
+  color: var(--ant-color-primary-hover);
 }
 
-/* Scroll targets under sticky nav */
 html[data-report-theme="mainline"] section[id],
 html[data-report-theme="mainline"] [id^="sec-"],
 html[data-report-theme="mainline"] h2[id] {
-  scroll-margin-top: 76px;
+  scroll-margin-top: 72px;
 }
 
-/* Top Navigation Dock (Unified Glass Zinc Utility Bar - higher specificity to beat body styles) */
+/* Ant Design Card & Global Surface Normalization */
+html[data-report-theme="mainline"] .card,
+html[data-report-theme="mainline"] .panel,
+html[data-report-theme="mainline"] .summary-card,
+html[data-report-theme="mainline"] .conclusion-card,
+html[data-report-theme="mainline"] .chart-container,
+html[data-report-theme="mainline"] .sub-tracks-drawer,
+html[data-report-theme="mainline"] .section-card,
+html[data-report-theme="mainline"] .box,
+html[data-report-theme="mainline"] .ant-card,
+html[data-report-theme="mainline"] .qt-concl-card {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  color: var(--ant-color-text) !important;
+}
+
+/* Top Navigation Dock (Ant Card + Ant Default Buttons) */
 html[data-report-theme="mainline"]:root body .top-nav,
 html[data-report-theme="mainline"] .report-nav,
 html[data-report-theme="mainline"] .topbar,
 html[data-report-theme="mainline"] .nav-bar,
 html[data-report-theme="mainline"] header.nav,
 html[data-report-theme="mainline"] body > nav {
-  background: color-mix(in srgb, var(--rt-surface) 92%, transparent) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  backdrop-filter: blur(12px);
-  box-shadow: none !important;
-  margin: 0 auto 14px !important;
-  padding: 8px 14px !important;
-}
-
-html[data-report-theme="mainline"]:root body .top-nav {
-  max-width: 1420px;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  backdrop-filter: none !important;
+  margin: 0 auto 12px !important;
+  padding: 10px 14px !important;
+  max-width: 1320px;
 }
 
 html[data-report-theme="mainline"] .top-nav-pills,
@@ -441,7 +540,7 @@ html[data-report-theme="mainline"] .nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a,
@@ -451,24 +550,25 @@ html[data-report-theme="mainline"] body > nav a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 30px;
-  padding: 4px 10px !important;
-  border-radius: 6px !important;
-  border: 1px solid var(--rt-border) !important;
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
-  font-weight: 550 !important;
+  min-height: 32px;
+  padding: 4px 12px !important;
+  border-radius: var(--ant-radius) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  box-shadow: var(--ant-shadow-control) !important;
+  transition: all 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a:hover,
 html[data-report-theme="mainline"] .report-nav a:hover,
 html[data-report-theme="mainline"] body > nav a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
 
@@ -476,198 +576,149 @@ html[data-report-theme="mainline"]:root body .top-nav a.active,
 html[data-report-theme="mainline"] .top-nav .nav-item.active,
 html[data-report-theme="mainline"] .top-nav span[style*="rgba(88,166,255"],
 html[data-report-theme="mainline"] .report-nav a.active {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
-  font-weight: 650 !important;
-}
-
-html[data-report-theme="mainline"] .top-nav .nav-title,
-html[data-report-theme="mainline"] .top-nav-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
-/* Segmented Dark / Light Theme Switcher */
+html[data-report-theme="mainline"] .top-nav > .qt-theme-switch {
+  grid-column: 1 / -1;
+  justify-self: end;
+}
+
+/* Ant Design Segmented Light/Dark Theme Switcher */
 html[data-report-theme="mainline"] .qt-theme-switch {
   display: inline-flex;
   align-items: center;
   gap: 2px;
   padding: 2px;
-  border-radius: 8px;
-  background: var(--rt-well);
-  border: 1px solid var(--rt-border);
+  border-radius: var(--ant-radius);
+  background: var(--ant-color-fill-tertiary);
+  border: 1px solid var(--ant-color-border-secondary);
   flex-shrink: 0;
   margin-left: auto;
 }
 
 html[data-report-theme="mainline"] .qt-theme-switch.qt-theme-floating {
   position: fixed;
-  top: 12px;
-  right: 16px;
+  top: 14px;
+  right: 18px;
   z-index: 9999;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  background: var(--ant-color-bg-elevated);
+  border-color: var(--ant-color-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn {
   appearance: none;
   border: 1px solid transparent;
   background: transparent;
-  color: var(--rt-muted);
+  color: var(--ant-color-text-secondary);
   font-family: var(--rt-font-sans);
-  font-size: 11.5px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 500;
   line-height: 1;
-  padding: 6px 10px;
-  border-radius: 6px;
+  padding: 5px 10px;
+  border-radius: 4px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  gap: 5px;
+  transition: all 160ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn:hover {
-  color: var(--rt-text);
-  background: var(--rt-soft);
+  color: var(--ant-color-text);
+  background: var(--ant-color-fill-tertiary);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn[aria-pressed="true"] {
-  background: var(--rt-surface);
-  color: var(--rt-text);
-  border-color: var(--rt-border-strong);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text);
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
 }
 
-/* Masthead / Dashboard Header */
-html[data-report-theme="mainline"] .dashboard-header {
-  max-width: 1420px;
-  margin: 0 auto 18px !important;
-  padding: 16px 20px !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  text-align: left !important;
-  box-shadow: none !important;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header h1 {
-  margin: 0 !important;
-  font-size: 22px !important;
-  color: var(--rt-text) !important;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header .nav-links,
-html[data-report-theme="mainline"] .dashboard-header .meta-row {
+/* Ant Design Pro PageHeader (.dashboard-header) */
+html[data-report-theme="mainline"]:root body .dashboard-header {
+  max-width: 1320px;
+  margin: 0 auto 14px !important;
+  padding: 12px 18px !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
   justify-content: flex-start !important;
-  color: var(--rt-muted) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 12px !important;
+  flex-wrap: wrap !important;
+  gap: 10px 14px !important;
+  text-align: left !important;
 }
 
-html[data-report-theme="mainline"] .dashboard-header .nav-links a,
-html[data-report-theme="mainline"] .dashboard-header .nav-links span {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  border-radius: 6px !important;
-  padding: 4px 10px !important;
-  font-family: var(--rt-font-sans);
-  font-size: 12px !important;
-}
-
-/* In-Page Quick Directory (.report-toc) */
-html[data-report-theme="mainline"] .report-toc {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 10px 14px !important;
-  margin: 12px 0 18px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .report-toc strong {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-html[data-report-theme="mainline"] .report-toc a {
+html[data-report-theme="mainline"]:root body .dashboard-header h1 {
+  margin: 0 !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 3px 10px !important;
-  border-radius: 6px !important;
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
+  gap: 8px;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry {
+  margin: 0 !important;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px !important;
+  font-size: 13px !important;
   font-weight: 500 !important;
+  line-height: 1.5 !important;
+  border-radius: var(--ant-radius) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  transition: all 180ms ease;
 }
 
-html[data-report-theme="mainline"] .report-toc a:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a:hover {
+  border-color: var(--ant-color-primary-hover) !important;
+  background: var(--ant-color-primary-bg-hover, #d6e4ff) !important;
+  color: var(--ant-color-primary-text-hover, #003eb3) !important;
 }
 
-/* OpenBB Borderless Surface Panels & Cards (No Glowing Halos, No Thick Side Bars) */
-html[data-report-theme="mainline"] .card,
-html[data-report-theme="mainline"] .panel,
-html[data-report-theme="mainline"] .summary-card,
-html[data-report-theme="mainline"] .conclusion-card,
-html[data-report-theme="mainline"] .chart-container,
-html[data-report-theme="mainline"] .sub-tracks-drawer,
-html[data-report-theme="mainline"] .section-card,
-html[data-report-theme="mainline"] .box {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] .summary-card:hover {
-  transform: none !important;
-  border-color: var(--rt-border-strong) !important;
-  background: var(--rt-card) !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .label {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+  margin: 0 0 0 auto !important;
   font-size: 12px !important;
-  font-weight: 500 !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .value {
+  color: var(--ant-color-text-tertiary) !important;
   font-family: var(--rt-font-mono);
-  font-variant-numeric: tabular-nums;
 }
 
-/* Enforce <=1px borders on cards/callouts to satisfy Craft Floor */
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle + .qt-theme-switch,
+html[data-report-theme="mainline"]:root body .dashboard-header .qt-theme-switch {
+  margin-left: 4px !important;
+}
+
+/* Enforce Craft Floor: <=1px Borders, Zero Glowing Box Shadows */
 html[data-report-theme="mainline"] [style*="border-left:4px"],
 html[data-report-theme="mainline"] [style*="border-left: 4px"],
 html[data-report-theme="mainline"] [style*="border-left:5px"],
 html[data-report-theme="mainline"] [style*="border-left: 5px"],
 html[data-report-theme="mainline"] [style*="border-left:3px"],
 html[data-report-theme="mainline"] [style*="border-left: 3px"],
+html[data-report-theme="mainline"] .verdict,
 html[data-report-theme="mainline"] .r-body,
 html[data-report-theme="mainline"] .fp-block-title,
+html[data-report-theme="mainline"] .dbd-card h3,
 html[data-report-theme="mainline"] .dbd-card h4,
+html[data-report-theme="mainline"] .dbd-section-title,
 html[data-report-theme="mainline"] .dbd-pb-title,
 html[data-report-theme="mainline"] .dbd-pb-cmd,
 html[data-report-theme="mainline"] .phase {
@@ -676,201 +727,246 @@ html[data-report-theme="mainline"] .phase {
 
 html[data-report-theme="mainline"] [style*="box-shadow: 0 0"],
 html[data-report-theme="mainline"] [style*="box-shadow:0 0"] {
-  box-shadow: none !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
-/* Decision Dashboard (.dbd-*) OpenBB Terminal Polish */
+/* Ant Design Decision Dashboard (.dbd-*) */
 html[data-report-theme="mainline"] .dbd-wrap {
-  margin: 18px 0 28px !important;
+  margin: 0 0 16px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-hero {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
-  border-radius: 10px !important;
-  padding: 18px 22px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
-  border-bottom: none !important;
-  margin: 0 0 6px !important;
-  padding: 0 !important;
-  color: var(--rt-text) !important;
-  font-size: 20px !important;
-  font-weight: 700 !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
-html[data-report-theme="mainline"] .dbd-desc {
-  color: var(--rt-text-sec) !important;
-  border-top-color: var(--rt-divider) !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-right {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-radius: 8px !important;
-  padding: 10px 16px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  font-weight: 600;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-value {
-  color: var(--rt-text) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 20px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-win {
-  color: var(--rt-warn) !important;
+html[data-report-theme="mainline"] .dbd-headline {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 html[data-report-theme="mainline"] .dbd-hbox,
 html[data-report-theme="mainline"] .dbd-card,
+html[data-report-theme="mainline"] .dbd-plan-compact,
 html[data-report-theme="mainline"] .dbd-playbook,
 html[data-report-theme="mainline"] details.dbd-evidence {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
+/* Ant Alert/Callout Style Primary Headline Card */
 html[data-report-theme="mainline"] .dbd-hbox-primary {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  background-image: linear-gradient(180deg, var(--ant-color-primary-bg) 0%, var(--ant-color-bg-container) 78px) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hlbl {
+  color: var(--ant-color-primary-text) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
 }
 
 html[data-report-theme="mainline"] .dbd-hbig {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hsub {
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-pos-value,
+html[data-report-theme="mainline"] .dbd-pos-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 2px 10px !important;
+  border-radius: 4px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+}
+
+/* Gauge Card (Ant Progress Style) */
+html[data-report-theme="mainline"] .dbd-gauge-wrap .dbd-hlbl {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-track {
+  height: 8px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #ff4d4f 0%, #faad14 48%, #52c41a 100%) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-pin {
+  background: var(--ant-color-text) !important;
+  box-shadow: 0 0 0 2px var(--ant-color-bg-container), 0 1px 4px rgba(0, 0, 0, 0.35) !important;
+  border-radius: 2px;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-legend {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+/* Ant Statistic Cards (.dbd-grid / .dbd-card) */
+html[data-report-theme="mainline"] .dbd-card {
+  padding: 12px 14px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-card h3,
+html[data-report-theme="mainline"] .dbd-card h4 {
+  border-left: none !important;
+  border-left-width: 0 !important;
+  padding-left: 0 !important;
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-bottom: 4px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-hsub,
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  color: var(--rt-text-sec) !important;
+html[data-report-theme="mainline"] .dbd-hsub span {
+  font-size: 13px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 7px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-card h4 {
-  border-left: none !important;
-  padding-left: 0 !important;
-  color: var(--rt-muted) !important;
-  font-size: 11.5px !important;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi {
   font-family: var(--rt-font-mono);
-  color: var(--rt-text) !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
+  line-height: 1.3;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi.dbd-red {
-  color: var(--rt-up) !important;
+  color: var(--ant-red) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-green {
-  color: var(--rt-down) !important;
+  color: var(--ant-green) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-yellow {
-  color: var(--rt-warn) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .dbd-kpi.dbd-blue {
+  color: var(--ant-color-primary-text) !important;
 }
 
-html[data-report-theme="mainline"]:root body .dbd-pb-title {
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-section-title {
   border-left: none !important;
   border-left-width: 0 !important;
   padding-left: 0 !important;
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .dbd-scen.dbd-base {
-  box-shadow: none !important;
-  border: 1px solid var(--dbd-sc, var(--rt-link)) !important;
+/* Standalone Dashboard Hero Compatibility */
+html[data-report-theme="mainline"] .dbd-hero {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
+  border-bottom: none !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
+html[data-report-theme="mainline"] .dbd-desc {
+  color: var(--ant-color-text-secondary) !important;
+  border-top-color: var(--ant-color-border-secondary) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-right {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-/* Wordclouds: Always maintain calibrated dark stage for pastel inks */
-html[data-report-theme="mainline"] [data-wc-stage],
-html[data-report-theme="mainline"] .wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  border-radius: 10px !important;
-  color: #f4f4f5 !important;
-}
-html[data-report-theme="mainline"] [data-wc-stage] h3,
-html[data-report-theme="mainline"] [data-wc-stage] h4,
-html[data-report-theme="mainline"] [data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
-}
-
-/* Tables: Crisp borderless horizontal hairlines + dense scannability */
+/* Ant Design Compact Bordered Tables */
 html[data-report-theme="mainline"] .table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   max-width: 100%;
-  border-radius: 8px;
+  border-radius: var(--ant-radius-lg);
 }
 
 html[data-report-theme="mainline"] table {
   width: 100%;
   border-collapse: collapse;
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   font-variant-numeric: tabular-nums;
-  border-radius: 8px;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg);
   overflow: hidden;
 }
 
+html[data-report-theme="mainline"]:root body table th,
 html[data-report-theme="mainline"] thead th,
 html[data-report-theme="mainline"] th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
-  border-bottom: 1px solid var(--rt-border-strong) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
   font-weight: 600 !important;
-  font-size: 11.5px !important;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  padding: 9px 10px !important;
+  font-size: 12.5px !important;
+  padding: 9px 12px !important;
   white-space: nowrap;
 }
 
+html[data-report-theme="mainline"] thead th:last-child,
+html[data-report-theme="mainline"] th:last-child,
+html[data-report-theme="mainline"] tbody td:last-child,
+html[data-report-theme="mainline"] td:last-child {
+  border-right: none !important;
+}
+
 html[data-report-theme="mainline"] td {
-  border-bottom: 1px solid var(--rt-divider) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12.5px;
-  padding: 8px 10px !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px;
+  padding: 8px 12px !important;
   vertical-align: middle;
 }
 
-html[data-report-theme="mainline"] tbody tr:hover td {
-  background: var(--rt-hover) !important;
-}
-
-/* Override global legacy tr:nth-child(2n) { background:#1b2128 } in both Dark & Light modes */
 html[data-report-theme="mainline"]:root body table tr,
 html[data-report-theme="mainline"]:root body table tr:nth-child(2n),
 html[data-report-theme="mainline"]:root body table tr:nth-child(even),
 html[data-report-theme="mainline"]:root body table tr:nth-child(odd) {
   background: transparent !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:nth-child(even) td {
-  background: color-mix(in srgb, var(--rt-soft) 50%, transparent) !important;
+  background: color-mix(in srgb, var(--ant-color-fill-alter) 65%, transparent) !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:hover td {
-  background: var(--rt-hover) !important;
+  background: var(--ant-color-primary-bg) !important;
 }
-html[data-report-theme="mainline"]:root body table th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
+
+html[data-report-theme="mainline"] tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+html[data-report-theme="mainline"] td b {
+  color: var(--ant-color-text);
+  font-weight: 600;
 }
 
 html[data-report-theme="mainline"] td.report-num,
@@ -881,234 +977,136 @@ html[data-report-theme="mainline"] th.report-num {
 }
 
 html[data-report-theme="mainline"] .echelon-table .height-cell {
-  background: var(--rt-soft) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-primary-text) !important;
   font-family: var(--rt-font-mono);
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .matrix-table .sub-th {
-  background: var(--rt-well) !important;
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"] .r-body {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-
-/* Status Chips & Trend Tags */
+/* Ant Design Tag Chips (.rating-item, .pct-red, .pct-yellow, .badge, .f-tag, .qt-chip) */
 html[data-report-theme="mainline"] .rating-bar {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-}
-html[data-report-theme="mainline"] .rating-tag,
-html[data-report-theme="mainline"] .lb-item,
-html[data-report-theme="mainline"] .lb-tab {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"] .lb-tab.active {
-  background: var(--rt-up) !important;
-  border-color: var(--rt-up) !important;
-  color: #ffffff !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-bottom: 12px !important;
+  gap: 8px !important;
 }
 
-/* Specialized Subpage Hub Cards (Screenshot 5 Upgrade) */
-html[data-report-theme="mainline"] .bottom-subpage-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 12px;
-  margin: 14px 0 22px;
-}
-
-html[data-report-theme="mainline"] .hub-card {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 16px 18px !important;
-  box-shadow: none !important;
-  transition: border-color 140ms ease, background-color 140ms ease;
-}
-
-html[data-report-theme="mainline"] .hub-card:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  transform: none !important;
-}
-
-html[data-report-theme="mainline"] .hub-card::before {
-  height: 2px !important;
-  opacity: 0.85;
-}
-
-html[data-report-theme="mainline"] .hub-card h3 {
-  color: var(--rt-text) !important;
-  font-size: 15px !important;
-  margin: 0 0 6px !important;
-}
-
-html[data-report-theme="mainline"] .hub-card p {
-  color: var(--rt-muted) !important;
-  font-size: 12.5px !important;
-  line-height: 1.55 !important;
-}
-
-html[data-report-theme="mainline"] .hub-card-btn {
+html[data-report-theme="mainline"] .rating-item {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin-top: 10px;
-  padding: 7px 12px !important;
-  border-radius: 7px !important;
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  gap: 6px;
+  padding: 3px 10px !important;
+  border-radius: 4px !important;
   font-size: 12.5px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+}
+
+html[data-report-theme="mainline"] .rating-item.rating-S {
+  background: var(--ant-red-bg) !important;
+  border-color: var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
   font-weight: 600 !important;
-  text-decoration: none !important;
-  box-shadow: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+html[data-report-theme="mainline"] .rating-item.rating-A {
+  background: var(--ant-volcano-bg) !important;
+  border-color: var(--ant-volcano-border) !important;
+  color: var(--ant-volcano) !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-B\+,
+html[data-report-theme="mainline"] .rating-item.rating-B {
+  background: var(--ant-cyan-bg) !important;
+  border-color: var(--ant-cyan-border) !important;
+  color: var(--ant-cyan) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-C {
+  background: var(--ant-gold-bg) !important;
+  border-color: var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-D,
+html[data-report-theme="mainline"] .rating-item.rating-E,
+html[data-report-theme="mainline"] .rating-item.rating-N {
+  background: var(--ant-color-fill-alter) !important;
+  border-color: var(--ant-color-border) !important;
+  color: var(--ant-color-text-secondary) !important;
 }
 
-html[data-report-theme="mainline"] .hub-card-btn:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"] .trend-tag {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-left: 2px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .trend-up {
+  color: var(--ant-red) !important;
+}
+html[data-report-theme="mainline"] .trend-down {
+  color: var(--ant-green) !important;
+}
+html[data-report-theme="mainline"] .trend-flat {
+  color: var(--ant-color-text-tertiary) !important;
 }
 
-/* Subpage Conclusions & Legacy Inline Surface Bridges (Dark & Light Parity) */
-html[data-report-theme="mainline"] [style*="background:#0d1117"],
-html[data-report-theme="mainline"] [style*="background: #0d1117"],
-html[data-report-theme="mainline"] [style*="background:#0b0f19"],
-html[data-report-theme="mainline"] [style*="background:#0f141c"],
-html[data-report-theme="mainline"] [style*="background:#010409"],
-html[data-report-theme="mainline"] [style*="background:#090e15"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text) !important;
+html[data-report-theme="mainline"] .echelon-table .pct-red {
+  background: var(--ant-red-bg) !important;
+  border: 1px solid var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
+}
+html[data-report-theme="mainline"] .echelon-table .pct-yellow {
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
 }
 
-html[data-report-theme="mainline"] [style*="background:#161b22"],
-html[data-report-theme="mainline"] [style*="background: #161b22"],
-html[data-report-theme="mainline"] [style*="background:#111620"],
-html[data-report-theme="mainline"] [style*="background:rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22, 27, 34"],
-html[data-report-theme="mainline"] [style*="background:rgba(0,0,0,0.5)"],
-html[data-report-theme="mainline"] [style*="background: rgba(0,0,0,0.5)"] {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"] .qt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px !important;
+  line-height: 1.45 !important;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--ant-color-fill-alter);
+  border: 1px solid var(--ant-color-border);
+  color: var(--ant-color-text-secondary);
 }
 
-html[data-report-theme="mainline"] [style*="background:#1c2128"],
-html[data-report-theme="mainline"] [style*="background: #1c2128"],
-html[data-report-theme="mainline"] [style*="background:#21262d"],
-html[data-report-theme="mainline"] [style*="background: #21262d"],
-html[data-report-theme="mainline"] [style*="background:#182637"],
-html[data-report-theme="mainline"] [style*="background:#192a40"] {
-  background: var(--rt-soft) !important;
+/* Main Report Section Cards */
+html[data-report-theme="mainline"] #sec-mainline-echelon-card,
+html[data-report-theme="mainline"] #sec-tactics-recap-section,
+html[data-report-theme="mainline"] #sec-baotuan-cb-summary {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  padding: 16px 18px !important;
+  margin-bottom: 14px !important;
 }
 
-html[data-report-theme="mainline"] [style*="border:1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border-color:#30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #527a9c"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #54718f"] {
-  border-color: var(--rt-border) !important;
+/* Wordclouds: Always maintain dark stage if rendered on standalone pages */
+html[data-report-theme="mainline"]:root body div[data-wc-stage],
+html[data-report-theme="mainline"]:root body section[data-wc-stage],
+html[data-report-theme="mainline"]:root body div.wc-stage {
+  background: var(--rt-wc-bg) !important;
+  border: 1px solid var(--rt-wc-border) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#dbe7f3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e0e0e0"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8eef5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="background:#0d1117"] b[style*="color:#fff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [data-wc-preserve-skip] {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#b1bac4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#9aa7b4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #9aa7b4"] {
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79b8ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79c0ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#00cccc"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-plate {
-  color: var(--rt-link) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#bc8cff"] {
-  color: #7c3aed !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffcc00"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffd700"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e3b341"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#d29922"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0883e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8b66a"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-name {
-  color: var(--rt-warn) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff8888"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff7b72"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f85149"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-stop {
-  color: var(--rt-up) !important;
-}
-
-/* Hot Theme Section (.hot-theme-section) dual-mode overrides */
-html[data-report-theme="mainline"]:root body .hot-theme-section {
-  --ht-bg: var(--rt-surface) !important;
-  --ht-card: var(--rt-well) !important;
-  --ht-line: var(--rt-border) !important;
-  --ht-text: var(--rt-text-sec) !important;
-  --ht-accent: var(--rt-link) !important;
-  --ht-muted: var(--rt-muted) !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section h2,
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card h3,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-verdict {
-  color: var(--rt-text) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-focus-item,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-thesis {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-left-width: 1px !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-follow {
-  color: var(--rt-muted) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .learned-theme-card header span,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-metric,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-cooling b {
-  color: var(--rt-warn) !important;
-}
-
-/* Portal Page (.wrap / publish_site.py) dual-mode overrides */
+/* Portal Page (.wrap / publish_site.py) Ant Design Upgrade */
 html[data-report-theme="mainline"]:root body .hero,
 html[data-report-theme="mainline"]:root body .verdict,
 html[data-report-theme="mainline"]:root body .dashboard-entry,
@@ -1116,201 +1114,251 @@ html[data-report-theme="mainline"]:root body .dragon-entry,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"],
 html[data-report-theme="mainline"]:root body div[style*="linear-gradient"]:not(.dbd-gauge-track):not([data-wc-stage]),
 html[data-report-theme="mainline"]:root body section[style*="linear-gradient"] {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
   border-left-width: 1px !important;
-  box-shadow: none !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
+
 html[data-report-theme="mainline"]:root body .dashboard-entry:hover,
 html[data-report-theme="mainline"]:root body .dragon-entry:hover,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"]:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
+
+html[data-report-theme="mainline"]:root body .btn {
+  background: var(--ant-color-primary-btn, #0958d9) !important;
+  color: #ffffff !important;
+  border-radius: var(--ant-radius) !important;
+  font-weight: 500 !important;
+  box-shadow: 0 2px 0 rgba(5, 145, 255, 0.1) !important;
+}
+html[data-report-theme="mainline"]:root body .btn:hover {
+  background: var(--ant-color-primary-btn-hover, #003eb3) !important;
+  color: #ffffff !important;
+}
+
 html[data-report-theme="mainline"]:root body .day {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .day:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
 }
+
 html[data-report-theme="mainline"]:root body .de-title,
+html[data-report-theme="mainline"]:root body .verdict-stance,
 html[data-report-theme="mainline"]:root body .verdict-head,
 html[data-report-theme="mainline"]:root body .verdict-play,
 html[data-report-theme="mainline"]:root body .verdict-reads b,
 html[data-report-theme="mainline"]:root body .hero-info .date {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-stance {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-play b {
+  color: var(--ant-color-primary-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-reads {
+  border-top-color: var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"]:root body .badge {
+  border-radius: 4px !important;
+  font-weight: 500 !important;
+}
+html[data-report-theme="mainline"]:root body .badge.ok {
+  color: var(--ant-green) !important;
+  background: var(--ant-green-bg) !important;
+  border: 1px solid var(--ant-green-border) !important;
+}
+html[data-report-theme="mainline"]:root body .badge.warn {
+  color: var(--ant-gold) !important;
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
 }
 html[data-report-theme="mainline"]:root body .de-label,
 html[data-report-theme="mainline"]:root body .de-right {
-  color: var(--rt-link) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .de-sub,
 html[data-report-theme="mainline"]:root body .tagline,
-html[data-report-theme="mainline"]:root body .hero-info .sub {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .hero-info .label,
+html[data-report-theme="mainline"]:root body .hero-info .sub,
+html[data-report-theme="mainline"]:root body .verdict-label,
+html[data-report-theme="mainline"]:root body .month-label,
+html[data-report-theme="mainline"]:root body .section-title,
+html[data-report-theme="mainline"]:root body .empty,
+html[data-report-theme="mainline"]:root body footer {
+  color: var(--ant-color-text-tertiary) !important;
+}
+html[data-report-theme="mainline"]:root body .de-label,
+html[data-report-theme="mainline"]:root body .de-sub,
+html[data-report-theme="mainline"]:root body .verdict-label {
+  font-size: 12px !important;
 }
 
-/* Re-apply subtle borderless spacing & clean conclusion cards */
-html[data-report-theme="mainline"] .qt-concl-card {
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border);
-  border-radius: 10px;
-  padding: 16px 18px;
-}
-
-html[data-report-theme="mainline"] .qt-concl-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-
-html[data-report-theme="mainline"] .qt-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 600;
-  background: var(--rt-soft);
-  border: 1px solid var(--rt-border);
-  color: var(--rt-text-sec);
-}
-
-/* Keep crowding opportunity links readable */
-html[data-report-theme="mainline"] #sec-crowding-opportunity > a {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 12px;
-  border-radius: 8px;
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border-strong);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-/* Daily Fupan Section + Recap + Next-Day Plan + Zhao Subpage Parity */
+/* Subpages Compatibility: Daily Fupan, Plan, Zhao, Chan, Hot Theme, Crowding */
 html[data-report-theme="mainline"]:root body .daily-fupan-section,
 html[data-report-theme="mainline"]:root body .trend-regime,
 html[data-report-theme="mainline"]:root body .phase-resonance-block,
 html[data-report-theme="mainline"]:root body .law-card,
 html[data-report-theme="mainline"]:root body .summary-item,
-html[data-report-theme="mainline"]:root body .top-part-navigator {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"]:root body .top-part-navigator,
+html[data-report-theme="mainline"]:root body .hot-theme-section {
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  box-shadow: none !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text-secondary) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .top-part-navigator a {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-text) !important;
 }
-
 html[data-report-theme="mainline"]:root body .top-part-navigator a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 
 html[data-report-theme="mainline"]:root body .part-banner {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--rt-link) !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .hero-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .sec-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .part-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .law-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .chart-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .stock-name,
-html[data-report-theme="mainline"][data-color-mode="light"] .card .v,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-val,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-action-box {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .part-subtitle,
-html[data-report-theme="mainline"][data-color-mode="light"] .top-part-navigator {
-  color: var(--rt-muted) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .nav-cur {
-  background: var(--rt-link-soft) !important;
-  border: 1px solid var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.red {
-  color: var(--rt-up) !important;
-  background: var(--rt-up-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.blue {
-  color: var(--rt-link) !important;
-  background: var(--rt-link-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.amber {
-  color: var(--rt-warn) !important;
-  background: var(--rt-warn-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.green {
-  color: var(--rt-down) !important;
-  background: var(--rt-down-soft) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *),
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *) {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] [style*="background:#30363d"],
-html[data-report-theme="mainline"] [style*="background: #30363d"],
-html[data-report-theme="mainline"] [style*="background:rgba(48,54,61"],
-html[data-report-theme="mainline"] [style*="background: rgba(48, 54, 61"],
-html[data-report-theme="mainline"] [style*="background:rgba(13,17,23"],
-html[data-report-theme="mainline"] [style*="background: rgba(13, 17, 23"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
+/* Light-Mode Fallback Guards for Standalone Subpage Inline Dark Styles */
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0b0f19"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0f141c"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#010409"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#090e15"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#111620"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22, 27, 34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(13,17,23"] {
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
 }
 
-/* Highest specificity guard for dark wordcloud stages & inner concept strip */
-html[data-report-theme="mainline"]:root body div[data-wc-stage],
-html[data-report-theme="mainline"]:root body section[data-wc-stage],
-html[data-report-theme="mainline"]:root body div.wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  color: #f4f4f5 !important;
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border-color:#30363d"] {
+  border-color: var(--ant-color-border-secondary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] h3,
-html[data-report-theme="mainline"]:root body div[data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#dbe7f3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e0e0e0"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8eef5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .hero-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .sec-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .part-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .law-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .chart-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .stock-name {
+  color: var(--ant-color-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] {
-  background: #18181f !important;
-  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b1bac4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#9aa7b4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #9aa7b4"] {
+  color: var(--ant-color-text-tertiary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] h4 {
-  color: #38bdf8 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79b8ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79c0ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8ab4f8"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#00cccc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#a78bfa"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b9a5f4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-plate {
+  color: var(--ant-color-primary-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span {
-  background: #0d0d10 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#bc8cff"] {
+  color: var(--ant-purple) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span b {
-  color: #f4f4f5 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#3fb950"] {
+  color: var(--ant-green) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff4444"] {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:11px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 11px"] {
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffcc00"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffd700"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e3b341"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#d29922"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0883e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8b66a"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-name {
+  color: var(--ant-gold) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff8888"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff7b72"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f85149"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-stop {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *),
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *) {
+  color: var(--ant-color-text) !important;
 }
 
 /* Mobile Responsive Layout */
@@ -1318,32 +1366,20 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"] body {
     padding: 10px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header {
-    padding: 14px 14px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header {
+    padding: 12px 14px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header h1 {
-    font-size: 19px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+    margin-left: 0 !important;
   }
   html[data-report-theme="mainline"] .top-nav {
     padding: 8px 10px !important;
-    gap: 8px !important;
+    gap: 6px !important;
   }
   html[data-report-theme="mainline"] .top-nav a,
   html[data-report-theme="mainline"] .report-nav a {
     padding: 4px 8px !important;
-    font-size: 11.5px !important;
-  }
-  html[data-report-theme="mainline"] .qt-theme-btn {
-    padding: 5px 8px;
-    font-size: 11px;
-  }
-  html[data-report-theme="mainline"] h2,
-  html[data-report-theme="mainline"] .section-title {
-    font-size: 15.5px !important;
-    margin: 24px 0 12px !important;
-  }
-  html[data-report-theme="mainline"] .bottom-subpage-grid {
-    grid-template-columns: 1fr;
+    font-size: 12px !important;
   }
   html[data-report-theme="mainline"] .summary-grid,
   html[data-report-theme="mainline"] .dbd-grid,
@@ -1357,7 +1393,7 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"],
   html[data-report-theme="mainline"] body {
     background: #ffffff !important;
-    color: #111827 !important;
+    color: #141414 !important;
   }
   html[data-report-theme="mainline"] .top-nav,
   html[data-report-theme="mainline"] .report-nav,
@@ -1366,47 +1402,39 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     display: none !important;
   }
   html[data-report-theme="mainline"] .card,
-  html[data-report-theme="mainline"] .summary-card,
-  html[data-report-theme="mainline"] .dbd-hero,
+  html[data-report-theme="mainline"] .dbd-hbox,
   html[data-report-theme="mainline"] .dbd-card,
-  html[data-report-theme="mainline"] .hub-card {
-    background: #ffffff !important;
-    border: 1px solid #d1d5db !important;
+  html[data-report-theme="mainline"] .dbd-plan-compact {
+    border: 1px solid #d9d9d9 !important;
     box-shadow: none !important;
-    break-inside: avoid;
-  }
-  html[data-report-theme="mainline"] table {
-    break-inside: auto;
-  }
-  html[data-report-theme="mainline"] tr {
     break-inside: avoid;
   }
 }
 </style><script id="mainline-theme-controller">(function(){
-  var KEY='qt_theme_mode';
+  var KEY='qt_ant_theme_mode';
   function getMode(){
     try{
       var saved=localStorage.getItem(KEY);
       if(saved==='light'||saved==='dark') return saved;
     }catch(e){}
-    return 'dark';
+    return 'light';
   }
   function setRootMode(mode){
-    var m=(mode==='light')?'light':'dark';
+    var m=(mode==='dark')?'dark':'light';
     document.documentElement.setAttribute('data-color-mode',m);
     document.documentElement.style.colorScheme=m;
     return m;
   }
   function styleECharts(mode){
     if(typeof echarts==='undefined'||typeof echarts.getInstanceByDom!=='function') return;
-    var isLight=(mode==='light');
-    var bg=isLight?'#ffffff':'#111114';
-    var txt=isLight?'#09090b':'#f4f4f5';
-    var muted=isLight?'#52525b':'#a1a1aa';
-    var axisLine=isLight?'rgba(15,23,42,0.16)':'rgba(255,255,255,0.12)';
-    var splitLine=isLight?'rgba(15,23,42,0.08)':'rgba(255,255,255,0.06)';
-    var tipBg=isLight?'rgba(255,255,255,0.97)':'rgba(17,17,20,0.96)';
-    var zoomBg=isLight?'#f1f5f9':'#0d0d10';
+    var isLight=(mode!=='dark');
+    var bg=isLight?'#ffffff':'#1f1f1f';
+    var txt=isLight?'rgba(0,0,0,0.88)':'rgba(255,255,255,0.85)';
+    var muted=isLight?'rgba(0,0,0,0.58)':'rgba(255,255,255,0.56)';
+    var axisLine=isLight?'#d9d9d9':'#424242';
+    var splitLine=isLight?'#f0f0f0':'#303030';
+    var tipBg=isLight?'rgba(255,255,255,0.98)':'rgba(31,31,31,0.98)';
+    var zoomBg=isLight?'#fafafa':'#141414';
     var nodes=document.querySelectorAll('[_echarts_instance_]');
     for(var i=0;i<nodes.length;i++){
       try{
@@ -1450,22 +1478,24 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     updateButtons(m);
     styleECharts(m);
   }
+  var SUN_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  var MOON_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
   function mountToggle(){
     if(document.querySelector('.qt-theme-switch')) return;
-    var dock=document.querySelector('.top-nav')
+    var dock=document.querySelector('.dashboard-header')
+      ||document.querySelector('.top-nav')
       ||document.querySelector('.top-back')
       ||document.querySelector('.topbar')
       ||document.querySelector('.report-nav')
       ||document.querySelector('body > nav')
-      ||document.querySelector('.dashboard-header')
       ||document.body;
     if(!dock) return;
     var sw=document.createElement('div');
     sw.className='qt-theme-switch'+(dock===document.body?' qt-theme-floating':'');
     sw.setAttribute('role','group');
-    sw.setAttribute('aria-label','界面主题切换');
-    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">深色</button>'
-      +'<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="false">浅色</button>';
+    sw.setAttribute('aria-label','Ant Design 明暗模式切换');
+    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="true">'+SUN_SVG+'<span>浅色</span></button>'
+      +'<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">'+MOON_SVG+'<span>深色</span></button>';
     sw.addEventListener('click',function(ev){
       var b=ev.target&&ev.target.closest?ev.target.closest('.qt-theme-btn[data-mode]'):null;
       if(!b) return;
@@ -2306,9 +2336,171 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
 </style>
 <a class='dragon-teaser' href='https://mengkai666.github.io/quant_factor_tutorial/dragon/latest.html' target='_blank' rel='noopener'><div class='dt-label'>🐉 龙头接替 · 监管周期复盘</div><div class='dt-title'>以 爱丽家居(11板) 为锚的监管周期，8 只核心高标接替，2026-08-19 情绪崩溃(涨停79→36、跌停5→118)。</div><div class='dt-chain'>接替脊柱 (8 棒 · 31 次顶部标记): 哈药股份 → 立新能源 → 爱丽家居 → 五洲医疗 → 传智教育 …</div><div class='dt-right'>状态 崩溃/退潮 · 打开完整谱系 (接替链 / 监管阶梯 / 情绪崩溃) →</div></a>
 
-    <h2 class="section-title">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="8">AI算力</th><th colspan="1">机器人</th><th colspan="3">AI应用</th><th colspan="4">新能源电网</th><th colspan="2">军工航天</th><th colspan="3">周期资源</th><th colspan="2">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">元件</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">智能驾驶</th><th class="sub-th">金融科技</th><th class="sub-th">电网</th><th class="sub-th">电力</th><th class="sub-th">储能</th><th class="sub-th">光伏</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">油气</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td><div title="云计算<br>粤港澳 | 算力+房地产；1. 算力：据2026年7月16日公告，香江控股全资子公司香江云瀚与中国移动宁夏公司签订了《互联网数据中心业务协议》，协议期限为5年，预计总支出为7.96亿元。中国移动宁夏公司将提供27MW规模的主机托管、网络接入及定制化IDC等服务。  2. 房地产：据2026年半年报，公司以城市发展配套运营商为定位，构建“家居商贸+城市发展”双核心业务布局，城市发展领域从开发城市精品住宅项目到聚焦粤港澳大湾区高端精品住宅，同时积极打造自贸区综合体等高端商务项目" style="cursor:help;"><b>香江控股</b></div></td><td><div><b>中石科技</b></div><br><div title="海峡两岸<br>送转填权 | 液冷+核电；1. 液冷：据2025年年报，公司目前在数据中心液冷系统领域已形成三大重点在研产品矩阵，新产品主要是为满足数据中心全年不间断运行、高散热密度、严苛的节水与环保的要求进行了系统性的开发，能够灵活适配不同气候区域与客户需求，围绕数据中心对降低PUE的要求，提供高效、可靠、绿色的冷却解决方案。  2. 核电：据2026年5月13日公告，公司2025年期末核电领域在手订单1.89亿元，例如公司参与了徐圩核电站一期工程冷却塔项目。" style="cursor:help;"><b>海鸥股份</b></div></td><td><div><b>海川智能</b></div><br><div title="呼吸机<br>CPO/MPO | 光模块+中报增长；1. 光模块：据2026年半年报，公司产线测试仪器聚焦光通信测试核心赛道，依托全资子公司伽蓝特核心技术积累，面向高速光模块、硅光芯片、共封装光学（CPO）等新一代光通信场景，提供从研发验证到量产测试的完整解决方案，核心产品覆盖100G至1.6T全速率测试需求，核心技术自主可控，是国内少数具备高端光通信产线测试设备规模化交付能力的厂商，产品已进入全球头部光通信厂商供应链  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：7518.54万元，同比上年增长：72.94%。" style="cursor:help;"><b>华盛昌</b></div></td><td><div><b>光智科技</b></div><br><div><b>九州一轨</b></div></td><td><div title="PTFE<br>覆铜板 | PTFE+覆铜板；1. PTFE：据2025年年报，公司凭借较强的技术开发能力，在掌握PTFE、PEEK、改性PA等多种工程塑料性能和加工工艺的基础上，通过不断摸索，开发出PTFE耐磨系列、PTFE耐压系列、PEEK减磨系列、PEEK高温耐压系列、改性PA系列、高/低介电常数PTFE薄膜系列等，可以在某些特定方面达到单一工程塑料制品不具备的优良性能或具备更加优良的综合性能。PTFE耐磨系列在比磨损率、磨痕宽度、压缩模量和线膨胀系数等相关参数优异，公司部分密封件产品的连续工作时间从行业内的2,000小时提升到5,000小时以上  2. 覆铜板：据2025年年..." style="cursor:help;"><b>肯特股份</b></div><br><div><b>科翔股份</b></div><br><div title="PTFE<br>覆铜板 | PTFE+存储；1. PTFE：据2026年6月12日公告，联瑞新材关联方经营范围包括研发、生产和销售覆铜板、铜箔、电子级玻璃布、聚四氟乙烯系列树脂、环氧树脂等特种材料。  2. 存储：据2026年8月5日互动，公司在存储领域主要提供Lowα球形二氧化硅和Lowα球形氧化铝等产品，用于DRAM、NAND、HBM等存储芯片的封装材料，产品通过封装材料厂商间接供应给存储厂家。" style="cursor:help;"><b>联瑞新材</b></div><br><div><b>威尔高</b></div><br><div><b>华正新材</b></div></td><td><div><b>蓝盾光电</b></div><br><div title="碳汇林<br>CPO/MPO | 通信(光模块)；据2026年半年度报告，子公司光电子器件为数据中心、数据通信等光纤传输、接入系统提供高速光模块产品；据2026年6月6日公告，子公司恒宝通官网已展示800G光模块及硅光相关产品，该产品还未进入量产阶段。" style="cursor:help;"><b>青山纸业</b></div><br><div title="PCB铜箔<br>复合集流体 | 光纤概念+中报增长；据2026年半年报，浙江著名牛散章建平位列公司第三大股东，持股数2432万股  1. 光纤概念：据2026年半年报，公司光通信板块主要由富春江光电及其子公司从事经营，从事光通信产业链中光纤预制棒、光纤、光缆、光通信相关设备等产品的研发、生产、销售和服务，具备光通信“光棒—光纤—光缆”一体化产业链；公司光纤产品包括G.652、G.657系列单模光纤等，报告期内光纤处于满负荷生产状态，外贸订单占比超七成，AI发展带动数据中心成为最大新增需求，光纤量价齐升  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利..." style="cursor:help;"><b>杭电股份</b></div><br><div><b>太辰光</b></div><br><div><b>仕佳光子</b></div><br><div title="CPO/MPO<br>光模块 | 光模块+电源；1. 光模块：据2026年7月3日互动易，公司电晶体材料突破国外垄断，8英寸铌酸锂量产填补国内空白，是光通信CPO关键光学组件的重要基础材料之一。据2025年年报，薄膜铌酸锂（TFLN）作为新一代光子集成基础材料，正以其卓越的电光性能在光模块、光引擎及光子计算三大核心应用场景中驱动产业变革。  2. 电源：据2025年年报，面向数字经济和算力基础设施领域，公司产品深度切入数据中心及服务器全链路电源系统，覆盖一次电源、二次电源与三次电源模块，满足算力爆发增长下的电源升级需求。" style="cursor:help;"><b>天通股份</b></div><br><div><b>炬光科技</b></div><br><div title="光模块<br>量子科技 | 通信(光纤概念)；据2026年5月23日投资者关系活动记录表，公司空芯光纤拥有完全自主知识产权，已实现单根光纤连续传输距离突破91公里，最低衰减系数为0.04dB/km，达到全球领先水平。目前，公司已助力国内三大运营商开通首条商用线路，全球范围内参与13个试验网项目，开通商用线路超万公里。多芯光纤能显著提升传输容量，支持超高密度的光连接，可用于包括智算中心之间及内部的光互联，能大幅减轻光缆的体积和重量，降低网络运维压力。公司已具备批量制备多芯光纤的能力，并联合运营商开通了全国首条加载业务的多芯光纤数据中心线路。" style="cursor:help;"><b>长飞光纤</b></div></td><td><div title="石墨化<br>电源 | 算力(液冷)；据2026年半年报，公司液冷热管理业务以子公司云创智达为运营主体，云创智达已构建双擎液冷技术体系，自主掌握冷板式与浸没式液冷两项核心技术，相关产品及解决方案应用于智算中心、储能、新能源充电、5G通信等领域；公司数据中心液冷产品包括CPU冷板、GPU冷板、风液同源算力舱、浸没式Tank机柜、CDU、冷源设备、运维产品等，储能、充电桩等其他液冷产品包括浸没式Pack、充电桩冷机产品等。" style="cursor:help;"><b>康盛股份</b></div></td><td><div title="智能穿戴<br>无线耳机 | 消费电子+华为概念；8月25日，华为董事长余承东发文官宣，全新三折叠即将登场。据闽南网援引公开信息，苹果预计9月9日举行秋季特别活动，打破近20年“全系齐发”惯例  消费电子+华为概念：据2025年3月6日互动易，投资者询问公司是否与华为公司合作、是否提供华为新机配件，捷荣技术回复称，公司主营业务为精密结构件、精密模具及高外观需求的硬件组件的设计、研发、制造和销售，主要为手机、消费电子、智能家居、无人机等3C行业终端品牌及ODM厂商等客户提供配套，客户受众广泛，具体客户及产品合作涉及商业保密条款" style="cursor:help;"><b>捷荣技术</b></div><br><div><b>共达电声</b></div></td><td><div><b>哈森股份</b></div></td><td></td><td></td><td><div title="数据安全<br>网络安全 | 金融科技+数字货币；1. 金融科技：据2026年半年报，公司智能硬件业务持续深耕政务服务、金融科技等核心赛道，围绕自助服务终端、柜式/便携式即时制卡设备、AI多模态交互终端等产品矩阵，持续推进信创适配与AI垂类模型技术融合，落地“硬件+大模型+云服务”综合解决方案模式，巩固在社银融合、政务便民服务领域的项目优势。  2. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td></td><td></td><td><div><b>长盈通</b></div></td><td><div title="3D打印<br>海峡两岸 | 实控人变更；据2026年8月25日晚公告，海鸥住工控股股东中馀投资与博泰车联网科技（上海）股份有限公司签署协议，拟转让公司1.29亿股股份（占总股本20%）。完成后，博泰车联将成为公司控股股东，应臻恺先生将成为实际控制人。同日，中馀投资另向福清曜鸿转让3236.74万股股份（占总股本5.01%）。" style="cursor:help;"><b>海鸥住工</b></div></td><td><div title="黄金冶炼加工<br>自行车 | 黄金；8月19日美国财政部宣布，将大幅扩大政府债务回购规模，这一消息推动美债收益率大幅下跌，贵金属大涨  黄金：据2026年半年报，珠宝金银业务主要是公司对接下游黄金珠宝品牌企业和经销商，根据其市场和客户的产品需求，进行黄金、白银、钻石采购，然后设计、加工或委托珠宝金银加工厂进行加工，加工后的产成品经检验合格制作产品证书，并交付给下游珠宝品牌企业和经销商；公司上游原材料采购以黄金、白银、钻石为主，其中黄金主要从上海黄金交易所采购。" style="cursor:help;"><b>深中华A</b></div></td><td><div><b>高争民爆</b></div></td><td></td><td><div><b>键凯科技</b></div></td><td><div title="AI应用<br>人工智能 | CRO+实控人变更；1. CRO：据2026年7月8日公告，公司是以小分子化药研发为主的CRO企业，与同类企业相比，无创新药药学研发，存在业务结构差异。需获得临床批件的创新药研究开发项目，自研发开始至取得临床批件完成临床试验I期前作为研究阶段，取得临床批件进入临床II期试验至取得生产批件期间作为开发阶段，资本化时点与同行业基本一致  2. 实控人变更：据2026年6月10日公告，公司控股股东由米在齐先生、米恩华先生、杨小玲女士变更为金华聚新，实际控制人变更为金华市人民政府国有资产监督管理委员会。" style="cursor:help;"><b>百花医药</b></div><br><div title="上海市<br>股权转让 | 医药；据2025年年度股东会会议资料，公司持续聚焦抗肿瘤类药物等八大领域，核心产品为抗肿瘤类药物斑蝥酸钠系列产品，公司拥有的斑蝥酸钠原料药和注射剂为全国独家产品，市场占有率位居行业前列。" style="cursor:help;"><b>神奇制药</b></div><br><div><b>近岸蛋白</b></div><br><div title="ST摘帽<br>超跌 | 医药；据2026年半年报，公司主要从事医药制造业务，主要产品为医药中间体、原料药和制剂产品。医药中间体包括盐酸普鲁卡因、头孢西丁酸中间体、氯霉素中间体等，其中氯霉素中间体、盐酸普鲁卡因中间体等产品均占有领先的市场地位。" style="cursor:help;"><b>冀衡医药</b></div><br><div><b>汉森制药</b></div><br><div><b>万邦医药</b></div><br><div><b>开开实业</b></div><br><div><b>康希诺</b></div><br><div><b>百普赛斯</b></div></td><td></td></tr><tr><td class="row-title">B级</td><td><div title="算力租赁<br>算力 | 证券+股权转让；1. 证券：据2026半年报，公司主要经营活动为证券公司业务，截至2026年6月30日，持有控股子公司中山证券67.78%股权、参股公司东莞证券20.00%股份，主要依托中山证券和东莞证券开展证券业务，业务范围涵盖经纪、投资咨询、财务顾问、承销与保荐、证券自营、资产管理、基金代销、期货IB、直接投资、融资融券等领域。  2. 股权转让：据2026年8月21日晚公告，锦龙股份拟转让所持东莞证券20%股份（30,000万股），预计构成重大资产重组，交易对方尚未确定，交易价款以现金支付。" style="cursor:help;"><b>锦龙股份</b></div><br><div><b>五洋自控</b></div><br><div><b>武汉天源</b></div><br><div><b>中富通</b></div></td><td><div><b>金房能源</b></div><br><div title="算力<br>数据中心 | 算力(液冷)；据2026年半年报，公司产品包括高效新型壳管式换热器、同轴套管式换热器、板式换热器、降膜式换热器、蒸发式冷凝器、液冷散热器和分配器等，作为热泵、空调的核心零部件，广泛应用于采暖热水、家用商用空调、轨道交通、数据中心、工农业应用等领域。其中液冷散热器为直冷式液冷散热器，采用高换热系数的铝基材料，综合采用换热面强化、直冷、扁平流道、紊流等技术，减少热阻。" style="cursor:help;"><b>英特科技</b></div><br><div><b>金富科技</b></div><br><div><b>博杰股份</b></div></td><td><div><b>豪尔赛</b></div><br><div title="光芯片<br>芯片 | 光芯片+并购重组；据2026年5月11日晚公告，公司拟筹划通过现金方式收购控股股东北京市基础设施投资有限公司旗下所持有的西安奇芯光电科技有限公司股权。据2023年9月12日奇芯光电官微，公司的产品聚焦于“光通信、光传感、光计算”领域，从材料开发延伸到高性能光子集成芯片设计、晶圆制造、光器件、光模块、子系统、自动化封测设备和数字化工厂，具有硅光领域的IDM全产业链能力，产品包括光开关芯片和模块、光子集成芯片等。" style="cursor:help;"><b>京投发展</b></div><br><div><b>力芯微</b></div><br><div><b>经纬辉开</b></div><br><div><b>芯朋微</b></div><br><div title="摩尔线程概念<br>第三代半导体 | 模拟芯片+中报增长；1. 模拟芯片：据2026年半年报，晶丰明源是国内领先的电源管理芯片设计企业之一，业务分为电源管理芯片和控制驱动芯片两大类，包括LED照明驱动芯片、AC/DC电源芯片、高性能计算电源芯片、电机控制驱动芯片与充电及其他电源管理芯片五大产品线，主要产品均属于模拟芯片行业中电源管理芯片范畴  2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：8654.71万元，同比上年增长：449.09%。" style="cursor:help;"><b>晶丰明源</b></div><br><div><b>金 螳 螂</b></div><br><div title="CPO/MPO<br>光模块 | 光芯片+食品饮料；1. 光芯片：据2026年6月18日异动公告，公司全资子公司福建金字半导体有限公司于2025年10月投资的中晟微电子（杭州）有限公司持股比例为9.0909%。据2025年12月1日互动易，中晟微电子（杭州）有限公司专注于400G/800G/1.6T及以上高速光模块核心电芯片的研发设计，涵盖TIA、Driver等高速电芯片  2. 食品饮料：据2026年半年报，公司主营中式火腿、欧式发酵火腿等火腿产品，香肠、酱肉、腊肉、咸肉、烤肠、XO酱等特色肉制品，其中火腿是公司基础业务，市场占有率和品牌知名度均为行业领先；主要产品包括金字火腿（整..." style="cursor:help;"><b>金字火腿</b></div><br><div><b>昂瑞微-UW</b></div><br><div><b>黄河旋风</b></div></td><td><div><b>耐科装备</b></div><br><div><b>中英科技</b></div><br><div><b>优迅股份</b></div><br><div><b>欧莱新材</b></div><br><div><b>华民股份</b></div><br><div><b>和林微纳</b></div><br><div><b>源杰科技</b></div><br><div><b>英诺激光</b></div><br><div><b>有研硅</b></div><br><div title="OCS交换机<br>滤波器 | 芯片+中报增长；1. 芯片：据2026年半年报，公司服务客户包括硅光子、激光雷达、运动捕捉、高频通信、ICT等厂商；公司持续研发硅光子、微振镜、微透镜等各型MEMS芯片的生产制造工艺；截至报告期末，赛莱克斯北京MEMS量产线正在进行小批量试产MEMS-OCS等MEMS器件，对于硅光子等MEMS芯片、器件及模块，正积极从工艺开发向验证、试产、量产阶段推进。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：27.02亿元，同比上年增长：415612.12%。" style="cursor:help;"><b>赛微电子</b></div><br><div><b>兆日科技</b></div><br><div><b>岱勒新材</b></div><br><div><b>微导纳米</b></div></td><td><div><b>宝鼎科技</b></div><br><div title="CPO/MPO<br>光模块 | 通信(PCB设备)；据2025年年报，公司定制开发了层压机生产线，主要用于PCB、CCL生产工艺，公司的CCL层压机主要由热压机、冷压机、装载机、卸载机、移载车、加热系统、抽真空系统等组成，通过电气控制系统实现自动化、智能化、高效节能的目标。公司同时研制了高温PCB多层真空热压机及冷压机机组，用于高端电路板的压制。" style="cursor:help;"><b>合锻智能</b></div><br><div title="电子树脂<br>聚丙烯 | 通信(电子树脂)；据2026年半年报，公司研发生产的高速电子树脂（双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等）竞争优势明显；公司生产的电子级树脂材料具备高玻璃化转变温度、低介电常数、低介质损耗、低膨胀系数等特性，是制作高性能覆铜板的三大核心主材之一，广泛应用于新一代服务器、汽车电子、通信网络等高端领域，双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等核心产品已通过国内外一线覆铜板厂商，配套应用于英伟达、华为、苹果、英特尔等主流服务器体系" style="cursor:help;"><b>东材科技</b></div><br><div><b>金禄电子</b></div><br><div title="电子树脂<br>覆铜板 | 覆铜板+电子树脂；1. 覆铜板：据2026年半年报，公司主营产品为多层板用环氧玻璃布覆铜板、多层板用环氧玻璃布半固化片；覆铜板是印刷电路板的主要材料，可广泛应用于消费电子、网络通讯设备、智能家居电子设备、汽车电子系统、工业控制、服务器、基站乃至航空航天等领域。  2. 电子树脂：据2026年半年报，公司主要从事电子级环氧树脂、覆铜板两大类产品的生产和销售，环氧树脂产品主要应用于电子级和特种用途，属于精细型，其他竞争对手大多应用于涂料级，属于泛用型；环氧树脂被用作覆铜板（CCL）的基材，为环氧树脂在电子工业耗用量最大的应用领域，半导体和集成电路的封装中也大量..." style="cursor:help;"><b>宏昌电子</b></div><br><div><b>凌玮科技</b></div><br><div title="玻纤<br>电子布 | 覆铜板+电子布；1. 覆铜板：据2026年7月23日投资者关系活动记录表，公司目前覆铜板年产能约为6,000万张。2026年，公司在建项目包括宁国金安扩产项目和杭州2国纪技改项目，两个项目预计均将于2026年下半年投产，宁国金安项目完工后将新增1600万张/年的产能，杭州国纪项目完工后将新增1200万张/年产能。2027年，募投项目“年产4,000万平方米高等级覆铜板项目”（约3,000万张增量）预计进入试生产阶段。  2. 电子布：据2026年5月12日投资者关系活动记录表，目前，公司的覆铜板和电子玻纤布是满产满销。公司电子玻纤布的自给率在35%以上。公司目..." style="cursor:help;"><b>金安国纪</b></div><br><div title="电磁屏蔽<br>PTFE | PTFE+机器人概念；1. PTFE：据2026年8月19日投资者关系活动记录表，公司中标海洋石油工程股份有限公司PTFE滑道块项目，配套国内能源行业高端应用场景；单向拉伸PTFE薄膜通过车载功率芯片封装客户的测试，开始批量化用于封装制程离型保护膜。  2. 机器人概念：据2026年半年报，公司电机定子包胶材料实现在人形机器人和工业伺服机器人等多个行业客户的导入，可降低定子包胶厚度至0.1毫米、降低绝缘层重量30%-50%，相关产品已得到机器人产业链客户认可；机器人结构件材料得到扫（拖）地机器人和除草机器人客户认可；耐磨级PEEK经多次技术迭代实现批量化..." style="cursor:help;"><b>沃特股份</b></div><br><div><b>迅捷兴</b></div><br><div title="PCB<br>毫米波雷达 | 通信(PCB)；据2026年半年报，公司主要从事刚性印制电路板、挠性印制电路板的研发、生产、销售以及印制电路板的表面贴装业务（SMT），产品主要应用于汽车电子、高频通讯等领域。公司成立于2000年，深耕PCB行业二十余年，专注于印制电路板的研发与生产，并为部分客户提供SMT业务，是国家高新技术企业、国家级专精特新&quot;小巨人&quot;企业，连续多年入选中国电子电路行业协会（CPCA）评选的PCB百强企业。" style="cursor:help;"><b>协和电子</b></div><br><div><b>一博科技</b></div><br><div><b>奥士康</b></div><br><div><b>博敏电子</b></div></td><td><div title="光纤概念<br>通信 | 通信(光纤概念)；据2026年8月24日互动易，公司参股公司江苏法尔胜光电通信科技有限公司主要产品为通信用光纤预制棒、光纤及光缆。据2026年4月23日公告，公司业务不涉及“光纤”、“特种光纤”；江苏法尔胜光通信科技有限公司、江苏法尔胜光电科技有限公司均为公司控股股东下属子公司，与上市公司之间不存在股权关系，亦不存在业务往来。" style="cursor:help;"><b>法尔胜</b></div><br><div><b>东田微</b></div><br><div><b>通鼎互联</b></div><br><div><b>旭光电子</b></div><br><div><b>天洋新材</b></div><br><div><b>云南锗业</b></div><br><div><b>联特科技</b></div><br><div><b>唯科科技</b></div><br><div title="光模块<br>光纤概念 | 光纤概念+实控人变更；1. 光纤概念：据2026年半年报，公司主要从事光纤光缆的研发与制造，光纤光缆及相关业务主要包括研发与生产电力光缆相关的ADSS、OPGW配套光缆、预制光缆，短距离通信用气吹微缆，用于通信与状态监测的电缆光纤单元，以及塑料光纤及光缆、跳线及相关配套器件与设备等；公司光纤光缆及相关业务主要是为国家电网、南方电网等公司定制化生产电力光缆产品，其次是向装饰照明、工业控制设备、电力设备、消费电子等领域提供塑料光纤及光缆产品。  2. 实控人变更：6月1日早间公告，公司拟终止2025年度向特定对象发行股票事项，向深交所申请撤回相关申请文件并签署..." style="cursor:help;"><b>汇源通信</b></div><br><div><b>鼎阳科技</b></div><br><div><b>光库科技</b></div><br><div title="金属铋<br>TOPCon | 存储+金属铟；1. 存储：据2026年半年报，先导基电部分前驱体材料（如四氯化铪、二氯二氧化钼等）可用于存储芯片中高介电常数介质薄膜及功能电极层的制备，是存储电容器等核心器件新一代材料体系的组成部分；凯世通研发的国产先进制程低能大束流离子注入机Hyperion，已向国内头部12英寸逻辑与存储客户陆续交付，验证进展良好  2. 金属铟：据2026年半年报，控股股东先导科技集团自有镓、锗、铟等稀散金属（产量全球领先），能够提供电子材料（如掺杂材料、前驱体、电子特气）以及工艺测试等多方面支持，为公司零部件产品研发及国产化验证提供保障。" style="cursor:help;"><b>先导基电</b></div><br><div><b>长进光子</b></div><br><div title="网络安全<br>CPO/MPO | 通信(交换机)；据2026年半年报，2026年上半年东数西算八大算力枢纽全面落地，国内云厂商资本开支持续加码，控股子公司锐捷网络面向互联网客户的数据中心交换机业务大幅增长。据2026年6月15日互动易，2025年度公司在中国以太网交换机市场占有率排名第三，数据中心交换机市场占有率排名第三。" style="cursor:help;"><b>星网锐捷</b></div><br><div><b>泰晶科技</b></div><br><div><b>罗博特科</b></div><br><div><b>秋田微</b></div><br><div><b>剑桥科技</b></div><br><div title="信创<br>光纤概念 | 光纤概念+中报增长；1. 光纤概念：据2026年半年度报告，长飞光纤光缆股份有限公司为上市公司参股公司，主要从事预制棒、光缆、光纤及相关产品的研究、开发；公司持有长飞光纤光缆股份有限公司14.30%股权，系该公司第二大股东，有权在董事会委派董事并参与对其财务和经营政策的决策，能够对其施加重大影响。  2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：4.46亿元，同比上年增长：8833.11%。" style="cursor:help;"><b>长江通信</b></div><br><div><b>智立方</b></div><br><div><b>联讯仪器</b></div></td><td><div><b>长芯博创</b></div><br><div title="钽电容<br>靶材 | 有色金属+靶材；据2026年8月25日投资者关系活动记录表，在半导体领域，受AI和算力芯片爆发式增长影响，先进制程芯片需求激增，显著拉动半导体用钽靶材、高纯钽锭的市场需求，随着公司近年持续的科研攻关，公司生产的高纯钽粉、高纯钽锭、12英寸钽靶坯已实现全流程技术突破和产业贯通。" style="cursor:help;"><b>东方钽业</b></div><br><div><b>鼎通科技</b></div><br><div><b>致尚科技</b></div></td><td><div><b>天孚通信</b></div><br><div><b>杰普特</b></div><br><div title="折叠屏<br>刀片电池 | 折叠屏+液冷；苹果将于9月9日发布首款折叠式手机。 8月26日晚公告，公司同意向57名激励对象授予预留股票期权32.40万份（行权价19.64元/股）及限制性股票21.60万股（授予价14.73元/股），预留授予条件已成就。  1. 折叠屏：据2025年年报，在消费电子领域，依托在高强高亮铝合金材料研发与制造工艺上的突破性成果，公司成功适配旗舰手机折叠屏中框、转轴等核心部件的严苛技术标准，并与国内外顶尖科技企业及精密加工巨头建立了深度战略合作关系，产品与服务获得客户广泛认可。  2. 液冷：据2025年年报，公司将围绕数据中心液冷系统、智算机柜储能箱..." style="cursor:help;"><b>和胜股份</b></div><br><div><b>劲拓股份</b></div><br><div><b>捷邦科技</b></div><br><div><b>博硕科技</b></div></td><td><div><b>福赛科技</b></div><br><div><b>瑞凌股份</b></div><br><div title="奇瑞产业链<br>海峡两岸 | 算力(液冷)；据2026年8月26日投资者关系活动记录表，子公司航逸科技聚焦服务器液冷、风光储能、氢能、超充、工业装备、低空经济、消费电子、AI数据中心备用电源液冷、人形机器人、高端医疗精密温控液冷等领域的非车用热管理产品研发、生产与销售，液冷泵产品覆盖6W至80kW功率范围，分为μ平台（200W以下）、S平台（200W-2kW）、M平台（2kW-10kW）和L平台（10kW以上）" style="cursor:help;"><b>飞龙股份</b></div><br><div><b>联域股份</b></div><br><div><b>瑞松科技</b></div><br><div><b>科森科技</b></div><br><div><b>万讯自控</b></div><br><div><b>联合精密</b></div><br><div title="PEEK<br>激光雷达 | 液冷+机器人概念；1. 液冷：据2026年8月21日公告，热管理模块是以液冷水泵、散热装置和温控阀等系列产品的模块化集成，其核心驱动组件是液冷用电子水泵，作为热交换分配单元（CDU）的主要部件，主要用于数据中心服务器、储能等领域的热管理；根据CDU应用场景，公司已开发了覆盖2.5kW～22kW功率段液冷水泵，并正在开发更高功率段的液冷水泵，本项目液冷热管理模块主要合作客户为台达、工业富联、英维克  2. 机器人概念：据2026年8月21日公告，目前，公司智能执行单元及核心零部件已经获得七腾机器人有限公司、蓝思智能机器人（长沙）有限公司、宇树科技等客户初步..." style="cursor:help;"><b>美湖股份</b></div><br><div><b>思林杰</b></div><br><div><b>康平科技</b></div><br><div><b>沃尔德</b></div><br><div><b>金博股份</b></div></td><td><div><b>和达科技</b></div><br><div><b>博济医药</b></div></td><td><div><b>中捷精工</b></div></td><td></td><td><div><b>风范股份</b></div></td><td><div title="工业气体<br>氢能源 | 工业气体+中报增长；据百川盈孚数据，8月27日合肥宝新氩气价格持续走高，达约2650元/吨，一个月累计涨幅近96%  1. 工业气体：据2026年半年报，唐山中邦工业气体有限公司系郴电国际子公司，公司持股50.50%，所属行业为化学原料和化学制品制造业（工业气体）。据2022年2月9日互动易，公司目前的气体业务主要是利用空分设备从空气中分离出氧气、氮气、氩气等气体销售  2. 中报增长：8月20日晚公告，2026年1-6月归属上市公司股东的净利润：5195.94万元，同比上年增长：100.49%。" style="cursor:help;"><b>郴电国际</b></div><br><div><b>骄成超声</b></div></td><td><div><b>汇成真空</b></div><br><div><b>元利科技</b></div></td><td><div><b>迈为股份</b></div><br><div><b>江河集团</b></div></td><td><div><b>顶固集创</b></div><br><div><b>杭州园林</b></div></td><td><div title="大飞机<br>ST摘帽 | 股权转让+军工；1. 股权转让：据2026年8月26日晚公告，立航科技控股股东、实际控制人刘随阳拟通过协议转让方式转让其持有的不超过1233.45万股（占公司总股本15.91%），原因为个人资金需求、引入战略投资者、优化公司股权结构。本次转让不会导致公司控股股东及实际控制人发生变化。  2. 军工：据2026年5月26日投资者关系活动记录表，公司主要产品为挂弹车、发动机安装车、挂架、吊舱、大型数字化对接系统及起落架组件等，产品广泛配套于我空海军现役及新一代战斗机、轰炸机及运输机。作为我国多型号地面保障设备制造商，公司参与了新中国成立70周年国庆阅兵等重大军..." style="cursor:help;"><b>立航科技</b></div><br><div><b>申菱环境</b></div><br><div><b>通用电梯</b></div></td><td><div title="存储<br>芯片 | 黄金+煤炭；1. 黄金：据2026年8月26日公告，凯瑞德拟以自有资金1.15亿元对敖汉旗龙武矿业有限责任公司进行增资及受让股权，投资后合计持有标的公司51%股东表决权，标的公司成为其控股子公司。龙武矿业主营金矿采选、铁矿选矿，拥有1.9009平方公里金矿采矿许可证（生产规模15万吨/年），目前处于停产恢复阶段。  2. 煤炭：据2026年半年报，自营业务中，公司向焦煤厂、煤炭经销商等采购焦炭、焦沫以及煤炭制品存放仓库后，根据市场价格行情通过商业谈判销售以赚取价差；代理业务中，公司向洗煤厂、煤炭经销商采购客户需求的焦炭、焦末等煤种，对外销售以赚取贸易固定价差。" style="cursor:help;"><b>凯瑞德</b></div><br><div title="金属钨<br>中报增长 | 有色金属(金属钨)；据2026年7月31日晚公告，江钨装备拟向不超过35名特定对象发行股票，募资总额不超过18.98亿元，用于收购江硬公司、华茂公司、九冶公司各100%股权。江硬公司主营高性能硬质合金及相关产品；华茂公司主营钨材料，产品涵盖氧化钨、偏钨酸铵、钨粉、碳化钨粉等；九冶公司主营钽铌及其制品，形成钽铌氧化物、碳化物及合金制品等系列。本次交易旨在整合钨及钽铌产业链资源，拓宽产品品类，提升核心竞争力。" style="cursor:help;"><b>江钨装备</b></div><br><div><b>招金黄金</b></div><br><div><b>盛达资源</b></div><br><div><b>凯旺科技</b></div><br><div><b>湖南白银</b></div><br><div><b>晓程科技</b></div></td><td><div title="化工<br>中报增长 | 农业(农药)；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。  农药：据2025年年报摘要，公司所属行业为化学原料和化学制品制造业中的化学农药制造，业务范围包括化学农药制造和肥料制造；公司主要从事杀菌剂、杀虫剂为主的农药制剂、原药、中间体的研发、生产和销售。公司杀菌剂以自主创新化合物噻唑锌及其制剂产品（碧氏系列）为核心，主要作用于水稻和柑橘、桃李、瓜类、叶菜、茄果、马铃薯等大田与经济作物的病害防治" style="cursor:help;"><b>新农股份</b></div><br><div title="消费电子<br>ST摘帽 | 实控人变更+ST摘帽；1. 实控人变更：2026年8月15日公告，控股股东蔡瑞美与上海誉升签署补充协议。因2025年度利润分配实施完毕，转让价格及要约价格均由27.62元/股调整为27.54元/股；股份转让总价款由10.82亿元调整为10.79亿元。本次交易完成后，上海誉升将成为上市公司第一大股东，上市公司的控股股东将由涂木林、蔡瑞美变更为上海誉升，实际控制人由涂木林、蔡瑞美变更为袁源。  2. ST摘帽：公司股票于2026年7月1日起撤销退市风险警示，证券简称由“*ST艾艾”变更为“艾艾精工”，股票日涨跌幅限制由5%变为10%。" style="cursor:help;"><b>艾艾精工</b></div><br><div><b>联合化学</b></div><br><div><b>先锋新材</b></div></td><td><div><b>春晖智控</b></div></td><td><div><b>义翘神州</b></div><br><div><b>中 关 村</b></div></td><td><div><b>腾景科技</b></div><br><div><b>欣天科技</b></div><br><div title="DeepSeek<br>数字经济 | 中药+中报增长；1. 中药：据2026年半年报，公司（含子公司）主要经营活动为中西药、中药饮片的生产及销售以及中药材种植购销；公司系中药创新品牌企业，建有湖南省中药衍生品工程技术研究中心等创新平台；截至报告期末集团在研项目117个，其中中药30个，活血消异颗粒正式进入Ⅱ期临床的伦理和物资准备工作，千金宫粘方、千金养巢方开展药学研究，经典名方桃红四物汤颗粒已完成注册申报。  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：1.81亿元，同比上年增长：41.59%。" style="cursor:help;"><b>千金药业</b></div><br><div><b>西点药业</b></div><br><div><b>哈药股份</b></div><br><div><b>誉衡药业</b></div><br><div><b>五洲医疗</b></div><br><div><b>海泰新光</b></div><br><div><b>澳洋健康</b></div></td><td><div><b>一鸣食品</b><br><span class="ml-tag-other">(食品)</span></div><br><div title="棉花<br>风电运营商 | 棉花+中报增长；1. 棉花：据2026年半年度报告，公司皮棉业务分为自产皮棉、合作经营皮棉（贸易）及一般贸易皮棉，公司所属轧花厂通常于每年9月上旬根据公司年初下达籽棉市场采购计划，以市场价格向棉花种植户或合作社收购籽棉，经检验过磅后进入轧花厂内加工。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：1.25亿元，同比上年增长：1819.68%。" style="cursor:help;"><b>新赛股份</b><br><span class="ml-tag-other">(农业)</span></div></td></tr></table></div>
+    <h2 class="section-title">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="8">AI算力</th><th colspan="1">机器人</th><th colspan="3">AI应用</th><th colspan="4">新能源电网</th><th colspan="2">军工航天</th><th colspan="3">周期资源</th><th colspan="2">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">元件</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">智能驾驶</th><th class="sub-th">金融科技</th><th class="sub-th">电网</th><th class="sub-th">电力</th><th class="sub-th">储能</th><th class="sub-th">光伏</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">油气</th><th class="sub-th">创新药</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td><div title="云计算<br>粤港澳 | 算力+房地产；1. 算力：据2026年7月16日公告，香江控股全资子公司香江云瀚与中国移动宁夏公司签订了《互联网数据中心业务协议》，协议期限为5年，预计总支出为7.96亿元。中国移动宁夏公司将提供27MW规模的主机托管、网络接入及定制化IDC等服务。
+ 
+ 2. 房地产：据2026年半年报，公司以城市发展配套运营商为定位，构建“家居商贸+城市发展”双核心业务布局，城市发展领域从开发城市精品住宅项目到聚焦粤港澳大湾区高端精品住宅，同时积极打造自贸区综合体等高端商务项目" style="cursor:help;"><b>香江控股</b></div></td><td><div><b>中石科技</b></div><br><div title="海峡两岸<br>送转填权 | 液冷+核电；1. 液冷：据2025年年报，公司目前在数据中心液冷系统领域已形成三大重点在研产品矩阵，新产品主要是为满足数据中心全年不间断运行、高散热密度、严苛的节水与环保的要求进行了系统性的开发，能够灵活适配不同气候区域与客户需求，围绕数据中心对降低PUE的要求，提供高效、可靠、绿色的冷却解决方案。
+ 
+ 2. 核电：据2026年5月13日公告，公司2025年期末核电领域在手订单1.89亿元，例如公司参与了徐圩核电站一期工程冷却塔项目。" style="cursor:help;"><b>海鸥股份</b></div></td><td><div><b>海川智能</b></div><br><div title="呼吸机<br>CPO/MPO | 光模块+中报增长；1. 光模块：据2026年半年报，公司产线测试仪器聚焦光通信测试核心赛道，依托全资子公司伽蓝特核心技术积累，面向高速光模块、硅光芯片、共封装光学（CPO）等新一代光通信场景，提供从研发验证到量产测试的完整解决方案，核心产品覆盖100G至1.6T全速率测试需求，核心技术自主可控，是国内少数具备高端光通信产线测试设备规模化交付能力的厂商，产品已进入全球头部光通信厂商供应链
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：7518.54万元，同比上年增长：72.94%。" style="cursor:help;"><b>华盛昌</b></div></td><td><div><b>光智科技</b></div><br><div><b>九州一轨</b></div></td><td><div title="PTFE<br>覆铜板 | PTFE+覆铜板；1. PTFE：据2025年年报，公司凭借较强的技术开发能力，在掌握PTFE、PEEK、改性PA等多种工程塑料性能和加工工艺的基础上，通过不断摸索，开发出PTFE耐磨系列、PTFE耐压系列、PEEK减磨系列、PEEK高温耐压系列、改性PA系列、高/低介电常数PTFE薄膜系列等，可以在某些特定方面达到单一工程塑料制品不具备的优良性能或具备更加优良的综合性能。PTFE耐磨系列在比磨损率、磨痕宽度、压缩模量和线膨胀系数等相关参数优异，公司部分密封件产品的连续工作时间从行业内的2,000小时提升到5,000小时以上
+ 
+ 2. 覆铜板：据2025年年..." style="cursor:help;"><b>肯特股份</b></div><br><div><b>科翔股份</b></div><br><div title="PTFE<br>覆铜板 | PTFE+存储；1. PTFE：据2026年6月12日公告，联瑞新材关联方经营范围包括研发、生产和销售覆铜板、铜箔、电子级玻璃布、聚四氟乙烯系列树脂、环氧树脂等特种材料。
+ 
+ 2. 存储：据2026年8月5日互动，公司在存储领域主要提供Lowα球形二氧化硅和Lowα球形氧化铝等产品，用于DRAM、NAND、HBM等存储芯片的封装材料，产品通过封装材料厂商间接供应给存储厂家。" style="cursor:help;"><b>联瑞新材</b></div><br><div><b>威尔高</b></div><br><div><b>华正新材</b></div></td><td><div><b>蓝盾光电</b></div><br><div title="碳汇林<br>CPO/MPO | 通信(光模块)；据2026年半年度报告，子公司光电子器件为数据中心、数据通信等光纤传输、接入系统提供高速光模块产品；据2026年6月6日公告，子公司恒宝通官网已展示800G光模块及硅光相关产品，该产品还未进入量产阶段。" style="cursor:help;"><b>青山纸业</b></div><br><div title="PCB铜箔<br>复合集流体 | 光纤概念+中报增长；据2026年半年报，浙江著名牛散章建平位列公司第三大股东，持股数2432万股
+ 
+ 1. 光纤概念：据2026年半年报，公司光通信板块主要由富春江光电及其子公司从事经营，从事光通信产业链中光纤预制棒、光纤、光缆、光通信相关设备等产品的研发、生产、销售和服务，具备光通信“光棒—光纤—光缆”一体化产业链；公司光纤产品包括G.652、G.657系列单模光纤等，报告期内光纤处于满负荷生产状态，外贸订单占比超七成，AI发展带动数据中心成为最大新增需求，光纤量价齐升
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利..." style="cursor:help;"><b>杭电股份</b></div><br><div><b>太辰光</b></div><br><div><b>仕佳光子</b></div><br><div title="CPO/MPO<br>光模块 | 光模块+电源；1. 光模块：据2026年7月3日互动易，公司电晶体材料突破国外垄断，8英寸铌酸锂量产填补国内空白，是光通信CPO关键光学组件的重要基础材料之一。据2025年年报，薄膜铌酸锂（TFLN）作为新一代光子集成基础材料，正以其卓越的电光性能在光模块、光引擎及光子计算三大核心应用场景中驱动产业变革。
+ 
+ 2. 电源：据2025年年报，面向数字经济和算力基础设施领域，公司产品深度切入数据中心及服务器全链路电源系统，覆盖一次电源、二次电源与三次电源模块，满足算力爆发增长下的电源升级需求。" style="cursor:help;"><b>天通股份</b></div><br><div><b>炬光科技</b></div><br><div title="光模块<br>量子科技 | 通信(光纤概念)；据2026年5月23日投资者关系活动记录表，公司空芯光纤拥有完全自主知识产权，已实现单根光纤连续传输距离突破91公里，最低衰减系数为0.04dB/km，达到全球领先水平。目前，公司已助力国内三大运营商开通首条商用线路，全球范围内参与13个试验网项目，开通商用线路超万公里。多芯光纤能显著提升传输容量，支持超高密度的光连接，可用于包括智算中心之间及内部的光互联，能大幅减轻光缆的体积和重量，降低网络运维压力。公司已具备批量制备多芯光纤的能力，并联合运营商开通了全国首条加载业务的多芯光纤数据中心线路。" style="cursor:help;"><b>长飞光纤</b></div></td><td><div title="石墨化<br>电源 | 算力(液冷)；据2026年半年报，公司液冷热管理业务以子公司云创智达为运营主体，云创智达已构建双擎液冷技术体系，自主掌握冷板式与浸没式液冷两项核心技术，相关产品及解决方案应用于智算中心、储能、新能源充电、5G通信等领域；公司数据中心液冷产品包括CPU冷板、GPU冷板、风液同源算力舱、浸没式Tank机柜、CDU、冷源设备、运维产品等，储能、充电桩等其他液冷产品包括浸没式Pack、充电桩冷机产品等。" style="cursor:help;"><b>康盛股份</b></div></td><td><div title="智能穿戴<br>无线耳机 | 消费电子+华为概念；8月25日，华为董事长余承东发文官宣，全新三折叠即将登场。据闽南网援引公开信息，苹果预计9月9日举行秋季特别活动，打破近20年“全系齐发”惯例
+ 
+ 消费电子+华为概念：据2025年3月6日互动易，投资者询问公司是否与华为公司合作、是否提供华为新机配件，捷荣技术回复称，公司主营业务为精密结构件、精密模具及高外观需求的硬件组件的设计、研发、制造和销售，主要为手机、消费电子、智能家居、无人机等3C行业终端品牌及ODM厂商等客户提供配套，客户受众广泛，具体客户及产品合作涉及商业保密条款" style="cursor:help;"><b>捷荣技术</b></div><br><div><b>共达电声</b></div></td><td><div><b>哈森股份</b></div></td><td></td><td></td><td><div title="数据安全<br>网络安全 | 金融科技+数字货币；1. 金融科技：据2026年半年报，公司智能硬件业务持续深耕政务服务、金融科技等核心赛道，围绕自助服务终端、柜式/便携式即时制卡设备、AI多模态交互终端等产品矩阵，持续推进信创适配与AI垂类模型技术融合，落地“硬件+大模型+云服务”综合解决方案模式，巩固在社银融合、政务便民服务领域的项目优势。
+ 
+ 2. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td></td><td></td><td><div><b>长盈通</b></div></td><td><div title="3D打印<br>海峡两岸 | 实控人变更；据2026年8月25日晚公告，海鸥住工控股股东中馀投资与博泰车联网科技（上海）股份有限公司签署协议，拟转让公司1.29亿股股份（占总股本20%）。完成后，博泰车联将成为公司控股股东，应臻恺先生将成为实际控制人。同日，中馀投资另向福清曜鸿转让3236.74万股股份（占总股本5.01%）。" style="cursor:help;"><b>海鸥住工</b></div></td><td><div title="黄金冶炼加工<br>自行车 | 黄金；8月19日美国财政部宣布，将大幅扩大政府债务回购规模，这一消息推动美债收益率大幅下跌，贵金属大涨
+ 
+ 黄金：据2026年半年报，珠宝金银业务主要是公司对接下游黄金珠宝品牌企业和经销商，根据其市场和客户的产品需求，进行黄金、白银、钻石采购，然后设计、加工或委托珠宝金银加工厂进行加工，加工后的产成品经检验合格制作产品证书，并交付给下游珠宝品牌企业和经销商；公司上游原材料采购以黄金、白银、钻石为主，其中黄金主要从上海黄金交易所采购。" style="cursor:help;"><b>深中华A</b></div></td><td><div><b>高争民爆</b></div></td><td></td><td><div><b>键凯科技</b></div></td><td><div title="AI应用<br>人工智能 | CRO+实控人变更；1. CRO：据2026年7月8日公告，公司是以小分子化药研发为主的CRO企业，与同类企业相比，无创新药药学研发，存在业务结构差异。需获得临床批件的创新药研究开发项目，自研发开始至取得临床批件完成临床试验I期前作为研究阶段，取得临床批件进入临床II期试验至取得生产批件期间作为开发阶段，资本化时点与同行业基本一致
+ 
+ 2. 实控人变更：据2026年6月10日公告，公司控股股东由米在齐先生、米恩华先生、杨小玲女士变更为金华聚新，实际控制人变更为金华市人民政府国有资产监督管理委员会。" style="cursor:help;"><b>百花医药</b></div><br><div title="上海市<br>股权转让 | 医药；据2025年年度股东会会议资料，公司持续聚焦抗肿瘤类药物等八大领域，核心产品为抗肿瘤类药物斑蝥酸钠系列产品，公司拥有的斑蝥酸钠原料药和注射剂为全国独家产品，市场占有率位居行业前列。" style="cursor:help;"><b>神奇制药</b></div><br><div><b>近岸蛋白</b></div><br><div title="ST摘帽<br>超跌 | 医药；据2026年半年报，公司主要从事医药制造业务，主要产品为医药中间体、原料药和制剂产品。医药中间体包括盐酸普鲁卡因、头孢西丁酸中间体、氯霉素中间体等，其中氯霉素中间体、盐酸普鲁卡因中间体等产品均占有领先的市场地位。" style="cursor:help;"><b>冀衡医药</b></div><br><div><b>汉森制药</b></div><br><div><b>万邦医药</b></div><br><div><b>开开实业</b></div><br><div><b>康希诺</b></div><br><div><b>百普赛斯</b></div></td><td></td></tr><tr><td class="row-title">B级</td><td><div title="算力租赁<br>算力 | 证券+股权转让；1. 证券：据2026半年报，公司主要经营活动为证券公司业务，截至2026年6月30日，持有控股子公司中山证券67.78%股权、参股公司东莞证券20.00%股份，主要依托中山证券和东莞证券开展证券业务，业务范围涵盖经纪、投资咨询、财务顾问、承销与保荐、证券自营、资产管理、基金代销、期货IB、直接投资、融资融券等领域。
+ 
+ 2. 股权转让：据2026年8月21日晚公告，锦龙股份拟转让所持东莞证券20%股份（30,000万股），预计构成重大资产重组，交易对方尚未确定，交易价款以现金支付。" style="cursor:help;"><b>锦龙股份</b></div><br><div><b>五洋自控</b></div><br><div><b>武汉天源</b></div><br><div><b>中富通</b></div></td><td><div><b>金房能源</b></div><br><div title="算力<br>数据中心 | 算力(液冷)；据2026年半年报，公司产品包括高效新型壳管式换热器、同轴套管式换热器、板式换热器、降膜式换热器、蒸发式冷凝器、液冷散热器和分配器等，作为热泵、空调的核心零部件，广泛应用于采暖热水、家用商用空调、轨道交通、数据中心、工农业应用等领域。其中液冷散热器为直冷式液冷散热器，采用高换热系数的铝基材料，综合采用换热面强化、直冷、扁平流道、紊流等技术，减少热阻。" style="cursor:help;"><b>英特科技</b></div><br><div><b>金富科技</b></div><br><div><b>博杰股份</b></div></td><td><div><b>豪尔赛</b></div><br><div title="光芯片<br>芯片 | 光芯片+并购重组；据2026年5月11日晚公告，公司拟筹划通过现金方式收购控股股东北京市基础设施投资有限公司旗下所持有的西安奇芯光电科技有限公司股权。据2023年9月12日奇芯光电官微，公司的产品聚焦于“光通信、光传感、光计算”领域，从材料开发延伸到高性能光子集成芯片设计、晶圆制造、光器件、光模块、子系统、自动化封测设备和数字化工厂，具有硅光领域的IDM全产业链能力，产品包括光开关芯片和模块、光子集成芯片等。" style="cursor:help;"><b>京投发展</b></div><br><div><b>力芯微</b></div><br><div><b>经纬辉开</b></div><br><div><b>芯朋微</b></div><br><div title="摩尔线程概念<br>第三代半导体 | 模拟芯片+中报增长；1. 模拟芯片：据2026年半年报，晶丰明源是国内领先的电源管理芯片设计企业之一，业务分为电源管理芯片和控制驱动芯片两大类，包括LED照明驱动芯片、AC/DC电源芯片、高性能计算电源芯片、电机控制驱动芯片与充电及其他电源管理芯片五大产品线，主要产品均属于模拟芯片行业中电源管理芯片范畴
+ 
+ 2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：8654.71万元，同比上年增长：449.09%。" style="cursor:help;"><b>晶丰明源</b></div><br><div><b>金 螳 螂</b></div><br><div title="CPO/MPO<br>光模块 | 光芯片+食品饮料；1. 光芯片：据2026年6月18日异动公告，公司全资子公司福建金字半导体有限公司于2025年10月投资的中晟微电子（杭州）有限公司持股比例为9.0909%。据2025年12月1日互动易，中晟微电子（杭州）有限公司专注于400G/800G/1.6T及以上高速光模块核心电芯片的研发设计，涵盖TIA、Driver等高速电芯片
+ 
+ 2. 食品饮料：据2026年半年报，公司主营中式火腿、欧式发酵火腿等火腿产品，香肠、酱肉、腊肉、咸肉、烤肠、XO酱等特色肉制品，其中火腿是公司基础业务，市场占有率和品牌知名度均为行业领先；主要产品包括金字火腿（整..." style="cursor:help;"><b>金字火腿</b></div><br><div><b>昂瑞微-UW</b></div><br><div><b>黄河旋风</b></div></td><td><div><b>耐科装备</b></div><br><div><b>中英科技</b></div><br><div><b>优迅股份</b></div><br><div><b>欧莱新材</b></div><br><div><b>华民股份</b></div><br><div><b>和林微纳</b></div><br><div><b>源杰科技</b></div><br><div><b>英诺激光</b></div><br><div><b>有研硅</b></div><br><div title="OCS交换机<br>滤波器 | 芯片+中报增长；1. 芯片：据2026年半年报，公司服务客户包括硅光子、激光雷达、运动捕捉、高频通信、ICT等厂商；公司持续研发硅光子、微振镜、微透镜等各型MEMS芯片的生产制造工艺；截至报告期末，赛莱克斯北京MEMS量产线正在进行小批量试产MEMS-OCS等MEMS器件，对于硅光子等MEMS芯片、器件及模块，正积极从工艺开发向验证、试产、量产阶段推进。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：27.02亿元，同比上年增长：415612.12%。" style="cursor:help;"><b>赛微电子</b></div><br><div><b>兆日科技</b></div><br><div><b>岱勒新材</b></div><br><div><b>微导纳米</b></div></td><td><div><b>宝鼎科技</b></div><br><div title="CPO/MPO<br>光模块 | 通信(PCB设备)；据2025年年报，公司定制开发了层压机生产线，主要用于PCB、CCL生产工艺，公司的CCL层压机主要由热压机、冷压机、装载机、卸载机、移载车、加热系统、抽真空系统等组成，通过电气控制系统实现自动化、智能化、高效节能的目标。公司同时研制了高温PCB多层真空热压机及冷压机机组，用于高端电路板的压制。" style="cursor:help;"><b>合锻智能</b></div><br><div title="电子树脂<br>聚丙烯 | 通信(电子树脂)；据2026年半年报，公司研发生产的高速电子树脂（双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等）竞争优势明显；公司生产的电子级树脂材料具备高玻璃化转变温度、低介电常数、低介质损耗、低膨胀系数等特性，是制作高性能覆铜板的三大核心主材之一，广泛应用于新一代服务器、汽车电子、通信网络等高端领域，双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等核心产品已通过国内外一线覆铜板厂商，配套应用于英伟达、华为、苹果、英特尔等主流服务器体系" style="cursor:help;"><b>东材科技</b></div><br><div><b>金禄电子</b></div><br><div title="电子树脂<br>覆铜板 | 覆铜板+电子树脂；1. 覆铜板：据2026年半年报，公司主营产品为多层板用环氧玻璃布覆铜板、多层板用环氧玻璃布半固化片；覆铜板是印刷电路板的主要材料，可广泛应用于消费电子、网络通讯设备、智能家居电子设备、汽车电子系统、工业控制、服务器、基站乃至航空航天等领域。
+ 
+ 2. 电子树脂：据2026年半年报，公司主要从事电子级环氧树脂、覆铜板两大类产品的生产和销售，环氧树脂产品主要应用于电子级和特种用途，属于精细型，其他竞争对手大多应用于涂料级，属于泛用型；环氧树脂被用作覆铜板（CCL）的基材，为环氧树脂在电子工业耗用量最大的应用领域，半导体和集成电路的封装中也大量..." style="cursor:help;"><b>宏昌电子</b></div><br><div><b>凌玮科技</b></div><br><div title="玻纤<br>电子布 | 覆铜板+电子布；1. 覆铜板：据2026年7月23日投资者关系活动记录表，公司目前覆铜板年产能约为6,000万张。2026年，公司在建项目包括宁国金安扩产项目和杭州2国纪技改项目，两个项目预计均将于2026年下半年投产，宁国金安项目完工后将新增1600万张/年的产能，杭州国纪项目完工后将新增1200万张/年产能。2027年，募投项目“年产4,000万平方米高等级覆铜板项目”（约3,000万张增量）预计进入试生产阶段。
+ 
+ 2. 电子布：据2026年5月12日投资者关系活动记录表，目前，公司的覆铜板和电子玻纤布是满产满销。公司电子玻纤布的自给率在35%以上。公司目..." style="cursor:help;"><b>金安国纪</b></div><br><div title="电磁屏蔽<br>PTFE | PTFE+机器人概念；1. PTFE：据2026年8月19日投资者关系活动记录表，公司中标海洋石油工程股份有限公司PTFE滑道块项目，配套国内能源行业高端应用场景；单向拉伸PTFE薄膜通过车载功率芯片封装客户的测试，开始批量化用于封装制程离型保护膜。
+ 
+ 2. 机器人概念：据2026年半年报，公司电机定子包胶材料实现在人形机器人和工业伺服机器人等多个行业客户的导入，可降低定子包胶厚度至0.1毫米、降低绝缘层重量30%-50%，相关产品已得到机器人产业链客户认可；机器人结构件材料得到扫（拖）地机器人和除草机器人客户认可；耐磨级PEEK经多次技术迭代实现批量化..." style="cursor:help;"><b>沃特股份</b></div><br><div><b>迅捷兴</b></div><br><div title="PCB<br>毫米波雷达 | 通信(PCB)；据2026年半年报，公司主要从事刚性印制电路板、挠性印制电路板的研发、生产、销售以及印制电路板的表面贴装业务（SMT），产品主要应用于汽车电子、高频通讯等领域。公司成立于2000年，深耕PCB行业二十余年，专注于印制电路板的研发与生产，并为部分客户提供SMT业务，是国家高新技术企业、国家级专精特新&quot;小巨人&quot;企业，连续多年入选中国电子电路行业协会（CPCA）评选的PCB百强企业。" style="cursor:help;"><b>协和电子</b></div><br><div><b>一博科技</b></div><br><div><b>奥士康</b></div><br><div><b>博敏电子</b></div></td><td><div title="光纤概念<br>通信 | 通信(光纤概念)；据2026年8月24日互动易，公司参股公司江苏法尔胜光电通信科技有限公司主要产品为通信用光纤预制棒、光纤及光缆。据2026年4月23日公告，公司业务不涉及“光纤”、“特种光纤”；江苏法尔胜光通信科技有限公司、江苏法尔胜光电科技有限公司均为公司控股股东下属子公司，与上市公司之间不存在股权关系，亦不存在业务往来。" style="cursor:help;"><b>法尔胜</b></div><br><div><b>东田微</b></div><br><div><b>通鼎互联</b></div><br><div><b>旭光电子</b></div><br><div><b>天洋新材</b></div><br><div><b>云南锗业</b></div><br><div><b>联特科技</b></div><br><div><b>唯科科技</b></div><br><div title="光模块<br>光纤概念 | 光纤概念+实控人变更；1. 光纤概念：据2026年半年报，公司主要从事光纤光缆的研发与制造，光纤光缆及相关业务主要包括研发与生产电力光缆相关的ADSS、OPGW配套光缆、预制光缆，短距离通信用气吹微缆，用于通信与状态监测的电缆光纤单元，以及塑料光纤及光缆、跳线及相关配套器件与设备等；公司光纤光缆及相关业务主要是为国家电网、南方电网等公司定制化生产电力光缆产品，其次是向装饰照明、工业控制设备、电力设备、消费电子等领域提供塑料光纤及光缆产品。
+ 
+ 2. 实控人变更：6月1日早间公告，公司拟终止2025年度向特定对象发行股票事项，向深交所申请撤回相关申请文件并签署..." style="cursor:help;"><b>汇源通信</b></div><br><div><b>鼎阳科技</b></div><br><div><b>光库科技</b></div><br><div title="金属铋<br>TOPCon | 存储+金属铟；1. 存储：据2026年半年报，先导基电部分前驱体材料（如四氯化铪、二氯二氧化钼等）可用于存储芯片中高介电常数介质薄膜及功能电极层的制备，是存储电容器等核心器件新一代材料体系的组成部分；凯世通研发的国产先进制程低能大束流离子注入机Hyperion，已向国内头部12英寸逻辑与存储客户陆续交付，验证进展良好
+ 
+ 2. 金属铟：据2026年半年报，控股股东先导科技集团自有镓、锗、铟等稀散金属（产量全球领先），能够提供电子材料（如掺杂材料、前驱体、电子特气）以及工艺测试等多方面支持，为公司零部件产品研发及国产化验证提供保障。" style="cursor:help;"><b>先导基电</b></div><br><div><b>长进光子</b></div><br><div title="网络安全<br>CPO/MPO | 通信(交换机)；据2026年半年报，2026年上半年东数西算八大算力枢纽全面落地，国内云厂商资本开支持续加码，控股子公司锐捷网络面向互联网客户的数据中心交换机业务大幅增长。据2026年6月15日互动易，2025年度公司在中国以太网交换机市场占有率排名第三，数据中心交换机市场占有率排名第三。" style="cursor:help;"><b>星网锐捷</b></div><br><div><b>泰晶科技</b></div><br><div><b>罗博特科</b></div><br><div><b>秋田微</b></div><br><div><b>剑桥科技</b></div><br><div title="信创<br>光纤概念 | 光纤概念+中报增长；1. 光纤概念：据2026年半年度报告，长飞光纤光缆股份有限公司为上市公司参股公司，主要从事预制棒、光缆、光纤及相关产品的研究、开发；公司持有长飞光纤光缆股份有限公司14.30%股权，系该公司第二大股东，有权在董事会委派董事并参与对其财务和经营政策的决策，能够对其施加重大影响。
+ 
+ 2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：4.46亿元，同比上年增长：8833.11%。" style="cursor:help;"><b>长江通信</b></div><br><div><b>智立方</b></div><br><div><b>联讯仪器</b></div></td><td><div><b>长芯博创</b></div><br><div title="钽电容<br>靶材 | 有色金属+靶材；据2026年8月25日投资者关系活动记录表，在半导体领域，受AI和算力芯片爆发式增长影响，先进制程芯片需求激增，显著拉动半导体用钽靶材、高纯钽锭的市场需求，随着公司近年持续的科研攻关，公司生产的高纯钽粉、高纯钽锭、12英寸钽靶坯已实现全流程技术突破和产业贯通。" style="cursor:help;"><b>东方钽业</b></div><br><div><b>鼎通科技</b></div><br><div><b>致尚科技</b></div></td><td><div><b>天孚通信</b></div><br><div><b>杰普特</b></div><br><div title="折叠屏<br>刀片电池 | 折叠屏+液冷；苹果将于9月9日发布首款折叠式手机。
+ 8月26日晚公告，公司同意向57名激励对象授予预留股票期权32.40万份（行权价19.64元/股）及限制性股票21.60万股（授予价14.73元/股），预留授予条件已成就。
+ 
+ 1. 折叠屏：据2025年年报，在消费电子领域，依托在高强高亮铝合金材料研发与制造工艺上的突破性成果，公司成功适配旗舰手机折叠屏中框、转轴等核心部件的严苛技术标准，并与国内外顶尖科技企业及精密加工巨头建立了深度战略合作关系，产品与服务获得客户广泛认可。
+ 
+ 2. 液冷：据2025年年报，公司将围绕数据中心液冷系统、智算机柜储能箱..." style="cursor:help;"><b>和胜股份</b></div><br><div><b>劲拓股份</b></div><br><div><b>捷邦科技</b></div><br><div><b>博硕科技</b></div></td><td><div><b>福赛科技</b></div><br><div><b>瑞凌股份</b></div><br><div title="奇瑞产业链<br>海峡两岸 | 算力(液冷)；据2026年8月26日投资者关系活动记录表，子公司航逸科技聚焦服务器液冷、风光储能、氢能、超充、工业装备、低空经济、消费电子、AI数据中心备用电源液冷、人形机器人、高端医疗精密温控液冷等领域的非车用热管理产品研发、生产与销售，液冷泵产品覆盖6W至80kW功率范围，分为μ平台（200W以下）、S平台（200W-2kW）、M平台（2kW-10kW）和L平台（10kW以上）" style="cursor:help;"><b>飞龙股份</b></div><br><div><b>联域股份</b></div><br><div><b>瑞松科技</b></div><br><div><b>科森科技</b></div><br><div><b>万讯自控</b></div><br><div><b>联合精密</b></div><br><div title="PEEK<br>激光雷达 | 液冷+机器人概念；1. 液冷：据2026年8月21日公告，热管理模块是以液冷水泵、散热装置和温控阀等系列产品的模块化集成，其核心驱动组件是液冷用电子水泵，作为热交换分配单元（CDU）的主要部件，主要用于数据中心服务器、储能等领域的热管理；根据CDU应用场景，公司已开发了覆盖2.5kW～22kW功率段液冷水泵，并正在开发更高功率段的液冷水泵，本项目液冷热管理模块主要合作客户为台达、工业富联、英维克
+ 
+ 2. 机器人概念：据2026年8月21日公告，目前，公司智能执行单元及核心零部件已经获得七腾机器人有限公司、蓝思智能机器人（长沙）有限公司、宇树科技等客户初步..." style="cursor:help;"><b>美湖股份</b></div><br><div><b>思林杰</b></div><br><div><b>康平科技</b></div><br><div><b>沃尔德</b></div><br><div><b>金博股份</b></div></td><td><div><b>和达科技</b></div><br><div><b>博济医药</b></div></td><td><div><b>中捷精工</b></div></td><td></td><td><div><b>风范股份</b></div></td><td><div title="工业气体<br>氢能源 | 工业气体+中报增长；据百川盈孚数据，8月27日合肥宝新氩气价格持续走高，达约2650元/吨，一个月累计涨幅近96%
+ 
+ 1. 工业气体：据2026年半年报，唐山中邦工业气体有限公司系郴电国际子公司，公司持股50.50%，所属行业为化学原料和化学制品制造业（工业气体）。据2022年2月9日互动易，公司目前的气体业务主要是利用空分设备从空气中分离出氧气、氮气、氩气等气体销售
+ 
+ 2. 中报增长：8月20日晚公告，2026年1-6月归属上市公司股东的净利润：5195.94万元，同比上年增长：100.49%。" style="cursor:help;"><b>郴电国际</b></div><br><div><b>骄成超声</b></div></td><td><div><b>汇成真空</b></div><br><div><b>元利科技</b></div></td><td><div><b>迈为股份</b></div><br><div><b>江河集团</b></div></td><td><div><b>顶固集创</b></div><br><div><b>杭州园林</b></div></td><td><div title="大飞机<br>ST摘帽 | 股权转让+军工；1. 股权转让：据2026年8月26日晚公告，立航科技控股股东、实际控制人刘随阳拟通过协议转让方式转让其持有的不超过1233.45万股（占公司总股本15.91%），原因为个人资金需求、引入战略投资者、优化公司股权结构。本次转让不会导致公司控股股东及实际控制人发生变化。
+ 
+ 2. 军工：据2026年5月26日投资者关系活动记录表，公司主要产品为挂弹车、发动机安装车、挂架、吊舱、大型数字化对接系统及起落架组件等，产品广泛配套于我空海军现役及新一代战斗机、轰炸机及运输机。作为我国多型号地面保障设备制造商，公司参与了新中国成立70周年国庆阅兵等重大军..." style="cursor:help;"><b>立航科技</b></div><br><div><b>申菱环境</b></div><br><div><b>通用电梯</b></div></td><td><div title="存储<br>芯片 | 黄金+煤炭；1. 黄金：据2026年8月26日公告，凯瑞德拟以自有资金1.15亿元对敖汉旗龙武矿业有限责任公司进行增资及受让股权，投资后合计持有标的公司51%股东表决权，标的公司成为其控股子公司。龙武矿业主营金矿采选、铁矿选矿，拥有1.9009平方公里金矿采矿许可证（生产规模15万吨/年），目前处于停产恢复阶段。
+ 
+ 2. 煤炭：据2026年半年报，自营业务中，公司向焦煤厂、煤炭经销商等采购焦炭、焦沫以及煤炭制品存放仓库后，根据市场价格行情通过商业谈判销售以赚取价差；代理业务中，公司向洗煤厂、煤炭经销商采购客户需求的焦炭、焦末等煤种，对外销售以赚取贸易固定价差。" style="cursor:help;"><b>凯瑞德</b></div><br><div title="金属钨<br>中报增长 | 有色金属(金属钨)；据2026年7月31日晚公告，江钨装备拟向不超过35名特定对象发行股票，募资总额不超过18.98亿元，用于收购江硬公司、华茂公司、九冶公司各100%股权。江硬公司主营高性能硬质合金及相关产品；华茂公司主营钨材料，产品涵盖氧化钨、偏钨酸铵、钨粉、碳化钨粉等；九冶公司主营钽铌及其制品，形成钽铌氧化物、碳化物及合金制品等系列。本次交易旨在整合钨及钽铌产业链资源，拓宽产品品类，提升核心竞争力。" style="cursor:help;"><b>江钨装备</b></div><br><div><b>招金黄金</b></div><br><div><b>盛达资源</b></div><br><div><b>凯旺科技</b></div><br><div><b>湖南白银</b></div><br><div><b>晓程科技</b></div></td><td><div title="化工<br>中报增长 | 农业(农药)；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。
+ 
+ 农药：据2025年年报摘要，公司所属行业为化学原料和化学制品制造业中的化学农药制造，业务范围包括化学农药制造和肥料制造；公司主要从事杀菌剂、杀虫剂为主的农药制剂、原药、中间体的研发、生产和销售。公司杀菌剂以自主创新化合物噻唑锌及其制剂产品（碧氏系列）为核心，主要作用于水稻和柑橘、桃李、瓜类、叶菜、茄果、马铃薯等大田与经济作物的病害防治" style="cursor:help;"><b>新农股份</b></div><br><div title="消费电子<br>ST摘帽 | 实控人变更+ST摘帽；1. 实控人变更：2026年8月15日公告，控股股东蔡瑞美与上海誉升签署补充协议。因2025年度利润分配实施完毕，转让价格及要约价格均由27.62元/股调整为27.54元/股；股份转让总价款由10.82亿元调整为10.79亿元。本次交易完成后，上海誉升将成为上市公司第一大股东，上市公司的控股股东将由涂木林、蔡瑞美变更为上海誉升，实际控制人由涂木林、蔡瑞美变更为袁源。
+ 
+ 2. ST摘帽：公司股票于2026年7月1日起撤销退市风险警示，证券简称由“*ST艾艾”变更为“艾艾精工”，股票日涨跌幅限制由5%变为10%。" style="cursor:help;"><b>艾艾精工</b></div><br><div><b>联合化学</b></div><br><div><b>先锋新材</b></div></td><td><div><b>春晖智控</b></div></td><td><div><b>义翘神州</b></div><br><div><b>中 关 村</b></div></td><td><div><b>腾景科技</b></div><br><div><b>欣天科技</b></div><br><div title="DeepSeek<br>数字经济 | 中药+中报增长；1. 中药：据2026年半年报，公司（含子公司）主要经营活动为中西药、中药饮片的生产及销售以及中药材种植购销；公司系中药创新品牌企业，建有湖南省中药衍生品工程技术研究中心等创新平台；截至报告期末集团在研项目117个，其中中药30个，活血消异颗粒正式进入Ⅱ期临床的伦理和物资准备工作，千金宫粘方、千金养巢方开展药学研究，经典名方桃红四物汤颗粒已完成注册申报。
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：1.81亿元，同比上年增长：41.59%。" style="cursor:help;"><b>千金药业</b></div><br><div><b>西点药业</b></div><br><div><b>哈药股份</b></div><br><div><b>誉衡药业</b></div><br><div><b>五洲医疗</b></div><br><div><b>海泰新光</b></div><br><div><b>澳洋健康</b></div></td><td><div><b>一鸣食品</b><br><span class="ml-tag-other">(食品)</span></div><br><div title="棉花<br>风电运营商 | 棉花+中报增长；1. 棉花：据2026年半年度报告，公司皮棉业务分为自产皮棉、合作经营皮棉（贸易）及一般贸易皮棉，公司所属轧花厂通常于每年9月上旬根据公司年初下达籽棉市场采购计划，以市场价格向棉花种植户或合作社收购籽棉，经检验过磅后进入轧花厂内加工。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：1.25亿元，同比上年增长：1819.68%。" style="cursor:help;"><b>新赛股份</b><br><span class="ml-tag-other">(农业)</span></div></td></tr></table></div>
 
-    <h2 class="section-title">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">61</td><td>PCB<br>19%</td><td>光通信<br>11%</td><td>花溪科技 亚盛集团 金健米业 香江控股 天通股份 长江通信 新农开发 昊华科技 江钨装备 新赛股份 神奇制药 先导基电 中安科 京投发展 百花医药 东材科技 桐昆股份 长飞光纤 宏昌电子 合锻智能 南华期货 恒尚节能 五芳斋 立航科技 海鸥股份 美湖股份 嘉德利 艾艾精工 石英股份 莱绅通灵 三孚股份 协和电子 凯迪股份 联瑞新材 晶丰明源 昂瑞微-UW 甘化科工 汇源通信 平潭发展 中国重汽 东方钽业 嘉立创 德明利 天津普林 湖南黄金 成飞集成 星网锐捷 金字火腿 飞龙股份 成都路桥 金安国纪 和胜股份 道道全 沃特股份 日丰股份 华盛昌 汇金股份 赛微电子 英特科技 肯特股份 大普微-UW</td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">8</td><td><div class="pct-yellow">大金融<br>25%</div></td><td>其他<br>25%</td><td>湘财股份 千金药业 郴电国际 杭电股份 锦龙股份 法尔胜 凯瑞德 新农股份</td></tr><tr><td class="height-cell">3连板</td><td class="count-cell">5</td><td><div class="pct-yellow">光模块<br>20%</div></td><td>光通信<br>20%</td><td>青山纸业 万向德农 康盛股份 冀衡医药 捷荣技术</td></tr><tr><td class="height-cell">4连板</td><td class="count-cell">1</td><td><div class="pct-red">实控人变更<br>100%</div></td><td>其他<br>100%</td><td>海鸥住工</td></tr><tr><td class="height-cell">5连板</td><td class="count-cell">1</td><td><div class="pct-red">数字货币<br>100%</div></td><td>AI<br>100%</td><td>楚天龙</td></tr><tr><td class="height-cell">6连板</td><td class="count-cell">1</td><td><div class="pct-red">黄金珠宝<br>100%</div></td><td>黄金概念<br>100%</td><td>深中华A</td></tr></table><h2 class="section-title">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="8">AI算力</th><th colspan="1">机器人</th><th colspan="1">AI应用</th><th colspan="1">新能源电网</th><th colspan="1">军工航天</th><th colspan="2">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">存储</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">元件</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">金融科技</th><th class="sub-th">电力</th><th class="sub-th">无人机</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">医药</th></tr><tr><td class="row-title">6连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[6连板] 黄金冶炼加工<br>自行车 | 黄金；8月19日美国财政部宣布，将大幅扩大政府债务回购规模，这一消息推动美债收益率大幅下跌，贵金属大涨  黄金：据2026年半年报，珠宝金银业务主要是公司对接下游黄金珠宝品牌企业和经销商，根据其市场和客户的产品需求，进行黄金、白银、钻石采购，然后设计、加工或委托珠宝金银加工厂进行加工，加工后的产成品经检验合格制作产品证书，并交付给下游珠宝品牌企业和经销商；公司上游原材料采购以黄金、白银、钻石为主，其中黄金主要从上海黄金交易所采购。" style="cursor:help;"><b>深中华A</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">5连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[5连板] 数据安全<br>网络安全 | 金融科技+数字货币；1. 金融科技：据2026年半年报，公司智能硬件业务持续深耕政务服务、金融科技等核心赛道，围绕自助服务终端、柜式/便携式即时制卡设备、AI多模态交互终端等产品矩阵，持续推进信创适配与AI垂类模型技术融合，落地“硬件+大模型+云服务”综合解决方案模式，巩固在社银融合、政务便民服务领域的项目优势。  2. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[4连板] 3D打印<br>海峡两岸 | 实控人变更；据2026年8月25日晚公告，海鸥住工控股股东中馀投资与博泰车联网科技（上海）股份有限公司签署协议，拟转让公司1.29亿股股份（占总股本20%）。完成后，博泰车联将成为公司控股股东，应臻恺先生将成为实际控制人。同日，中馀投资另向福清曜鸿转让3236.74万股股份（占总股本5.01%）。" style="cursor:help;"><b>海鸥住工</b><br><span class="ml-tag-other">(实控人变更)</span></div></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] 碳汇林<br>CPO/MPO | 通信(光模块)；据2026年半年度报告，子公司光电子器件为数据中心、数据通信等光纤传输、接入系统提供高速光模块产品；据2026年6月6日公告，子公司恒宝通官网已展示800G光模块及硅光相关产品，该产品还未进入量产阶段。" style="cursor:help;"><b>青山纸业</b></div></td><td><div title="[3连板] 石墨化<br>电源 | 算力(液冷)；据2026年半年报，公司液冷热管理业务以子公司云创智达为运营主体，云创智达已构建双擎液冷技术体系，自主掌握冷板式与浸没式液冷两项核心技术，相关产品及解决方案应用于智算中心、储能、新能源充电、5G通信等领域；公司数据中心液冷产品包括CPU冷板、GPU冷板、风液同源算力舱、浸没式Tank机柜、CDU、冷源设备、运维产品等，储能、充电桩等其他液冷产品包括浸没式Pack、充电桩冷机产品等。" style="cursor:help;"><b>康盛股份</b></div></td><td><div title="[3连板] 智能穿戴<br>无线耳机 | 消费电子+华为概念；8月25日，华为董事长余承东发文官宣，全新三折叠即将登场。据闽南网援引公开信息，苹果预计9月9日举行秋季特别活动，打破近20年“全系齐发”惯例  消费电子+华为概念：据2025年3月6日互动易，投资者询问公司是否与华为公司合作、是否提供华为新机配件，捷荣技术回复称，公司主营业务为精密结构件、精密模具及高外观需求的硬件组件的设计、研发、制造和销售，主要为手机、消费电子、智能家居、无人机等3C行业终端品牌及ODM厂商等客户提供配套，客户受众广泛，具体客户及产品合作涉及商业保密条款" style="cursor:help;"><b>捷荣技术</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] ST摘帽<br>超跌 | 医药；据2026年半年报，公司主要从事医药制造业务，主要产品为医药中间体、原料药和制剂产品。医药中间体包括盐酸普鲁卡因、头孢西丁酸中间体、氯霉素中间体等，其中氯霉素中间体、盐酸普鲁卡因中间体等产品均占有领先的市场地位。" style="cursor:help;"><b>冀衡医药</b></div></td><td><div title="[3连板] 生物质能<br>蚂蚁概念 | 农业；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。  农业：据2026年半年报，报告期内，公司从事的主要业务仍为玉米杂交种子研发、生产、销售。公司主营包括但不限于“硕秋系列”、“德单系列”等玉米杂交种的生产与销售。公司主要产品为玉米杂交种，主要用途为商品玉米种植。" style="cursor:help;"><b>万向德农</b><br><span class="ml-tag-other">(种业)</span></div></td></tr><tr><td class="row-title">2连板</td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] PCB铜箔<br>复合集流体 | 光纤概念+中报增长；据2026年半年报，浙江著名牛散章建平位列公司第三大股东，持股数2432万股  1. 光纤概念：据2026年半年报，公司光通信板块主要由富春江光电及其子公司从事经营，从事光通信产业链中光纤预制棒、光纤、光缆、光通信相关设备等产品的研发、生产、销售和服务，具备光通信“光棒—光纤—光缆”一体化产业链；公司光纤产品包括G.652、G.657系列单模光纤等，报告期内光纤处于满负荷生产状态，外贸订单占比超七成，AI发展带动数据中心成为最大新增需求，光纤量价齐升  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公..." style="cursor:help;"><b>杭电股份</b></div><br><div title="[2连板] 光纤概念<br>通信 | 通信(光纤概念)；据2026年8月24日互动易，公司参股公司江苏法尔胜光电通信科技有限公司主要产品为通信用光纤预制棒、光纤及光缆。据2026年4月23日公告，公司业务不涉及“光纤”、“特种光纤”；江苏法尔胜光通信科技有限公司、江苏法尔胜光电科技有限公司均为公司控股股东下属子公司，与上市公司之间不存在股权关系，亦不存在业务往来。" style="cursor:help;"><b>法尔胜</b></div></td><td></td><td></td><td></td><td></td><td><div title="[2连板] 工业气体<br>氢能源 | 工业气体+中报增长；据百川盈孚数据，8月27日合肥宝新氩气价格持续走高，达约2650元/吨，一个月累计涨幅近96%  1. 工业气体：据2026年半年报，唐山中邦工业气体有限公司系郴电国际子公司，公司持股50.50%，所属行业为化学原料和化学制品制造业（工业气体）。据2022年2月9日互动易，公司目前的气体业务主要是利用空分设备从空气中分离出氧气、氮气、氩气等气体销售  2. 中报增长：8月20日晚公告，2026年1-6月归属上市公司股东的净利润：5195.94万元，同比上年增长：100.49%。" style="cursor:help;"><b>郴电国际</b></div></td><td></td><td><div title="[2连板] 存储<br>芯片 | 黄金+煤炭；1. 黄金：据2026年8月26日公告，凯瑞德拟以自有资金1.15亿元对敖汉旗龙武矿业有限责任公司进行增资及受让股权，投资后合计持有标的公司51%股东表决权，标的公司成为其控股子公司。龙武矿业主营金矿采选、铁矿选矿，拥有1.9009平方公里金矿采矿许可证（生产规模15万吨/年），目前处于停产恢复阶段。  2. 煤炭：据2026年半年报，自营业务中，公司向焦煤厂、煤炭经销商等采购焦炭、焦沫以及煤炭制品存放仓库后，根据市场价格行情通过商业谈判销售以赚取价差；代理业务中，公司向洗煤厂、煤炭经销商采购客户需求的焦炭、焦末等煤种，对外销售以赚取贸易..." style="cursor:help;"><b>凯瑞德</b></div></td><td><div title="[2连板] 化工<br>中报增长 | 农业(农药)；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。  农药：据2025年年报摘要，公司所属行业为化学原料和化学制品制造业中的化学农药制造，业务范围包括化学农药制造和肥料制造；公司主要从事杀菌剂、杀虫剂为主的农药制剂、原药、中间体的研发、生产和销售。公司杀菌剂以自主创新化合物噻唑锌及其制剂产品（碧氏系列）为核心，主要作用于水稻和柑橘、桃李、瓜类、叶菜、茄果、马铃薯等大田与经济作物的病害防治" style="cursor:help;"><b>新农股份</b></div></td><td><div title="[2连板] DeepSeek<br>数字经济 | 中药+中报增长；1. 中药：据2026年半年报，公司（含子公司）主要经营活动为中西药、中药饮片的生产及销售以及中药材种植购销；公司系中药创新品牌企业，建有湖南省中药衍生品工程技术研究中心等创新平台；截至报告期末集团在研项目117个，其中中药30个，活血消异颗粒正式进入Ⅱ期临床的伦理和物资准备工作，千金宫粘方、千金养巢方开展药学研究，经典名方桃红四物汤颗粒已完成注册申报。  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：1.81亿元，同比上年增长：41.59%。" style="cursor:help;"><b>千金药业</b></div></td><td><div title="[2连板] 中报增长<br>业绩增长 | 证券+中报增长；1. 证券：据2026年8月3日互动易，2026年5月13日，公司收到上海证券交易所同意恢复审核本次交易的通知，公司及有关各方正在积极推进公司吸收合并大智慧并募集配套资金相关工作。据2025年年报，公司主营业务以证券服务业为主，其经营主体为公司全资子公司湘财证券，证券业务是为各类投资者提供专业证券服务和金融产品服务  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：5.29亿元，同比上年增长：273.74%。" style="cursor:help;"><b>湘财股份</b><br><span class="ml-tag-other">(券商)</span></div><br><div title="[2连板] 算力租赁<br>算力 | 证券+股权转让；1. 证券：据2026半年报，公司主要经营活动为证券公司业务，截至2026年6月30日，持有控股子公司中山证券67.78%股权、参股公司东莞证券20.00%股份，主要依托中山证券和东莞证券开展证券业务，业务范围涵盖经纪、投资咨询、财务顾问、承销与保荐、证券自营、资产管理、基金代销、期货IB、直接投资、融资融券等领域。  2. 股权转让：据2026年8月21日晚公告，锦龙股份拟转让所持东莞证券20%股份（30,000万股），预计构成重大资产重组，交易对方尚未确定，交易价款以现金支付。" style="cursor:help;"><b>锦龙股份</b><br><span class="ml-tag-other">(转让东莞证券股份)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[首板] 云计算<br>粤港澳 | 算力+房地产；1. 算力：据2026年7月16日公告，香江控股全资子公司香江云瀚与中国移动宁夏公司签订了《互联网数据中心业务协议》，协议期限为5年，预计总支出为7.96亿元。中国移动宁夏公司将提供27MW规模的主机托管、网络接入及定制化IDC等服务。  2. 房地产：据2026年半年报，公司以城市发展配套运营商为定位，构建“家居商贸+城市发展”双核心业务布局，城市发展领域从开发城市精品住宅项目到聚焦粤港澳大湾区高端精品住宅，同时积极打造自贸区综合体等高端商务项目" style="cursor:help;"><b>香江控股</b></div></td><td><div title="[首板] 海峡两岸<br>送转填权 | 液冷+核电；1. 液冷：据2025年年报，公司目前在数据中心液冷系统领域已形成三大重点在研产品矩阵，新产品主要是为满足数据中心全年不间断运行、高散热密度、严苛的节水与环保的要求进行了系统性的开发，能够灵活适配不同气候区域与客户需求，围绕数据中心对降低PUE的要求，提供高效、可靠、绿色的冷却解决方案。  2. 核电：据2026年5月13日公告，公司2025年期末核电领域在手订单1.89亿元，例如公司参与了徐圩核电站一期工程冷却塔项目。" style="cursor:help;"><b>海鸥股份</b></div><br><div title="[首板] 算力<br>数据中心 | 算力(液冷)；据2026年半年报，公司产品包括高效新型壳管式换热器、同轴套管式换热器、板式换热器、降膜式换热器、蒸发式冷凝器、液冷散热器和分配器等，作为热泵、空调的核心零部件，广泛应用于采暖热水、家用商用空调、轨道交通、数据中心、工农业应用等领域。其中液冷散热器为直冷式液冷散热器，采用高换热系数的铝基材料，综合采用换热面强化、直冷、扁平流道、紊流等技术，减少热阻。" style="cursor:help;"><b>英特科技</b></div></td><td><div title="[首板] 光芯片<br>芯片 | 光芯片+并购重组；据2026年5月11日晚公告，公司拟筹划通过现金方式收购控股股东北京市基础设施投资有限公司旗下所持有的西安奇芯光电科技有限公司股权。据2023年9月12日奇芯光电官微，公司的产品聚焦于“光通信、光传感、光计算”领域，从材料开发延伸到高性能光子集成芯片设计、晶圆制造、光器件、光模块、子系统、自动化封测设备和数字化工厂，具有硅光领域的IDM全产业链能力，产品包括光开关芯片和模块、光子集成芯片等。" style="cursor:help;"><b>京投发展</b></div><br><div title="[首板] 摩尔线程概念<br>第三代半导体 | 模拟芯片+中报增长；1. 模拟芯片：据2026年半年报，晶丰明源是国内领先的电源管理芯片设计企业之一，业务分为电源管理芯片和控制驱动芯片两大类，包括LED照明驱动芯片、AC/DC电源芯片、高性能计算电源芯片、电机控制驱动芯片与充电及其他电源管理芯片五大产品线，主要产品均属于模拟芯片行业中电源管理芯片范畴  2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：8654.71万元，同比上年增长：449.09%。" style="cursor:help;"><b>晶丰明源</b></div><br><div title="[首板] CPO/MPO<br>光模块 | 光芯片+食品饮料；1. 光芯片：据2026年6月18日异动公告，公司全资子公司福建金字半导体有限公司于2025年10月投资的中晟微电子（杭州）有限公司持股比例为9.0909%。据2025年12月1日互动易，中晟微电子（杭州）有限公司专注于400G/800G/1.6T及以上高速光模块核心电芯片的研发设计，涵盖TIA、Driver等高速电芯片  2. 食品饮料：据2026年半年报，公司主营中式火腿、欧式发酵火腿等火腿产品，香肠、酱肉、腊肉、咸肉、烤肠、XO酱等特色肉制品，其中火腿是公司基础业务，市场占有率和品牌知名度均为行业领先；主要产品包括金..." style="cursor:help;"><b>金字火腿</b></div><br><div title="[首板] 呼吸机<br>CPO/MPO | 光模块+中报增长；1. 光模块：据2026年半年报，公司产线测试仪器聚焦光通信测试核心赛道，依托全资子公司伽蓝特核心技术积累，面向高速光模块、硅光芯片、共封装光学（CPO）等新一代光通信场景，提供从研发验证到量产测试的完整解决方案，核心产品覆盖100G至1.6T全速率测试需求，核心技术自主可控，是国内少数具备高端光通信产线测试设备规模化交付能力的厂商，产品已进入全球头部光通信厂商供应链  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：7518.54万元，同比上年增长：72.94%。" style="cursor:help;"><b>华盛昌</b></div></td><td><div title="[首板] 自主可控<br>智能穿戴 | 芯片(存储)；据2026年7月21日投资者关系活动记录表，公司企业级存储业务目前仍处于快速发展阶段，相关业务占比持续提升。公司已于第二季度启用光明工厂，目前已经进入量产交付阶段。据7月15日半年报预告，预计2026年1-6月归属于上市公司股东的净利润盈利:570,000万元至650,000万元,同比上年增长:4932.74%至5611.02%。报告期内，公司持续加大研发投入，推出了自研PCIe/SATA双模企业级SSD主控芯片，企业级存储产品竞争力与差异化优势进一步增强。同时，公司持续完善产品矩阵，深化在网络安全、工业控制等领域产品开发与应用，多款..." style="cursor:help;"><b>德明利</b></div><br><div><b>大普微-UW</b></div></td><td><div title="[首板] 电子树脂<br>聚丙烯 | 通信(电子树脂)；据2026年半年报，公司研发生产的高速电子树脂（双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等）竞争优势明显；公司生产的电子级树脂材料具备高玻璃化转变温度、低介电常数、低介质损耗、低膨胀系数等特性，是制作高性能覆铜板的三大核心主材之一，广泛应用于新一代服务器、汽车电子、通信网络等高端领域，双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等核心产品已通过国内外一线覆铜板厂商，配套应用于英伟达、华为、苹果、英特尔等主流服务器体系" style="cursor:help;"><b>东材科技</b></div><br><div title="[首板] 电子树脂<br>覆铜板 | 覆铜板+电子树脂；1. 覆铜板：据2026年半年报，公司主营产品为多层板用环氧玻璃布覆铜板、多层板用环氧玻璃布半固化片；覆铜板是印刷电路板的主要材料，可广泛应用于消费电子、网络通讯设备、智能家居电子设备、汽车电子系统、工业控制、服务器、基站乃至航空航天等领域。  2. 电子树脂：据2026年半年报，公司主要从事电子级环氧树脂、覆铜板两大类产品的生产和销售，环氧树脂产品主要应用于电子级和特种用途，属于精细型，其他竞争对手大多应用于涂料级，属于泛用型；环氧树脂被用作覆铜板（CCL）的基材，为环氧树脂在电子工业耗用量最大的应用领域，半导体和集成电路的封..." style="cursor:help;"><b>宏昌电子</b></div><br><div title="[首板] CPO/MPO<br>光模块 | 通信(PCB设备)；据2025年年报，公司定制开发了层压机生产线，主要用于PCB、CCL生产工艺，公司的CCL层压机主要由热压机、冷压机、装载机、卸载机、移载车、加热系统、抽真空系统等组成，通过电气控制系统实现自动化、智能化、高效节能的目标。公司同时研制了高温PCB多层真空热压机及冷压机机组，用于高端电路板的压制。" style="cursor:help;"><b>合锻智能</b></div><br><div title="[首板] 电子布<br>非金属材料 | 芯片+电子布；1. 芯片：据2026年8月26日公告，公司半导体制品的部分产线已经满产，增加人员排班，同步开展人员招聘、设备增购，加速推进新建项目建设，当前半导体业务营收已占总营收一半；公司半导体石英制品已通过国内外多家半导体客户认证，后续将持续扩大认证范围，抢抓国产替代机遇推动业务放量。  2. 电子布：据2026年半年报，公司依托长期高纯石英技术积淀，稳步布局高端电子新材料赛道，Q布专用高纯石英材料已实现小批量供货，该产品为制备Q布的关键上游原材料，顺应电子材料低介电、高频化的发展方向。" style="cursor:help;"><b>石英股份</b></div><br><div title="[首板] PCB<br>毫米波雷达 | 通信(PCB)；据2026年半年报，公司主要从事刚性印制电路板、挠性印制电路板的研发、生产、销售以及印制电路板的表面贴装业务（SMT），产品主要应用于汽车电子、高频通讯等领域。公司成立于2000年，深耕PCB行业二十余年，专注于印制电路板的研发与生产，并为部分客户提供SMT业务，是国家高新技术企业、国家级专精特新&quot;小巨人&quot;企业，连续多年入选中国电子电路行业协会（CPCA）评选的PCB百强企业。" style="cursor:help;"><b>协和电子</b></div><br><div title="[首板] PTFE<br>覆铜板 | PTFE+存储；1. PTFE：据2026年6月12日公告，联瑞新材关联方经营范围包括研发、生产和销售覆铜板、铜箔、电子级玻璃布、聚四氟乙烯系列树脂、环氧树脂等特种材料。  2. 存储：据2026年8月5日互动，公司在存储领域主要提供Lowα球形二氧化硅和Lowα球形氧化铝等产品，用于DRAM、NAND、HBM等存储芯片的封装材料，产品通过封装材料厂商间接供应给存储厂家。" style="cursor:help;"><b>联瑞新材</b></div><br><div title="[首板] 3D打印<br>PCB | PCB+中报增长；1. PCB：据2026年8月27日公告，公司全资子公司先进电子（珠海）有限公司拟在珠海市斗门区富山工业区投资建设PCB、PCBA等项目在内的生产基地并扩大电子元器件购销等业务，项目计划总投资约15亿元，建设周期预计36个月。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：10.30亿元，同比上年增长：73.54%。" style="cursor:help;"><b>嘉立创</b></div><br><div title="[首板] 柔性屏<br>PCB | PCB+中报增长；1. PCB：据2026年半年度报告，公司凭借在PCB领域三十余年的技术积累和高品质交付能力，与众多世界知名品牌客户建立了长期稳定的战略合作关系，服务范围辐射全球多个国家。公司下游重点客户覆盖工业控制、汽车电子、显示面板、航空航天等多个领域，具备PCB全流程制作、多种复合工艺制造的能力，可以承接各种复杂PCB订单需求，产品覆盖刚性板各个类别，目前公司在面板PCB细分领域处于行业前两位。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：4436.15万元，同比上年增长：560.06%。" style="cursor:help;"><b>天津普林</b></div><br><div title="[首板] 玻纤<br>电子布 | 覆铜板+电子布；1. 覆铜板：据2026年7月23日投资者关系活动记录表，公司目前覆铜板年产能约为6,000万张。2026年，公司在建项目包括宁国金安扩产项目和杭州2国纪技改项目，两个项目预计均将于2026年下半年投产，宁国金安项目完工后将新增1600万张/年的产能，杭州国纪项目完工后将新增1200万张/年产能。2027年，募投项目“年产4,000万平方米高等级覆铜板项目”（约3,000万张增量）预计进入试生产阶段。  2. 电子布：据2026年5月12日投资者关系活动记录表，目前，公司的覆铜板和电子玻纤布是满产满销。公司电子玻纤布的自给率在35%以..." style="cursor:help;"><b>金安国纪</b></div><br><div title="[首板] 电磁屏蔽<br>PTFE | PTFE+机器人概念；1. PTFE：据2026年8月19日投资者关系活动记录表，公司中标海洋石油工程股份有限公司PTFE滑道块项目，配套国内能源行业高端应用场景；单向拉伸PTFE薄膜通过车载功率芯片封装客户的测试，开始批量化用于封装制程离型保护膜。  2. 机器人概念：据2026年半年报，公司电机定子包胶材料实现在人形机器人和工业伺服机器人等多个行业客户的导入，可降低定子包胶厚度至0.1毫米、降低绝缘层重量30%-50%，相关产品已得到机器人产业链客户认可；机器人结构件材料得到扫（拖）地机器人和除草机器人客户认可；耐磨级PEEK经多次技术迭代..." style="cursor:help;"><b>沃特股份</b></div><br><div title="[首板] PTFE<br>覆铜板 | PTFE+覆铜板；1. PTFE：据2025年年报，公司凭借较强的技术开发能力，在掌握PTFE、PEEK、改性PA等多种工程塑料性能和加工工艺的基础上，通过不断摸索，开发出PTFE耐磨系列、PTFE耐压系列、PEEK减磨系列、PEEK高温耐压系列、改性PA系列、高/低介电常数PTFE薄膜系列等，可以在某些特定方面达到单一工程塑料制品不具备的优良性能或具备更加优良的综合性能。PTFE耐磨系列在比磨损率、磨痕宽度、压缩模量和线膨胀系数等相关参数优异，公司部分密封件产品的连续工作时间从行业内的2,000小时提升到5,000小时以上  2. 覆铜板：据2..." style="cursor:help;"><b>肯特股份</b></div></td><td><div title="[首板] CPO/MPO<br>光模块 | 光模块+电源；1. 光模块：据2026年7月3日互动易，公司电晶体材料突破国外垄断，8英寸铌酸锂量产填补国内空白，是光通信CPO关键光学组件的重要基础材料之一。据2025年年报，薄膜铌酸锂（TFLN）作为新一代光子集成基础材料，正以其卓越的电光性能在光模块、光引擎及光子计算三大核心应用场景中驱动产业变革。  2. 电源：据2025年年报，面向数字经济和算力基础设施领域，公司产品深度切入数据中心及服务器全链路电源系统，覆盖一次电源、二次电源与三次电源模块，满足算力爆发增长下的电源升级需求。" style="cursor:help;"><b>天通股份</b></div><br><div title="[首板] 信创<br>光纤概念 | 光纤概念+中报增长；1. 光纤概念：据2026年半年度报告，长飞光纤光缆股份有限公司为上市公司参股公司，主要从事预制棒、光缆、光纤及相关产品的研究、开发；公司持有长飞光纤光缆股份有限公司14.30%股权，系该公司第二大股东，有权在董事会委派董事并参与对其财务和经营政策的决策，能够对其施加重大影响。  2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：4.46亿元，同比上年增长：8833.11%。" style="cursor:help;"><b>长江通信</b></div><br><div title="[首板] 金属铋<br>TOPCon | 存储+金属铟；1. 存储：据2026年半年报，先导基电部分前驱体材料（如四氯化铪、二氯二氧化钼等）可用于存储芯片中高介电常数介质薄膜及功能电极层的制备，是存储电容器等核心器件新一代材料体系的组成部分；凯世通研发的国产先进制程低能大束流离子注入机Hyperion，已向国内头部12英寸逻辑与存储客户陆续交付，验证进展良好  2. 金属铟：据2026年半年报，控股股东先导科技集团自有镓、锗、铟等稀散金属（产量全球领先），能够提供电子材料（如掺杂材料、前驱体、电子特气）以及工艺测试等多方面支持，为公司零部件产品研发及国产化验证提供保障。" style="cursor:help;"><b>先导基电</b></div><br><div title="[首板] 光模块<br>量子科技 | 通信(光纤概念)；据2026年5月23日投资者关系活动记录表，公司空芯光纤拥有完全自主知识产权，已实现单根光纤连续传输距离突破91公里，最低衰减系数为0.04dB/km，达到全球领先水平。目前，公司已助力国内三大运营商开通首条商用线路，全球范围内参与13个试验网项目，开通商用线路超万公里。多芯光纤能显著提升传输容量，支持超高密度的光连接，可用于包括智算中心之间及内部的光互联，能大幅减轻光缆的体积和重量，降低网络运维压力。公司已具备批量制备多芯光纤的能力，并联合运营商开通了全国首条加载业务的多芯光纤数据中心线路。" style="cursor:help;"><b>长飞光纤</b></div><br><div title="[首板] 电子气体<br>大基金二期 | 电子气体+光纤概念；1. 电子气体：据2026年半年报，电子级二氯二氢硅、电子级三氯氢硅及电子级四氯化硅均属于电子特气，主要应用于先进晶圆加工，存储芯片制造，硅外延片制造，是半导体行业的重要辅助材料。公司电子特气产品目前生产稳定，逐步推向市场并实现规模化供应。  2. 光纤概念：据2026年半年报，高纯四氯化硅下游主要应用于光纤预制棒、合成石英玻璃的生产，受益于光纤通信产业景气度提高带来的需求拉动，高纯四氯化硅销量同比上涨56.37%；在高端芯棒生产方面，公司已实现对原材料要求较为苛刻的PCVD芯棒生产工艺的规模化供应，并实现了进口替代。" style="cursor:help;"><b>三孚股份</b></div><br><div title="[首板] 光模块<br>光纤概念 | 光纤概念+实控人变更；1. 光纤概念：据2026年半年报，公司主要从事光纤光缆的研发与制造，光纤光缆及相关业务主要包括研发与生产电力光缆相关的ADSS、OPGW配套光缆、预制光缆，短距离通信用气吹微缆，用于通信与状态监测的电缆光纤单元，以及塑料光纤及光缆、跳线及相关配套器件与设备等；公司光纤光缆及相关业务主要是为国家电网、南方电网等公司定制化生产电力光缆产品，其次是向装饰照明、工业控制设备、电力设备、消费电子等领域提供塑料光纤及光缆产品。  2. 实控人变更：6月1日早间公告，公司拟终止2025年度向特定对象发行股票事项，向深交所申请撤回相关申请..." style="cursor:help;"><b>汇源通信</b></div><br><div title="[首板] 网络安全<br>CPO/MPO | 通信(交换机)；据2026年半年报，2026年上半年东数西算八大算力枢纽全面落地，国内云厂商资本开支持续加码，控股子公司锐捷网络面向互联网客户的数据中心交换机业务大幅增长。据2026年6月15日互动易，2025年度公司在中国以太网交换机市场占有率排名第三，数据中心交换机市场占有率排名第三。" style="cursor:help;"><b>星网锐捷</b></div><br><div title="[首板] 光纤概念<br>通信 | 通信(光纤概念)；据2026年8月17日晚公告，广东日丰电缆股份有限公司拟设立全资子公司并投资建设“年产300吨光纤预制棒、1000万芯公里光纤项目”，项目计划总投资约70,000万元（7亿元）。项目旨在依托全资子公司广东日丰新材料有限公司完成基建，并由新设全资子公司广东日丰光电科技有限公司负责运营。本次投资系公司布局通信装备组件相关产业链的重要战略举措，旨在向产业链上游延伸，助力公司实现从“线缆制造”向“线缆+核心部件”综合提供商的转型升级。" style="cursor:help;"><b>日丰股份</b></div></td><td><div title="[首板] 电阻电容<br>锂电铜箔 | 电阻电容+锂电铜箔；1. 电阻电容：据2026年5月19日招股书公告，公司的主营业务为BOPP电工膜研发、生产和销售。公司的主要产品为BOPP电工膜。下游客户为电容器制造商、电容器金属化膜企业和复合集流体制造商等，公司与法拉电子和鹰峰电子等国内领先薄膜电容器生产商，以及TDK、KEMET、东丽等国际领先电容膜和薄膜电容器生产商建立了稳定的合作关系  2. 锂电铜箔：据2026年5月28日互动易，公司有生产用于电池负极的铜箔基膜。" style="cursor:help;"><b>嘉德利</b></div><br><div title="[首板] 钽电容<br>靶材 | 有色金属+靶材；据2026年8月25日投资者关系活动记录表，在半导体领域，受AI和算力芯片爆发式增长影响，先进制程芯片需求激增，显著拉动半导体用钽靶材、高纯钽锭的市场需求，随着公司近年持续的科研攻关，公司生产的高纯钽粉、高纯钽锭、12英寸钽靶坯已实现全流程技术突破和产业贯通。" style="cursor:help;"><b>东方钽业</b></div></td><td><div title="[首板] 折叠屏<br>刀片电池 | 折叠屏+液冷；苹果将于9月9日发布首款折叠式手机。 8月26日晚公告，公司同意向57名激励对象授予预留股票期权32.40万份（行权价19.64元/股）及限制性股票21.60万股（授予价14.73元/股），预留授予条件已成就。  1. 折叠屏：据2025年年报，在消费电子领域，依托在高强高亮铝合金材料研发与制造工艺上的突破性成果，公司成功适配旗舰手机折叠屏中框、转轴等核心部件的严苛技术标准，并与国内外顶尖科技企业及精密加工巨头建立了深度战略合作关系，产品与服务获得客户广泛认可。  2. 液冷：据2025年年报，公司将围绕数据中心液冷系统、智算..." style="cursor:help;"><b>和胜股份</b></div></td><td><div title="[首板] PEEK<br>激光雷达 | 液冷+机器人概念；1. 液冷：据2026年8月21日公告，热管理模块是以液冷水泵、散热装置和温控阀等系列产品的模块化集成，其核心驱动组件是液冷用电子水泵，作为热交换分配单元（CDU）的主要部件，主要用于数据中心服务器、储能等领域的热管理；根据CDU应用场景，公司已开发了覆盖2.5kW～22kW功率段液冷水泵，并正在开发更高功率段的液冷水泵，本项目液冷热管理模块主要合作客户为台达、工业富联、英维克  2. 机器人概念：据2026年8月21日公告，目前，公司智能执行单元及核心零部件已经获得七腾机器人有限公司、蓝思智能机器人（长沙）有限公司、宇树科技..." style="cursor:help;"><b>美湖股份</b></div><br><div title="[首板] 智能家居<br>送转填权 | 机器人概念；据2026年半年报，报告期内公司机器人、智能产品实现核心技术突破，研发能力大幅提升，形成关键技术壁垒，完成具身机器人产品送样。据2026年7月24日公告，公司机器人相关业务已立项，产品仍处于开发阶段，短期内暂无法形成收入，预计不会对公司业绩造成重大影响。" style="cursor:help;"><b>凯迪股份</b></div><br><div title="[首板] 奇瑞产业链<br>海峡两岸 | 算力(液冷)；据2026年8月26日投资者关系活动记录表，子公司航逸科技聚焦服务器液冷、风光储能、氢能、超充、工业装备、低空经济、消费电子、AI数据中心备用电源液冷、人形机器人、高端医疗精密温控液冷等领域的非车用热管理产品研发、生产与销售，液冷泵产品覆盖6W至80kW功率范围，分为μ平台（200W以下）、S平台（200W-2kW）、M平台（2kW-10kW）和L平台（10kW以上）" style="cursor:help;"><b>飞龙股份</b></div><br><div title="[首板] 氟化工<br>化工 | 基础建设+机器人概念；1. 基础建设：据2026年半年报，公司建筑业务涵盖公路工程、市政工程、房屋建筑等多个领域，拥有公路工程施工总承包一级、市政公用工程施工总承包一级等核心资质。2026年7月，公司中标G0611川主寺至汶川段高速公路项目C1总承包松潘1#2#隧道专业分包工程，中标和签约金额7.22亿元，工期48个月，该项目是公司隧道工程专业化能力的重要体现。报告期内，公司取得电力工程施工总承包二级资质，为拓展电力、新能源等领域的施工业务奠定了资质基础  2. 机器人概念：据2025年年报，2025年7月，公司与深圳市优必选科技股份有限公司、中国民..." style="cursor:help;"><b>成都路桥</b></div></td><td><div title="[首板] 云计算<br>通信 | 金融概念(金融科技)；据2025年年报，公司是国内领先的“数字化、智能化”设备及“系统解决方案”提供商，以智能制造为支柱产业，业务涵盖银行金融电子化设备、政企政务智能设备、软件系统开发、信息化综合解决方案等多个领域。公司已形成以金融银行业软硬件一体化智能化解决方案为基础，向党务、政企、司法等非银行行业拓展定制化智能成套装备的“多行业软硬一体智能化产品解决方案供应商”模式。报告期内，公司主营业务主要分为智能制造业务和信息化综合解决方案业务。" style="cursor:help;"><b>汇金股份</b></div></td><td></td><td><div title="[首板] 奇瑞产业链<br>大飞机 | 军工(成飞概念)；据2025年9月12日投资者关系活动记录表，公司为中航工业集团下属企业，参与了以成飞、西飞为主的飞机零部件制造。" style="cursor:help;"><b>成飞集成</b></div></td><td><div title="[首板] 金属钨<br>中报增长 | 有色金属(金属钨)；据2026年7月31日晚公告，江钨装备拟向不超过35名特定对象发行股票，募资总额不超过18.98亿元，用于收购江硬公司、华茂公司、九冶公司各100%股权。江硬公司主营高性能硬质合金及相关产品；华茂公司主营钨材料，产品涵盖氧化钨、偏钨酸铵、钨粉、碳化钨粉等；九冶公司主营钽铌及其制品，形成钽铌氧化物、碳化物及合金制品等系列。本次交易旨在整合钨及钽铌产业链资源，拓宽产品品类，提升核心竞争力。" style="cursor:help;"><b>江钨装备</b></div><br><div title="[首板] 江苏省<br>年报增长 | 黄金(黄金零售)；据2026年半年度报告，公司持续深耕“艺术珠宝”赛道，依托意大利织金工艺的工艺壁垒与差异化品牌定位，在黄金市场同质化竞争中成功突围，黄金与珠宝双业务协同并进。旗下黄金系列品牌“传世金”作为黄金业务战略的核心载体，细分为“艺术馆”与“新经典”两大风格，以独特的意大利织金工艺呈现黄金高级审美；公司坚持系列化新品开发策略，聚焦镶嵌黄金增长，以强品牌印记的镶嵌类产品替代低毛利的大众克重金。" style="cursor:help;"><b>莱绅通灵</b></div><br><div title="[首板] 金属钨<br>黄金冶炼加工 | 并购重组+黄金；据2026年8月26日晚公告，湖南黄金拟通过发行股份方式购买湖南黄金集团及天岳投资集团持有的黄金天岳合计100%股权，以及湖南黄金集团持有的中南冶炼100%股权，交易价格合计43.34亿元；同时拟向不超过35名特定投资者发行股份募集配套资金不超过10.5亿元。标的公司黄金天岳主要从事万古矿区的矿权整合、勘探，以及部分金矿的采选及销售，主要产品为金精矿；中南冶炼聚焦高砷、高硫等难处理金精矿的专业化冶炼加工。" style="cursor:help;"><b>湖南黄金</b></div></td><td><div title="[首板] PTFE<br>PVDF | PTFE+中报增长；1. PTFE：据2026年半年报，近年公司在高性能氟聚合物领域的聚四氟乙烯树脂和氟橡胶方向布局的关键技术取得突破，实现了从跟跑到并跑。公司在产业链上进行了一定延伸，实现二氟一氯甲烷、四氟乙烯、六氟丙烯等中间体的自产配套。报告期内，公司四氟树脂（PTFE）产能达5.1万吨/年。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：9.01亿元，同比上年增长：39.78%。" style="cursor:help;"><b>昊华科技</b></div></td><td><div title="[11天7板] 上海市<br>股权转让 | 医药；据2025年年度股东会会议资料，公司持续聚焦抗肿瘤类药物等八大领域，核心产品为抗肿瘤类药物斑蝥酸钠系列产品，公司拥有的斑蝥酸钠原料药和注射剂为全国独家产品，市场占有率位居行业前列。" style="cursor:help;"><b>神奇制药</b></div><br><div title="[首板] AI应用<br>人工智能 | CRO+实控人变更；1. CRO：据2026年7月8日公告，公司是以小分子化药研发为主的CRO企业，与同类企业相比，无创新药药学研发，存在业务结构差异。需获得临床批件的创新药研究开发项目，自研发开始至取得临床批件完成临床试验I期前作为研究阶段，取得临床批件进入临床II期试验至取得生产批件期间作为开发阶段，资本化时点与同行业基本一致  2. 实控人变更：据2026年6月10日公告，公司控股股东由米在齐先生、米恩华先生、杨小玲女士变更为金华聚新，实际控制人变更为金华市人民政府国有资产监督管理委员会。" style="cursor:help;"><b>百花医药</b></div></td><td><div><b>花溪科技</b><br><span class="ml-tag-other">(农机)</span></div><br><div title="[首板] 有色金属<br>代糖概念 | 农业；据2025年年报，公司主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[3天2板] 年报增长<br>股权转让 | 农业；据2025年年报，公司以优质粮油、新型健康食品开发、生产、销售为主，主要涉及米、面、油、奶、休闲食品、农产品贸易等产业。主要产品有大米、面粉、面条、植物油、牛奶、休闲食品等。" style="cursor:help;"><b>金健米业</b><br><span class="ml-tag-other">(大米)</span></div><br><div title="[首板] 棉花<br>服装家纺 | 农业；据2026年半年报，公司主营业务涵盖种子及农副产品加工销售、大米与谷物加工销售、食品饮料销售、甘草制品加工销售以及肉牛养殖五大业务板块，各项业务均由公司下属专业子公司独立运营。种子及农副产品加工销售业务主要通过控股子公司塔河种业开展，经营产品涉及棉花、水稻、小麦等大田作物种子；塔河种业依托成熟的“公司+基地”模式，实现对优质棉种供应链的稳定把控，巩固了棉种业务在南疆区域市场的主导地位，棉种销售规模位居全国前列。" style="cursor:help;"><b>新农开发</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[首板] 棉花<br>风电运营商 | 棉花+中报增长；1. 棉花：据2026年半年度报告，公司皮棉业务分为自产皮棉、合作经营皮棉（贸易）及一般贸易皮棉，公司所属轧花厂通常于每年9月上旬根据公司年初下达籽棉市场采购计划，以市场价格向棉花种植户或合作社收购籽棉，经检验过磅后进入轧花厂内加工。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：1.25亿元，同比上年增长：1819.68%。" style="cursor:help;"><b>新赛股份</b><br><span class="ml-tag-other">(棉花)</span></div><br><div title="[首板] 信创<br>鸿蒙概念 | 中报增长；8月26日晚公告，2026年1-6月归属上市公司股东的净利润：4843.37万元，同比上年增长：1825.51%。" style="cursor:help;"><b>中安科</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 石油石化<br>化工 | 石油石化+中报增长；1. 石油石化：据2026年半年报，公司通过参股浙江石油化工有限公司（浙石化系公司全资子公司桐昆投资之参股公司）20%股权，搭建起从&quot;一滴油、一方气、一粒煤&quot;到&quot;一根丝、一匹布&quot;的全产业链布局，截至报告期末已具备1000万吨原油加工权益量。公司参股的浙江石油化工有限公司依托全球特大型炼化一体化装置，持续开展技术改造和工艺优化，不断提升运行效率和弹性生产能力。  2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：42.22亿元，同比上年增长：285.03%。" style="cursor:help;"><b>桐昆股份</b><br><span class="ml-tag-other">(化纤)</span></div><br><div title="[首板] 稳定币<br>送转填权 | 期货概念+香港牌照；1. 期货概念：据2026年半年报，公司从事的主要业务为期货经纪业务、财富管理业务、风险管理业务、境外金融服务业务及期货投资咨询业务等，期货经纪业务指公司接受客户委托，以自己的名义为客户进行期货交易，交易结果由客户承担的业务，分为商品期货经纪业务及金融期货经纪业务。期货经纪业务是公司的基础业务与压舱石，截至2026年6月30日，公司境内期货经纪业务客户权益规模为432.25亿元。  2. 香港牌照：据2026年8月19日中期业绩公告，子公司横华国际旗下的横华国际期货持有香港证监会第2类（期货合约交易）、第5类（就期货合约提供意..." style="cursor:help;"><b>南华期货</b><br><span class="ml-tag-other">(期货)</span></div><br><div title="[首板] 存储<br>芯片 | 并购重组+存储；据2026年7月29日公告，恒尚节能拟通过发行股份及支付现金方式购买深圳市金胜电子科技有限公司100%股权，并募集配套资金。截至公告日，本次交易的尽职调查、审计和评估等工作正在有序推进中。  并购重组+存储：据2026年7月13日公告，恒尚节能拟通过发行股份及支付现金方式购买沈嘉琦、青岛鼎量等7名交易对方持有的金胜电子100%股权，交易价格预计不超过6亿元，并拟向不超过35名特定投资者募集配套资金。标的公司主要从事存储器的研发设计、生产制造及销售。本次交易完成后，上市公司将切入存储领域，打造第二增长曲线，加快向新质生产力转型，实现新的利..." style="cursor:help;"><b>恒尚节能</b><br><span class="ml-tag-other">(并购重组)</span></div><br><div title="[首板] 供销社<br>虚拟人 | 中报增长+食品饮料；1. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：2.00亿元，同比上年增长：2.85%。  2. 食品饮料：据2026年半年报，五芳斋主营业务是以糯米食品为主导的食品研发、生产和销售，是全国首批&quot;中华老字号&quot;企业，拥有嘉兴、成都两大生产基地，共建立487家门店。食品制造业务主要产品包括粽子、月饼、青团、汤圆等节令食品，绿豆糕、桃酥、面包等烘焙食品，烧卖、馄饨、饭团等速冻食品，腊肠等休闲卤味食品，蛋制品、其他米制品等食品为一体的产品群" style="cursor:help;"><b>五芳斋</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 大飞机<br>ST摘帽 | 股权转让+军工；1. 股权转让：据2026年8月26日晚公告，立航科技控股股东、实际控制人刘随阳拟通过协议转让方式转让其持有的不超过1233.45万股（占公司总股本15.91%），原因为个人资金需求、引入战略投资者、优化公司股权结构。本次转让不会导致公司控股股东及实际控制人发生变化。  2. 军工：据2026年5月26日投资者关系活动记录表，公司主要产品为挂弹车、发动机安装车、挂架、吊舱、大型数字化对接系统及起落架组件等，产品广泛配套于我空海军现役及新一代战斗机、轰炸机及运输机。作为我国多型号地面保障设备制造商，公司参与了新中国成立70周年国庆阅..." style="cursor:help;"><b>立航科技</b><br><span class="ml-tag-other">(摘帽)</span></div><br><div title="[首板] 消费电子<br>ST摘帽 | 实控人变更+ST摘帽；1. 实控人变更：2026年8月15日公告，控股股东蔡瑞美与上海誉升签署补充协议。因2025年度利润分配实施完毕，转让价格及要约价格均由27.62元/股调整为27.54元/股；股份转让总价款由10.82亿元调整为10.79亿元。本次交易完成后，上海誉升将成为上市公司第一大股东，上市公司的控股股东将由涂木林、蔡瑞美变更为上海誉升，实际控制人由涂木林、蔡瑞美变更为袁源。  2. ST摘帽：公司股票于2026年7月1日起撤销退市风险警示，证券简称由“*ST艾艾”变更为“艾艾精工”，股票日涨跌幅限制由5%变为10%。" style="cursor:help;"><b>艾艾精工</b><br><span class="ml-tag-other">(摘帽)</span></div><br><div><b>昂瑞微-UW</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 金属钨<br>电源 | 中报增长+军工；1. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：3560.77万元，同比上年增长：5.36%。  2. 军工：据2026年半年度报告，公司主营业务为电源及相关产品、高性能特种合金材料制品及光电成像系统等军工产品的研发、生产、销售。电源及相关产品业务由全资子公司升华电源、四川甘华及控股子公司甘鑫科技承担，升华电源以模块电源系统和定制电源系统两大类产品服务于机载、舰载、弹载等多种武器平台，主要客户涵盖国内知名军工企业、军工科研院所、军工厂等；" style="cursor:help;"><b>甘化科工</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 碳汇林<br>海峡两岸 | 种植业+海峡两岸；公司地处福建省福州市，据2026年半年报，公司主要业务为造林营林、林木产品加工与销售等，其中造林营林业务包括苗木培育、林木种植及林木（苗木）产品销售，通过“林板一体化”工程为下游林产品加工业提供绿色、环保、可持续的原材料，公司目前经营林区以杉树、松树为主，已实现林业生产苗木的自给自足并有部分外销，所育苗木具有良种壮苗优势" style="cursor:help;"><b>平潭发展</b><br><span class="ml-tag-other">(林业)</span></div><br><div title="[首板] 无人驾驶<br>智能驾驶 | 中报增长；8月26日晚公告，2026年1-6月归属上市公司股东的净利润：9.73亿元，同比上年增长：45.48%。" style="cursor:help;"><b>中国重汽</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 年报增长<br>网红经济 | 农业+食品饮料；据2026年半年度报告，公司主要产品为包装食用植物油，包括菜籽油、茶油、大豆油、玉米油、葵花油、花生油及其调和油等植物油品种，其中以包装菜籽油类产品为主，主要品牌包括“道道全”、“菜子王”、“海神”、“东方山”；公司是农业产业化国家级重点龙头企业，是菜籽包装食用植物油领先品牌企业，其市场占有率名列靠前" style="cursor:help;"><b>道道全</b><br><span class="ml-tag-other">(菜籽油)</span></div><br><div title="[首板] OCS交换机<br>滤波器 | 芯片+中报增长；1. 芯片：据2026年半年报，公司服务客户包括硅光子、激光雷达、运动捕捉、高频通信、ICT等厂商；公司持续研发硅光子、微振镜、微透镜等各型MEMS芯片的生产制造工艺；截至报告期末，赛莱克斯北京MEMS量产线正在进行小批量试产MEMS-OCS等MEMS器件，对于硅光子等MEMS芯片、器件及模块，正积极从工艺开发向验证、试产、量产阶段推进。  2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：27.02亿元，同比上年增长：415612.12%。" style="cursor:help;"><b>赛微电子</b><br><span class="ml-tag-other">(业绩)</span></div></td></tr></table></div>
+    <h2 class="section-title">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">61</td><td>PCB<br>19%</td><td>光通信<br>11%</td><td>花溪科技 亚盛集团 金健米业 香江控股 天通股份 长江通信 新农开发 昊华科技 江钨装备 新赛股份 神奇制药 先导基电 中安科 京投发展 百花医药 东材科技 桐昆股份 长飞光纤 宏昌电子 合锻智能 南华期货 恒尚节能 五芳斋 立航科技 海鸥股份 美湖股份 嘉德利 艾艾精工 石英股份 莱绅通灵 三孚股份 协和电子 凯迪股份 联瑞新材 晶丰明源 昂瑞微-UW 甘化科工 汇源通信 平潭发展 中国重汽 东方钽业 嘉立创 德明利 天津普林 湖南黄金 成飞集成 星网锐捷 金字火腿 飞龙股份 成都路桥 金安国纪 和胜股份 道道全 沃特股份 日丰股份 华盛昌 汇金股份 赛微电子 英特科技 肯特股份 大普微-UW</td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">8</td><td><div class="pct-yellow">大金融<br>25%</div></td><td>其他<br>25%</td><td>湘财股份 千金药业 郴电国际 杭电股份 锦龙股份 法尔胜 凯瑞德 新农股份</td></tr><tr><td class="height-cell">3连板</td><td class="count-cell">5</td><td><div class="pct-yellow">光模块<br>20%</div></td><td>光通信<br>20%</td><td>青山纸业 万向德农 康盛股份 冀衡医药 捷荣技术</td></tr><tr><td class="height-cell">4连板</td><td class="count-cell">1</td><td><div class="pct-red">实控人变更<br>100%</div></td><td>其他<br>100%</td><td>海鸥住工</td></tr><tr><td class="height-cell">5连板</td><td class="count-cell">1</td><td><div class="pct-red">数字货币<br>100%</div></td><td>AI<br>100%</td><td>楚天龙</td></tr><tr><td class="height-cell">6连板</td><td class="count-cell">1</td><td><div class="pct-red">黄金珠宝<br>100%</div></td><td>黄金概念<br>100%</td><td>深中华A</td></tr></table><h2 class="section-title">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="8">AI算力</th><th colspan="1">机器人</th><th colspan="1">AI应用</th><th colspan="1">新能源电网</th><th colspan="1">军工航天</th><th colspan="2">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">存储</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">元件</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">金融科技</th><th class="sub-th">电力</th><th class="sub-th">无人机</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">医药</th></tr><tr><td class="row-title">6连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[6连板] 黄金冶炼加工<br>自行车 | 黄金；8月19日美国财政部宣布，将大幅扩大政府债务回购规模，这一消息推动美债收益率大幅下跌，贵金属大涨
+ 
+ 黄金：据2026年半年报，珠宝金银业务主要是公司对接下游黄金珠宝品牌企业和经销商，根据其市场和客户的产品需求，进行黄金、白银、钻石采购，然后设计、加工或委托珠宝金银加工厂进行加工，加工后的产成品经检验合格制作产品证书，并交付给下游珠宝品牌企业和经销商；公司上游原材料采购以黄金、白银、钻石为主，其中黄金主要从上海黄金交易所采购。" style="cursor:help;"><b>深中华A</b></div></td><td></td><td></td><td></td></tr><tr><td class="row-title">5连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[5连板] 数据安全<br>网络安全 | 金融科技+数字货币；1. 金融科技：据2026年半年报，公司智能硬件业务持续深耕政务服务、金融科技等核心赛道，围绕自助服务终端、柜式/便携式即时制卡设备、AI多模态交互终端等产品矩阵，持续推进信创适配与AI垂类模型技术融合，落地“硬件+大模型+云服务”综合解决方案模式，巩固在社银融合、政务便民服务领域的项目优势。
+ 
+ 2. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[4连板] 3D打印<br>海峡两岸 | 实控人变更；据2026年8月25日晚公告，海鸥住工控股股东中馀投资与博泰车联网科技（上海）股份有限公司签署协议，拟转让公司1.29亿股股份（占总股本20%）。完成后，博泰车联将成为公司控股股东，应臻恺先生将成为实际控制人。同日，中馀投资另向福清曜鸿转让3236.74万股股份（占总股本5.01%）。" style="cursor:help;"><b>海鸥住工</b><br><span class="ml-tag-other">(实控人变更)</span></div></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] 碳汇林<br>CPO/MPO | 通信(光模块)；据2026年半年度报告，子公司光电子器件为数据中心、数据通信等光纤传输、接入系统提供高速光模块产品；据2026年6月6日公告，子公司恒宝通官网已展示800G光模块及硅光相关产品，该产品还未进入量产阶段。" style="cursor:help;"><b>青山纸业</b></div></td><td><div title="[3连板] 石墨化<br>电源 | 算力(液冷)；据2026年半年报，公司液冷热管理业务以子公司云创智达为运营主体，云创智达已构建双擎液冷技术体系，自主掌握冷板式与浸没式液冷两项核心技术，相关产品及解决方案应用于智算中心、储能、新能源充电、5G通信等领域；公司数据中心液冷产品包括CPU冷板、GPU冷板、风液同源算力舱、浸没式Tank机柜、CDU、冷源设备、运维产品等，储能、充电桩等其他液冷产品包括浸没式Pack、充电桩冷机产品等。" style="cursor:help;"><b>康盛股份</b></div></td><td><div title="[3连板] 智能穿戴<br>无线耳机 | 消费电子+华为概念；8月25日，华为董事长余承东发文官宣，全新三折叠即将登场。据闽南网援引公开信息，苹果预计9月9日举行秋季特别活动，打破近20年“全系齐发”惯例
+ 
+ 消费电子+华为概念：据2025年3月6日互动易，投资者询问公司是否与华为公司合作、是否提供华为新机配件，捷荣技术回复称，公司主营业务为精密结构件、精密模具及高外观需求的硬件组件的设计、研发、制造和销售，主要为手机、消费电子、智能家居、无人机等3C行业终端品牌及ODM厂商等客户提供配套，客户受众广泛，具体客户及产品合作涉及商业保密条款" style="cursor:help;"><b>捷荣技术</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[3连板] ST摘帽<br>超跌 | 医药；据2026年半年报，公司主要从事医药制造业务，主要产品为医药中间体、原料药和制剂产品。医药中间体包括盐酸普鲁卡因、头孢西丁酸中间体、氯霉素中间体等，其中氯霉素中间体、盐酸普鲁卡因中间体等产品均占有领先的市场地位。" style="cursor:help;"><b>冀衡医药</b></div></td><td><div title="[3连板] 生物质能<br>蚂蚁概念 | 农业；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。
+ 
+ 农业：据2026年半年报，报告期内，公司从事的主要业务仍为玉米杂交种子研发、生产、销售。公司主营包括但不限于“硕秋系列”、“德单系列”等玉米杂交种的生产与销售。公司主要产品为玉米杂交种，主要用途为商品玉米种植。" style="cursor:help;"><b>万向德农</b><br><span class="ml-tag-other">(种业)</span></div></td></tr><tr><td class="row-title">2连板</td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] PCB铜箔<br>复合集流体 | 光纤概念+中报增长；据2026年半年报，浙江著名牛散章建平位列公司第三大股东，持股数2432万股
+ 
+ 1. 光纤概念：据2026年半年报，公司光通信板块主要由富春江光电及其子公司从事经营，从事光通信产业链中光纤预制棒、光纤、光缆、光通信相关设备等产品的研发、生产、销售和服务，具备光通信“光棒—光纤—光缆”一体化产业链；公司光纤产品包括G.652、G.657系列单模光纤等，报告期内光纤处于满负荷生产状态，外贸订单占比超七成，AI发展带动数据中心成为最大新增需求，光纤量价齐升
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公..." style="cursor:help;"><b>杭电股份</b></div><br><div title="[2连板] 光纤概念<br>通信 | 通信(光纤概念)；据2026年8月24日互动易，公司参股公司江苏法尔胜光电通信科技有限公司主要产品为通信用光纤预制棒、光纤及光缆。据2026年4月23日公告，公司业务不涉及“光纤”、“特种光纤”；江苏法尔胜光通信科技有限公司、江苏法尔胜光电科技有限公司均为公司控股股东下属子公司，与上市公司之间不存在股权关系，亦不存在业务往来。" style="cursor:help;"><b>法尔胜</b></div></td><td></td><td></td><td></td><td></td><td><div title="[2连板] 工业气体<br>氢能源 | 工业气体+中报增长；据百川盈孚数据，8月27日合肥宝新氩气价格持续走高，达约2650元/吨，一个月累计涨幅近96%
+ 
+ 1. 工业气体：据2026年半年报，唐山中邦工业气体有限公司系郴电国际子公司，公司持股50.50%，所属行业为化学原料和化学制品制造业（工业气体）。据2022年2月9日互动易，公司目前的气体业务主要是利用空分设备从空气中分离出氧气、氮气、氩气等气体销售
+ 
+ 2. 中报增长：8月20日晚公告，2026年1-6月归属上市公司股东的净利润：5195.94万元，同比上年增长：100.49%。" style="cursor:help;"><b>郴电国际</b></div></td><td></td><td><div title="[2连板] 存储<br>芯片 | 黄金+煤炭；1. 黄金：据2026年8月26日公告，凯瑞德拟以自有资金1.15亿元对敖汉旗龙武矿业有限责任公司进行增资及受让股权，投资后合计持有标的公司51%股东表决权，标的公司成为其控股子公司。龙武矿业主营金矿采选、铁矿选矿，拥有1.9009平方公里金矿采矿许可证（生产规模15万吨/年），目前处于停产恢复阶段。
+ 
+ 2. 煤炭：据2026年半年报，自营业务中，公司向焦煤厂、煤炭经销商等采购焦炭、焦沫以及煤炭制品存放仓库后，根据市场价格行情通过商业谈判销售以赚取价差；代理业务中，公司向洗煤厂、煤炭经销商采购客户需求的焦炭、焦末等煤种，对外销售以赚取贸易..." style="cursor:help;"><b>凯瑞德</b></div></td><td><div title="[2连板] 化工<br>中报增长 | 农业(农药)；8月26日财联社报道，近期多家国际机构预警，2026年超强厄尔尼诺事件叠加全球变暖背景下，2027年上半年可能爆发全球粮食危机。
+ 
+ 农药：据2025年年报摘要，公司所属行业为化学原料和化学制品制造业中的化学农药制造，业务范围包括化学农药制造和肥料制造；公司主要从事杀菌剂、杀虫剂为主的农药制剂、原药、中间体的研发、生产和销售。公司杀菌剂以自主创新化合物噻唑锌及其制剂产品（碧氏系列）为核心，主要作用于水稻和柑橘、桃李、瓜类、叶菜、茄果、马铃薯等大田与经济作物的病害防治" style="cursor:help;"><b>新农股份</b></div></td><td><div title="[2连板] DeepSeek<br>数字经济 | 中药+中报增长；1. 中药：据2026年半年报，公司（含子公司）主要经营活动为中西药、中药饮片的生产及销售以及中药材种植购销；公司系中药创新品牌企业，建有湖南省中药衍生品工程技术研究中心等创新平台；截至报告期末集团在研项目117个，其中中药30个，活血消异颗粒正式进入Ⅱ期临床的伦理和物资准备工作，千金宫粘方、千金养巢方开展药学研究，经典名方桃红四物汤颗粒已完成注册申报。
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：1.81亿元，同比上年增长：41.59%。" style="cursor:help;"><b>千金药业</b></div></td><td><div title="[2连板] 中报增长<br>业绩增长 | 证券+中报增长；1. 证券：据2026年8月3日互动易，2026年5月13日，公司收到上海证券交易所同意恢复审核本次交易的通知，公司及有关各方正在积极推进公司吸收合并大智慧并募集配套资金相关工作。据2025年年报，公司主营业务以证券服务业为主，其经营主体为公司全资子公司湘财证券，证券业务是为各类投资者提供专业证券服务和金融产品服务
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：5.29亿元，同比上年增长：273.74%。" style="cursor:help;"><b>湘财股份</b><br><span class="ml-tag-other">(券商)</span></div><br><div title="[2连板] 算力租赁<br>算力 | 证券+股权转让；1. 证券：据2026半年报，公司主要经营活动为证券公司业务，截至2026年6月30日，持有控股子公司中山证券67.78%股权、参股公司东莞证券20.00%股份，主要依托中山证券和东莞证券开展证券业务，业务范围涵盖经纪、投资咨询、财务顾问、承销与保荐、证券自营、资产管理、基金代销、期货IB、直接投资、融资融券等领域。
+ 
+ 2. 股权转让：据2026年8月21日晚公告，锦龙股份拟转让所持东莞证券20%股份（30,000万股），预计构成重大资产重组，交易对方尚未确定，交易价款以现金支付。" style="cursor:help;"><b>锦龙股份</b><br><span class="ml-tag-other">(转让东莞证券股份)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[首板] 云计算<br>粤港澳 | 算力+房地产；1. 算力：据2026年7月16日公告，香江控股全资子公司香江云瀚与中国移动宁夏公司签订了《互联网数据中心业务协议》，协议期限为5年，预计总支出为7.96亿元。中国移动宁夏公司将提供27MW规模的主机托管、网络接入及定制化IDC等服务。
+ 
+ 2. 房地产：据2026年半年报，公司以城市发展配套运营商为定位，构建“家居商贸+城市发展”双核心业务布局，城市发展领域从开发城市精品住宅项目到聚焦粤港澳大湾区高端精品住宅，同时积极打造自贸区综合体等高端商务项目" style="cursor:help;"><b>香江控股</b></div></td><td><div title="[首板] 海峡两岸<br>送转填权 | 液冷+核电；1. 液冷：据2025年年报，公司目前在数据中心液冷系统领域已形成三大重点在研产品矩阵，新产品主要是为满足数据中心全年不间断运行、高散热密度、严苛的节水与环保的要求进行了系统性的开发，能够灵活适配不同气候区域与客户需求，围绕数据中心对降低PUE的要求，提供高效、可靠、绿色的冷却解决方案。
+ 
+ 2. 核电：据2026年5月13日公告，公司2025年期末核电领域在手订单1.89亿元，例如公司参与了徐圩核电站一期工程冷却塔项目。" style="cursor:help;"><b>海鸥股份</b></div><br><div title="[首板] 算力<br>数据中心 | 算力(液冷)；据2026年半年报，公司产品包括高效新型壳管式换热器、同轴套管式换热器、板式换热器、降膜式换热器、蒸发式冷凝器、液冷散热器和分配器等，作为热泵、空调的核心零部件，广泛应用于采暖热水、家用商用空调、轨道交通、数据中心、工农业应用等领域。其中液冷散热器为直冷式液冷散热器，采用高换热系数的铝基材料，综合采用换热面强化、直冷、扁平流道、紊流等技术，减少热阻。" style="cursor:help;"><b>英特科技</b></div></td><td><div title="[首板] 光芯片<br>芯片 | 光芯片+并购重组；据2026年5月11日晚公告，公司拟筹划通过现金方式收购控股股东北京市基础设施投资有限公司旗下所持有的西安奇芯光电科技有限公司股权。据2023年9月12日奇芯光电官微，公司的产品聚焦于“光通信、光传感、光计算”领域，从材料开发延伸到高性能光子集成芯片设计、晶圆制造、光器件、光模块、子系统、自动化封测设备和数字化工厂，具有硅光领域的IDM全产业链能力，产品包括光开关芯片和模块、光子集成芯片等。" style="cursor:help;"><b>京投发展</b></div><br><div title="[首板] 摩尔线程概念<br>第三代半导体 | 模拟芯片+中报增长；1. 模拟芯片：据2026年半年报，晶丰明源是国内领先的电源管理芯片设计企业之一，业务分为电源管理芯片和控制驱动芯片两大类，包括LED照明驱动芯片、AC/DC电源芯片、高性能计算电源芯片、电机控制驱动芯片与充电及其他电源管理芯片五大产品线，主要产品均属于模拟芯片行业中电源管理芯片范畴
+ 
+ 2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：8654.71万元，同比上年增长：449.09%。" style="cursor:help;"><b>晶丰明源</b></div><br><div title="[首板] CPO/MPO<br>光模块 | 光芯片+食品饮料；1. 光芯片：据2026年6月18日异动公告，公司全资子公司福建金字半导体有限公司于2025年10月投资的中晟微电子（杭州）有限公司持股比例为9.0909%。据2025年12月1日互动易，中晟微电子（杭州）有限公司专注于400G/800G/1.6T及以上高速光模块核心电芯片的研发设计，涵盖TIA、Driver等高速电芯片
+ 
+ 2. 食品饮料：据2026年半年报，公司主营中式火腿、欧式发酵火腿等火腿产品，香肠、酱肉、腊肉、咸肉、烤肠、XO酱等特色肉制品，其中火腿是公司基础业务，市场占有率和品牌知名度均为行业领先；主要产品包括金..." style="cursor:help;"><b>金字火腿</b></div><br><div title="[首板] 呼吸机<br>CPO/MPO | 光模块+中报增长；1. 光模块：据2026年半年报，公司产线测试仪器聚焦光通信测试核心赛道，依托全资子公司伽蓝特核心技术积累，面向高速光模块、硅光芯片、共封装光学（CPO）等新一代光通信场景，提供从研发验证到量产测试的完整解决方案，核心产品覆盖100G至1.6T全速率测试需求，核心技术自主可控，是国内少数具备高端光通信产线测试设备规模化交付能力的厂商，产品已进入全球头部光通信厂商供应链
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：7518.54万元，同比上年增长：72.94%。" style="cursor:help;"><b>华盛昌</b></div></td><td><div title="[首板] 自主可控<br>智能穿戴 | 芯片(存储)；据2026年7月21日投资者关系活动记录表，公司企业级存储业务目前仍处于快速发展阶段，相关业务占比持续提升。公司已于第二季度启用光明工厂，目前已经进入量产交付阶段。据7月15日半年报预告，预计2026年1-6月归属于上市公司股东的净利润盈利:570,000万元至650,000万元,同比上年增长:4932.74%至5611.02%。报告期内，公司持续加大研发投入，推出了自研PCIe/SATA双模企业级SSD主控芯片，企业级存储产品竞争力与差异化优势进一步增强。同时，公司持续完善产品矩阵，深化在网络安全、工业控制等领域产品开发与应用，多款..." style="cursor:help;"><b>德明利</b></div><br><div><b>大普微-UW</b></div></td><td><div title="[首板] 电子树脂<br>聚丙烯 | 通信(电子树脂)；据2026年半年报，公司研发生产的高速电子树脂（双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等）竞争优势明显；公司生产的电子级树脂材料具备高玻璃化转变温度、低介电常数、低介质损耗、低膨胀系数等特性，是制作高性能覆铜板的三大核心主材之一，广泛应用于新一代服务器、汽车电子、通信网络等高端领域，双马来酰亚胺树脂、活性酯树脂、碳氢树脂、聚苯醚树脂等核心产品已通过国内外一线覆铜板厂商，配套应用于英伟达、华为、苹果、英特尔等主流服务器体系" style="cursor:help;"><b>东材科技</b></div><br><div title="[首板] 电子树脂<br>覆铜板 | 覆铜板+电子树脂；1. 覆铜板：据2026年半年报，公司主营产品为多层板用环氧玻璃布覆铜板、多层板用环氧玻璃布半固化片；覆铜板是印刷电路板的主要材料，可广泛应用于消费电子、网络通讯设备、智能家居电子设备、汽车电子系统、工业控制、服务器、基站乃至航空航天等领域。
+ 
+ 2. 电子树脂：据2026年半年报，公司主要从事电子级环氧树脂、覆铜板两大类产品的生产和销售，环氧树脂产品主要应用于电子级和特种用途，属于精细型，其他竞争对手大多应用于涂料级，属于泛用型；环氧树脂被用作覆铜板（CCL）的基材，为环氧树脂在电子工业耗用量最大的应用领域，半导体和集成电路的封..." style="cursor:help;"><b>宏昌电子</b></div><br><div title="[首板] CPO/MPO<br>光模块 | 通信(PCB设备)；据2025年年报，公司定制开发了层压机生产线，主要用于PCB、CCL生产工艺，公司的CCL层压机主要由热压机、冷压机、装载机、卸载机、移载车、加热系统、抽真空系统等组成，通过电气控制系统实现自动化、智能化、高效节能的目标。公司同时研制了高温PCB多层真空热压机及冷压机机组，用于高端电路板的压制。" style="cursor:help;"><b>合锻智能</b></div><br><div title="[首板] 电子布<br>非金属材料 | 芯片+电子布；1. 芯片：据2026年8月26日公告，公司半导体制品的部分产线已经满产，增加人员排班，同步开展人员招聘、设备增购，加速推进新建项目建设，当前半导体业务营收已占总营收一半；公司半导体石英制品已通过国内外多家半导体客户认证，后续将持续扩大认证范围，抢抓国产替代机遇推动业务放量。
+ 
+ 2. 电子布：据2026年半年报，公司依托长期高纯石英技术积淀，稳步布局高端电子新材料赛道，Q布专用高纯石英材料已实现小批量供货，该产品为制备Q布的关键上游原材料，顺应电子材料低介电、高频化的发展方向。" style="cursor:help;"><b>石英股份</b></div><br><div title="[首板] PCB<br>毫米波雷达 | 通信(PCB)；据2026年半年报，公司主要从事刚性印制电路板、挠性印制电路板的研发、生产、销售以及印制电路板的表面贴装业务（SMT），产品主要应用于汽车电子、高频通讯等领域。公司成立于2000年，深耕PCB行业二十余年，专注于印制电路板的研发与生产，并为部分客户提供SMT业务，是国家高新技术企业、国家级专精特新&quot;小巨人&quot;企业，连续多年入选中国电子电路行业协会（CPCA）评选的PCB百强企业。" style="cursor:help;"><b>协和电子</b></div><br><div title="[首板] PTFE<br>覆铜板 | PTFE+存储；1. PTFE：据2026年6月12日公告，联瑞新材关联方经营范围包括研发、生产和销售覆铜板、铜箔、电子级玻璃布、聚四氟乙烯系列树脂、环氧树脂等特种材料。
+ 
+ 2. 存储：据2026年8月5日互动，公司在存储领域主要提供Lowα球形二氧化硅和Lowα球形氧化铝等产品，用于DRAM、NAND、HBM等存储芯片的封装材料，产品通过封装材料厂商间接供应给存储厂家。" style="cursor:help;"><b>联瑞新材</b></div><br><div title="[首板] 3D打印<br>PCB | PCB+中报增长；1. PCB：据2026年8月27日公告，公司全资子公司先进电子（珠海）有限公司拟在珠海市斗门区富山工业区投资建设PCB、PCBA等项目在内的生产基地并扩大电子元器件购销等业务，项目计划总投资约15亿元，建设周期预计36个月。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：10.30亿元，同比上年增长：73.54%。" style="cursor:help;"><b>嘉立创</b></div><br><div title="[首板] 柔性屏<br>PCB | PCB+中报增长；1. PCB：据2026年半年度报告，公司凭借在PCB领域三十余年的技术积累和高品质交付能力，与众多世界知名品牌客户建立了长期稳定的战略合作关系，服务范围辐射全球多个国家。公司下游重点客户覆盖工业控制、汽车电子、显示面板、航空航天等多个领域，具备PCB全流程制作、多种复合工艺制造的能力，可以承接各种复杂PCB订单需求，产品覆盖刚性板各个类别，目前公司在面板PCB细分领域处于行业前两位。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：4436.15万元，同比上年增长：560.06%。" style="cursor:help;"><b>天津普林</b></div><br><div title="[首板] 玻纤<br>电子布 | 覆铜板+电子布；1. 覆铜板：据2026年7月23日投资者关系活动记录表，公司目前覆铜板年产能约为6,000万张。2026年，公司在建项目包括宁国金安扩产项目和杭州2国纪技改项目，两个项目预计均将于2026年下半年投产，宁国金安项目完工后将新增1600万张/年的产能，杭州国纪项目完工后将新增1200万张/年产能。2027年，募投项目“年产4,000万平方米高等级覆铜板项目”（约3,000万张增量）预计进入试生产阶段。
+ 
+ 2. 电子布：据2026年5月12日投资者关系活动记录表，目前，公司的覆铜板和电子玻纤布是满产满销。公司电子玻纤布的自给率在35%以..." style="cursor:help;"><b>金安国纪</b></div><br><div title="[首板] 电磁屏蔽<br>PTFE | PTFE+机器人概念；1. PTFE：据2026年8月19日投资者关系活动记录表，公司中标海洋石油工程股份有限公司PTFE滑道块项目，配套国内能源行业高端应用场景；单向拉伸PTFE薄膜通过车载功率芯片封装客户的测试，开始批量化用于封装制程离型保护膜。
+ 
+ 2. 机器人概念：据2026年半年报，公司电机定子包胶材料实现在人形机器人和工业伺服机器人等多个行业客户的导入，可降低定子包胶厚度至0.1毫米、降低绝缘层重量30%-50%，相关产品已得到机器人产业链客户认可；机器人结构件材料得到扫（拖）地机器人和除草机器人客户认可；耐磨级PEEK经多次技术迭代..." style="cursor:help;"><b>沃特股份</b></div><br><div title="[首板] PTFE<br>覆铜板 | PTFE+覆铜板；1. PTFE：据2025年年报，公司凭借较强的技术开发能力，在掌握PTFE、PEEK、改性PA等多种工程塑料性能和加工工艺的基础上，通过不断摸索，开发出PTFE耐磨系列、PTFE耐压系列、PEEK减磨系列、PEEK高温耐压系列、改性PA系列、高/低介电常数PTFE薄膜系列等，可以在某些特定方面达到单一工程塑料制品不具备的优良性能或具备更加优良的综合性能。PTFE耐磨系列在比磨损率、磨痕宽度、压缩模量和线膨胀系数等相关参数优异，公司部分密封件产品的连续工作时间从行业内的2,000小时提升到5,000小时以上
+ 
+ 2. 覆铜板：据2..." style="cursor:help;"><b>肯特股份</b></div></td><td><div title="[首板] CPO/MPO<br>光模块 | 光模块+电源；1. 光模块：据2026年7月3日互动易，公司电晶体材料突破国外垄断，8英寸铌酸锂量产填补国内空白，是光通信CPO关键光学组件的重要基础材料之一。据2025年年报，薄膜铌酸锂（TFLN）作为新一代光子集成基础材料，正以其卓越的电光性能在光模块、光引擎及光子计算三大核心应用场景中驱动产业变革。
+ 
+ 2. 电源：据2025年年报，面向数字经济和算力基础设施领域，公司产品深度切入数据中心及服务器全链路电源系统，覆盖一次电源、二次电源与三次电源模块，满足算力爆发增长下的电源升级需求。" style="cursor:help;"><b>天通股份</b></div><br><div title="[首板] 信创<br>光纤概念 | 光纤概念+中报增长；1. 光纤概念：据2026年半年度报告，长飞光纤光缆股份有限公司为上市公司参股公司，主要从事预制棒、光缆、光纤及相关产品的研究、开发；公司持有长飞光纤光缆股份有限公司14.30%股权，系该公司第二大股东，有权在董事会委派董事并参与对其财务和经营政策的决策，能够对其施加重大影响。
+ 
+ 2. 中报增长：8月24日晚公告，2026年1-6月归属上市公司股东的净利润：4.46亿元，同比上年增长：8833.11%。" style="cursor:help;"><b>长江通信</b></div><br><div title="[首板] 金属铋<br>TOPCon | 存储+金属铟；1. 存储：据2026年半年报，先导基电部分前驱体材料（如四氯化铪、二氯二氧化钼等）可用于存储芯片中高介电常数介质薄膜及功能电极层的制备，是存储电容器等核心器件新一代材料体系的组成部分；凯世通研发的国产先进制程低能大束流离子注入机Hyperion，已向国内头部12英寸逻辑与存储客户陆续交付，验证进展良好
+ 
+ 2. 金属铟：据2026年半年报，控股股东先导科技集团自有镓、锗、铟等稀散金属（产量全球领先），能够提供电子材料（如掺杂材料、前驱体、电子特气）以及工艺测试等多方面支持，为公司零部件产品研发及国产化验证提供保障。" style="cursor:help;"><b>先导基电</b></div><br><div title="[首板] 光模块<br>量子科技 | 通信(光纤概念)；据2026年5月23日投资者关系活动记录表，公司空芯光纤拥有完全自主知识产权，已实现单根光纤连续传输距离突破91公里，最低衰减系数为0.04dB/km，达到全球领先水平。目前，公司已助力国内三大运营商开通首条商用线路，全球范围内参与13个试验网项目，开通商用线路超万公里。多芯光纤能显著提升传输容量，支持超高密度的光连接，可用于包括智算中心之间及内部的光互联，能大幅减轻光缆的体积和重量，降低网络运维压力。公司已具备批量制备多芯光纤的能力，并联合运营商开通了全国首条加载业务的多芯光纤数据中心线路。" style="cursor:help;"><b>长飞光纤</b></div><br><div title="[首板] 电子气体<br>大基金二期 | 电子气体+光纤概念；1. 电子气体：据2026年半年报，电子级二氯二氢硅、电子级三氯氢硅及电子级四氯化硅均属于电子特气，主要应用于先进晶圆加工，存储芯片制造，硅外延片制造，是半导体行业的重要辅助材料。公司电子特气产品目前生产稳定，逐步推向市场并实现规模化供应。
+ 
+ 2. 光纤概念：据2026年半年报，高纯四氯化硅下游主要应用于光纤预制棒、合成石英玻璃的生产，受益于光纤通信产业景气度提高带来的需求拉动，高纯四氯化硅销量同比上涨56.37%；在高端芯棒生产方面，公司已实现对原材料要求较为苛刻的PCVD芯棒生产工艺的规模化供应，并实现了进口替代。" style="cursor:help;"><b>三孚股份</b></div><br><div title="[首板] 光模块<br>光纤概念 | 光纤概念+实控人变更；1. 光纤概念：据2026年半年报，公司主要从事光纤光缆的研发与制造，光纤光缆及相关业务主要包括研发与生产电力光缆相关的ADSS、OPGW配套光缆、预制光缆，短距离通信用气吹微缆，用于通信与状态监测的电缆光纤单元，以及塑料光纤及光缆、跳线及相关配套器件与设备等；公司光纤光缆及相关业务主要是为国家电网、南方电网等公司定制化生产电力光缆产品，其次是向装饰照明、工业控制设备、电力设备、消费电子等领域提供塑料光纤及光缆产品。
+ 
+ 2. 实控人变更：6月1日早间公告，公司拟终止2025年度向特定对象发行股票事项，向深交所申请撤回相关申请..." style="cursor:help;"><b>汇源通信</b></div><br><div title="[首板] 网络安全<br>CPO/MPO | 通信(交换机)；据2026年半年报，2026年上半年东数西算八大算力枢纽全面落地，国内云厂商资本开支持续加码，控股子公司锐捷网络面向互联网客户的数据中心交换机业务大幅增长。据2026年6月15日互动易，2025年度公司在中国以太网交换机市场占有率排名第三，数据中心交换机市场占有率排名第三。" style="cursor:help;"><b>星网锐捷</b></div><br><div title="[首板] 光纤概念<br>通信 | 通信(光纤概念)；据2026年8月17日晚公告，广东日丰电缆股份有限公司拟设立全资子公司并投资建设“年产300吨光纤预制棒、1000万芯公里光纤项目”，项目计划总投资约70,000万元（7亿元）。项目旨在依托全资子公司广东日丰新材料有限公司完成基建，并由新设全资子公司广东日丰光电科技有限公司负责运营。本次投资系公司布局通信装备组件相关产业链的重要战略举措，旨在向产业链上游延伸，助力公司实现从“线缆制造”向“线缆+核心部件”综合提供商的转型升级。" style="cursor:help;"><b>日丰股份</b></div></td><td><div title="[首板] 电阻电容<br>锂电铜箔 | 电阻电容+锂电铜箔；1. 电阻电容：据2026年5月19日招股书公告，公司的主营业务为BOPP电工膜研发、生产和销售。公司的主要产品为BOPP电工膜。下游客户为电容器制造商、电容器金属化膜企业和复合集流体制造商等，公司与法拉电子和鹰峰电子等国内领先薄膜电容器生产商，以及TDK、KEMET、东丽等国际领先电容膜和薄膜电容器生产商建立了稳定的合作关系
+ 
+ 2. 锂电铜箔：据2026年5月28日互动易，公司有生产用于电池负极的铜箔基膜。" style="cursor:help;"><b>嘉德利</b></div><br><div title="[首板] 钽电容<br>靶材 | 有色金属+靶材；据2026年8月25日投资者关系活动记录表，在半导体领域，受AI和算力芯片爆发式增长影响，先进制程芯片需求激增，显著拉动半导体用钽靶材、高纯钽锭的市场需求，随着公司近年持续的科研攻关，公司生产的高纯钽粉、高纯钽锭、12英寸钽靶坯已实现全流程技术突破和产业贯通。" style="cursor:help;"><b>东方钽业</b></div></td><td><div title="[首板] 折叠屏<br>刀片电池 | 折叠屏+液冷；苹果将于9月9日发布首款折叠式手机。
+ 8月26日晚公告，公司同意向57名激励对象授予预留股票期权32.40万份（行权价19.64元/股）及限制性股票21.60万股（授予价14.73元/股），预留授予条件已成就。
+ 
+ 1. 折叠屏：据2025年年报，在消费电子领域，依托在高强高亮铝合金材料研发与制造工艺上的突破性成果，公司成功适配旗舰手机折叠屏中框、转轴等核心部件的严苛技术标准，并与国内外顶尖科技企业及精密加工巨头建立了深度战略合作关系，产品与服务获得客户广泛认可。
+ 
+ 2. 液冷：据2025年年报，公司将围绕数据中心液冷系统、智算..." style="cursor:help;"><b>和胜股份</b></div></td><td><div title="[首板] PEEK<br>激光雷达 | 液冷+机器人概念；1. 液冷：据2026年8月21日公告，热管理模块是以液冷水泵、散热装置和温控阀等系列产品的模块化集成，其核心驱动组件是液冷用电子水泵，作为热交换分配单元（CDU）的主要部件，主要用于数据中心服务器、储能等领域的热管理；根据CDU应用场景，公司已开发了覆盖2.5kW～22kW功率段液冷水泵，并正在开发更高功率段的液冷水泵，本项目液冷热管理模块主要合作客户为台达、工业富联、英维克
+ 
+ 2. 机器人概念：据2026年8月21日公告，目前，公司智能执行单元及核心零部件已经获得七腾机器人有限公司、蓝思智能机器人（长沙）有限公司、宇树科技..." style="cursor:help;"><b>美湖股份</b></div><br><div title="[首板] 智能家居<br>送转填权 | 机器人概念；据2026年半年报，报告期内公司机器人、智能产品实现核心技术突破，研发能力大幅提升，形成关键技术壁垒，完成具身机器人产品送样。据2026年7月24日公告，公司机器人相关业务已立项，产品仍处于开发阶段，短期内暂无法形成收入，预计不会对公司业绩造成重大影响。" style="cursor:help;"><b>凯迪股份</b></div><br><div title="[首板] 奇瑞产业链<br>海峡两岸 | 算力(液冷)；据2026年8月26日投资者关系活动记录表，子公司航逸科技聚焦服务器液冷、风光储能、氢能、超充、工业装备、低空经济、消费电子、AI数据中心备用电源液冷、人形机器人、高端医疗精密温控液冷等领域的非车用热管理产品研发、生产与销售，液冷泵产品覆盖6W至80kW功率范围，分为μ平台（200W以下）、S平台（200W-2kW）、M平台（2kW-10kW）和L平台（10kW以上）" style="cursor:help;"><b>飞龙股份</b></div><br><div title="[首板] 氟化工<br>化工 | 基础建设+机器人概念；1. 基础建设：据2026年半年报，公司建筑业务涵盖公路工程、市政工程、房屋建筑等多个领域，拥有公路工程施工总承包一级、市政公用工程施工总承包一级等核心资质。2026年7月，公司中标G0611川主寺至汶川段高速公路项目C1总承包松潘1#2#隧道专业分包工程，中标和签约金额7.22亿元，工期48个月，该项目是公司隧道工程专业化能力的重要体现。报告期内，公司取得电力工程施工总承包二级资质，为拓展电力、新能源等领域的施工业务奠定了资质基础
+ 
+ 2. 机器人概念：据2025年年报，2025年7月，公司与深圳市优必选科技股份有限公司、中国民..." style="cursor:help;"><b>成都路桥</b></div></td><td><div title="[首板] 云计算<br>通信 | 金融概念(金融科技)；据2025年年报，公司是国内领先的“数字化、智能化”设备及“系统解决方案”提供商，以智能制造为支柱产业，业务涵盖银行金融电子化设备、政企政务智能设备、软件系统开发、信息化综合解决方案等多个领域。公司已形成以金融银行业软硬件一体化智能化解决方案为基础，向党务、政企、司法等非银行行业拓展定制化智能成套装备的“多行业软硬一体智能化产品解决方案供应商”模式。报告期内，公司主营业务主要分为智能制造业务和信息化综合解决方案业务。" style="cursor:help;"><b>汇金股份</b></div></td><td></td><td><div title="[首板] 奇瑞产业链<br>大飞机 | 军工(成飞概念)；据2025年9月12日投资者关系活动记录表，公司为中航工业集团下属企业，参与了以成飞、西飞为主的飞机零部件制造。" style="cursor:help;"><b>成飞集成</b></div></td><td><div title="[首板] 金属钨<br>中报增长 | 有色金属(金属钨)；据2026年7月31日晚公告，江钨装备拟向不超过35名特定对象发行股票，募资总额不超过18.98亿元，用于收购江硬公司、华茂公司、九冶公司各100%股权。江硬公司主营高性能硬质合金及相关产品；华茂公司主营钨材料，产品涵盖氧化钨、偏钨酸铵、钨粉、碳化钨粉等；九冶公司主营钽铌及其制品，形成钽铌氧化物、碳化物及合金制品等系列。本次交易旨在整合钨及钽铌产业链资源，拓宽产品品类，提升核心竞争力。" style="cursor:help;"><b>江钨装备</b></div><br><div title="[首板] 江苏省<br>年报增长 | 黄金(黄金零售)；据2026年半年度报告，公司持续深耕“艺术珠宝”赛道，依托意大利织金工艺的工艺壁垒与差异化品牌定位，在黄金市场同质化竞争中成功突围，黄金与珠宝双业务协同并进。旗下黄金系列品牌“传世金”作为黄金业务战略的核心载体，细分为“艺术馆”与“新经典”两大风格，以独特的意大利织金工艺呈现黄金高级审美；公司坚持系列化新品开发策略，聚焦镶嵌黄金增长，以强品牌印记的镶嵌类产品替代低毛利的大众克重金。" style="cursor:help;"><b>莱绅通灵</b></div><br><div title="[首板] 金属钨<br>黄金冶炼加工 | 并购重组+黄金；据2026年8月26日晚公告，湖南黄金拟通过发行股份方式购买湖南黄金集团及天岳投资集团持有的黄金天岳合计100%股权，以及湖南黄金集团持有的中南冶炼100%股权，交易价格合计43.34亿元；同时拟向不超过35名特定投资者发行股份募集配套资金不超过10.5亿元。标的公司黄金天岳主要从事万古矿区的矿权整合、勘探，以及部分金矿的采选及销售，主要产品为金精矿；中南冶炼聚焦高砷、高硫等难处理金精矿的专业化冶炼加工。" style="cursor:help;"><b>湖南黄金</b></div></td><td><div title="[首板] PTFE<br>PVDF | PTFE+中报增长；1. PTFE：据2026年半年报，近年公司在高性能氟聚合物领域的聚四氟乙烯树脂和氟橡胶方向布局的关键技术取得突破，实现了从跟跑到并跑。公司在产业链上进行了一定延伸，实现二氟一氯甲烷、四氟乙烯、六氟丙烯等中间体的自产配套。报告期内，公司四氟树脂（PTFE）产能达5.1万吨/年。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：9.01亿元，同比上年增长：39.78%。" style="cursor:help;"><b>昊华科技</b></div></td><td><div title="[11天7板] 上海市<br>股权转让 | 医药；据2025年年度股东会会议资料，公司持续聚焦抗肿瘤类药物等八大领域，核心产品为抗肿瘤类药物斑蝥酸钠系列产品，公司拥有的斑蝥酸钠原料药和注射剂为全国独家产品，市场占有率位居行业前列。" style="cursor:help;"><b>神奇制药</b></div><br><div title="[首板] AI应用<br>人工智能 | CRO+实控人变更；1. CRO：据2026年7月8日公告，公司是以小分子化药研发为主的CRO企业，与同类企业相比，无创新药药学研发，存在业务结构差异。需获得临床批件的创新药研究开发项目，自研发开始至取得临床批件完成临床试验I期前作为研究阶段，取得临床批件进入临床II期试验至取得生产批件期间作为开发阶段，资本化时点与同行业基本一致
+ 
+ 2. 实控人变更：据2026年6月10日公告，公司控股股东由米在齐先生、米恩华先生、杨小玲女士变更为金华聚新，实际控制人变更为金华市人民政府国有资产监督管理委员会。" style="cursor:help;"><b>百花医药</b></div></td><td><div><b>花溪科技</b><br><span class="ml-tag-other">(农机)</span></div><br><div title="[首板] 有色金属<br>代糖概念 | 农业；据2025年年报，公司主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[3天2板] 年报增长<br>股权转让 | 农业；据2025年年报，公司以优质粮油、新型健康食品开发、生产、销售为主，主要涉及米、面、油、奶、休闲食品、农产品贸易等产业。主要产品有大米、面粉、面条、植物油、牛奶、休闲食品等。" style="cursor:help;"><b>金健米业</b><br><span class="ml-tag-other">(大米)</span></div><br><div title="[首板] 棉花<br>服装家纺 | 农业；据2026年半年报，公司主营业务涵盖种子及农副产品加工销售、大米与谷物加工销售、食品饮料销售、甘草制品加工销售以及肉牛养殖五大业务板块，各项业务均由公司下属专业子公司独立运营。种子及农副产品加工销售业务主要通过控股子公司塔河种业开展，经营产品涉及棉花、水稻、小麦等大田作物种子；塔河种业依托成熟的“公司+基地”模式，实现对优质棉种供应链的稳定把控，巩固了棉种业务在南疆区域市场的主导地位，棉种销售规模位居全国前列。" style="cursor:help;"><b>新农开发</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[首板] 棉花<br>风电运营商 | 棉花+中报增长；1. 棉花：据2026年半年度报告，公司皮棉业务分为自产皮棉、合作经营皮棉（贸易）及一般贸易皮棉，公司所属轧花厂通常于每年9月上旬根据公司年初下达籽棉市场采购计划，以市场价格向棉花种植户或合作社收购籽棉，经检验过磅后进入轧花厂内加工。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：1.25亿元，同比上年增长：1819.68%。" style="cursor:help;"><b>新赛股份</b><br><span class="ml-tag-other">(棉花)</span></div><br><div title="[首板] 信创<br>鸿蒙概念 | 中报增长；8月26日晚公告，2026年1-6月归属上市公司股东的净利润：4843.37万元，同比上年增长：1825.51%。" style="cursor:help;"><b>中安科</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 石油石化<br>化工 | 石油石化+中报增长；1. 石油石化：据2026年半年报，公司通过参股浙江石油化工有限公司（浙石化系公司全资子公司桐昆投资之参股公司）20%股权，搭建起从&quot;一滴油、一方气、一粒煤&quot;到&quot;一根丝、一匹布&quot;的全产业链布局，截至报告期末已具备1000万吨原油加工权益量。公司参股的浙江石油化工有限公司依托全球特大型炼化一体化装置，持续开展技术改造和工艺优化，不断提升运行效率和弹性生产能力。
+ 
+ 2. 中报增长：8月25日晚公告，2026年1-6月归属上市公司股东的净利润：42.22亿元，同比上年增长：285.03%。" style="cursor:help;"><b>桐昆股份</b><br><span class="ml-tag-other">(化纤)</span></div><br><div title="[首板] 稳定币<br>送转填权 | 期货概念+香港牌照；1. 期货概念：据2026年半年报，公司从事的主要业务为期货经纪业务、财富管理业务、风险管理业务、境外金融服务业务及期货投资咨询业务等，期货经纪业务指公司接受客户委托，以自己的名义为客户进行期货交易，交易结果由客户承担的业务，分为商品期货经纪业务及金融期货经纪业务。期货经纪业务是公司的基础业务与压舱石，截至2026年6月30日，公司境内期货经纪业务客户权益规模为432.25亿元。
+ 
+ 2. 香港牌照：据2026年8月19日中期业绩公告，子公司横华国际旗下的横华国际期货持有香港证监会第2类（期货合约交易）、第5类（就期货合约提供意..." style="cursor:help;"><b>南华期货</b><br><span class="ml-tag-other">(期货)</span></div><br><div title="[首板] 存储<br>芯片 | 并购重组+存储；据2026年7月29日公告，恒尚节能拟通过发行股份及支付现金方式购买深圳市金胜电子科技有限公司100%股权，并募集配套资金。截至公告日，本次交易的尽职调查、审计和评估等工作正在有序推进中。
+ 
+ 并购重组+存储：据2026年7月13日公告，恒尚节能拟通过发行股份及支付现金方式购买沈嘉琦、青岛鼎量等7名交易对方持有的金胜电子100%股权，交易价格预计不超过6亿元，并拟向不超过35名特定投资者募集配套资金。标的公司主要从事存储器的研发设计、生产制造及销售。本次交易完成后，上市公司将切入存储领域，打造第二增长曲线，加快向新质生产力转型，实现新的利..." style="cursor:help;"><b>恒尚节能</b><br><span class="ml-tag-other">(并购重组)</span></div><br><div title="[首板] 供销社<br>虚拟人 | 中报增长+食品饮料；1. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：2.00亿元，同比上年增长：2.85%。
+ 
+ 2. 食品饮料：据2026年半年报，五芳斋主营业务是以糯米食品为主导的食品研发、生产和销售，是全国首批&quot;中华老字号&quot;企业，拥有嘉兴、成都两大生产基地，共建立487家门店。食品制造业务主要产品包括粽子、月饼、青团、汤圆等节令食品，绿豆糕、桃酥、面包等烘焙食品，烧卖、馄饨、饭团等速冻食品，腊肠等休闲卤味食品，蛋制品、其他米制品等食品为一体的产品群" style="cursor:help;"><b>五芳斋</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 大飞机<br>ST摘帽 | 股权转让+军工；1. 股权转让：据2026年8月26日晚公告，立航科技控股股东、实际控制人刘随阳拟通过协议转让方式转让其持有的不超过1233.45万股（占公司总股本15.91%），原因为个人资金需求、引入战略投资者、优化公司股权结构。本次转让不会导致公司控股股东及实际控制人发生变化。
+ 
+ 2. 军工：据2026年5月26日投资者关系活动记录表，公司主要产品为挂弹车、发动机安装车、挂架、吊舱、大型数字化对接系统及起落架组件等，产品广泛配套于我空海军现役及新一代战斗机、轰炸机及运输机。作为我国多型号地面保障设备制造商，公司参与了新中国成立70周年国庆阅..." style="cursor:help;"><b>立航科技</b><br><span class="ml-tag-other">(摘帽)</span></div><br><div title="[首板] 消费电子<br>ST摘帽 | 实控人变更+ST摘帽；1. 实控人变更：2026年8月15日公告，控股股东蔡瑞美与上海誉升签署补充协议。因2025年度利润分配实施完毕，转让价格及要约价格均由27.62元/股调整为27.54元/股；股份转让总价款由10.82亿元调整为10.79亿元。本次交易完成后，上海誉升将成为上市公司第一大股东，上市公司的控股股东将由涂木林、蔡瑞美变更为上海誉升，实际控制人由涂木林、蔡瑞美变更为袁源。
+ 
+ 2. ST摘帽：公司股票于2026年7月1日起撤销退市风险警示，证券简称由“*ST艾艾”变更为“艾艾精工”，股票日涨跌幅限制由5%变为10%。" style="cursor:help;"><b>艾艾精工</b><br><span class="ml-tag-other">(摘帽)</span></div><br><div><b>昂瑞微-UW</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 金属钨<br>电源 | 中报增长+军工；1. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：3560.77万元，同比上年增长：5.36%。
+ 
+ 2. 军工：据2026年半年度报告，公司主营业务为电源及相关产品、高性能特种合金材料制品及光电成像系统等军工产品的研发、生产、销售。电源及相关产品业务由全资子公司升华电源、四川甘华及控股子公司甘鑫科技承担，升华电源以模块电源系统和定制电源系统两大类产品服务于机载、舰载、弹载等多种武器平台，主要客户涵盖国内知名军工企业、军工科研院所、军工厂等；" style="cursor:help;"><b>甘化科工</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 碳汇林<br>海峡两岸 | 种植业+海峡两岸；公司地处福建省福州市，据2026年半年报，公司主要业务为造林营林、林木产品加工与销售等，其中造林营林业务包括苗木培育、林木种植及林木（苗木）产品销售，通过“林板一体化”工程为下游林产品加工业提供绿色、环保、可持续的原材料，公司目前经营林区以杉树、松树为主，已实现林业生产苗木的自给自足并有部分外销，所育苗木具有良种壮苗优势" style="cursor:help;"><b>平潭发展</b><br><span class="ml-tag-other">(林业)</span></div><br><div title="[首板] 无人驾驶<br>智能驾驶 | 中报增长；8月26日晚公告，2026年1-6月归属上市公司股东的净利润：9.73亿元，同比上年增长：45.48%。" style="cursor:help;"><b>中国重汽</b><br><span class="ml-tag-other">(业绩)</span></div><br><div title="[首板] 年报增长<br>网红经济 | 农业+食品饮料；据2026年半年度报告，公司主要产品为包装食用植物油，包括菜籽油、茶油、大豆油、玉米油、葵花油、花生油及其调和油等植物油品种，其中以包装菜籽油类产品为主，主要品牌包括“道道全”、“菜子王”、“海神”、“东方山”；公司是农业产业化国家级重点龙头企业，是菜籽包装食用植物油领先品牌企业，其市场占有率名列靠前" style="cursor:help;"><b>道道全</b><br><span class="ml-tag-other">(菜籽油)</span></div><br><div title="[首板] OCS交换机<br>滤波器 | 芯片+中报增长；1. 芯片：据2026年半年报，公司服务客户包括硅光子、激光雷达、运动捕捉、高频通信、ICT等厂商；公司持续研发硅光子、微振镜、微透镜等各型MEMS芯片的生产制造工艺；截至报告期末，赛莱克斯北京MEMS量产线正在进行小批量试产MEMS-OCS等MEMS器件，对于硅光子等MEMS芯片、器件及模块，正积极从工艺开发向验证、试产、量产阶段推进。
+ 
+ 2. 中报增长：8月26日晚公告，2026年1-6月归属上市公司股东的净利润：27.02亿元，同比上年增长：415612.12%。" style="cursor:help;"><b>赛微电子</b><br><span class="ml-tag-other">(业绩)</span></div></td></tr></table></div>
 
 <h2 class="section-title">📊 主线数据</h2><div class="ml-table-wrap"><table class="ml-data-table"><tr><th>方向</th><th colspan="9" class="ml-header rating-A">AI算力 (A级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">市场主流 (资金高度集中)</span></th><th colspan="3" class="ml-header rating-C">机器人 (C级) <span class="trend-tag trend-flat">→走平</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="4" class="ml-header rating-C">AI应用 (C级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th><th colspan="7" class="ml-header rating-D">新能源电网 (D级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th><th colspan="6" class="ml-header rating-D">军工航天 (D级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th><th colspan="7" class="ml-header rating-B">周期资源 (B级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th><th colspan="2" class="ml-header rating-B">医药 (B级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th></tr><tr><th>分支</th><td class="sub-cell rating-D">PCB<br><small>D级</small></td><td class="sub-cell rating-D">元件<br><small>D级</small></td><td class="sub-cell rating-B">光通信<br><small>B级</small></td><td class="sub-cell rating-E">半导体<br><small>E级</small></td><td class="sub-cell rating-D">存储<br><small>D级</small></td><td class="sub-cell rating-C">消费电子<br><small>C级</small></td><td class="sub-cell rating-D">液冷<br><small>D级</small></td><td class="sub-cell rating-D">算力<br><small>D级</small></td><td class="sub-cell rating-E">芯片<br><small>E级</small></td><td class="sub-cell rating-E">PEEK<br><small>E级</small></td><td class="sub-cell rating-E">减速器<br><small>E级</small></td><td class="sub-cell rating-B">机器人<br><small>B级</small></td><td class="sub-cell rating-D">AI应用<br><small>D级</small></td><td class="sub-cell rating-E">传媒<br><small>E级</small></td><td class="sub-cell rating-D">智能驾驶<br><small>D级</small></td><td class="sub-cell rating-B+">金融科技<br><small>B+级</small></td><td class="sub-cell rating-D">储能<br><small>D级</small></td><td class="sub-cell rating-E">光伏<br><small>E级</small></td><td class="sub-cell rating-E">核电<br><small>E级</small></td><td class="sub-cell rating-E">氢能<br><small>E级</small></td><td class="sub-cell rating-D">电力<br><small>D级</small></td><td class="sub-cell rating-E">电网<br><small>E级</small></td><td class="sub-cell rating-E">风电<br><small>E级</small></td><td class="sub-cell rating-E">低空经济<br><small>E级</small></td><td class="sub-cell rating-D">军工<br><small>D级</small></td><td class="sub-cell rating-E">卫星<br><small>E级</small></td><td class="sub-cell rating-E">无人机<br><small>E级</small></td><td class="sub-cell rating-E">航天<br><small>E级</small></td><td class="sub-cell rating-NA">船舶<br><small>—</small></td><td class="sub-cell rating-D">化工<br><small>D级</small></td><td class="sub-cell rating-E">新材料<br><small>E级</small></td><td class="sub-cell rating-A">有色<br><small>A级</small></td><td class="sub-cell rating-E">油气<br><small>E级</small></td><td class="sub-cell rating-D">煤炭<br><small>D级</small></td><td class="sub-cell rating-E">航运<br><small>E级</small></td><td class="sub-cell rating-E">黑色<br><small>E级</small></td><td class="sub-cell rating-B">创新药<br><small>B级</small></td><td class="sub-cell rating-A">医药<br><small>A级</small></td></tr></table></div>
 

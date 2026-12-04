@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="94c764d064dc8ed3"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="9f6179f06843d55f"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-09-04">
 <script type="application/json" id="report-integrity">{"market_date":"2026-09-04","metrics":{"chinese_name_coverage":100.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth"],"price_coverage_pct":100.0,"quadrant_rows":54,"quality_disclosures":["breadth: price_cache / 2026-09-04"],"representative_rows":24},"report_date":"2026-09-04","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -191,54 +191,113 @@
     }
 </style>
 <!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
-   主线强度追踪终端 · OpenBB Borderless Zinc Design System
-   默认：深炭锌灰终端 (Dark Zinc-950) · 顶部一键切换：高对比纸感浅色 (Light Zinc)
-   核心克制：去重边框与霓虹光晕，以微表面阶梯层级 + 等宽右对齐数值 + 语义克制替代装饰
+   主线强度追踪终端 · Ant Design 5.x 紧凑金融工作台设计系统
+   默认：Ant Design 经典浅色工作台 (#f5f5f5 画布 + #ffffff 纯白卡片 + #1677ff 拂晓蓝)
+   支持：顶部 Segmented 一键切换 Ant Design Dark 暗黑算法 (#141414 + #1f1f1f)
+   规范：Ant Card / Statistic / Alert / Tag / Table Compact + A股红涨绿跌
    ========================================================================== */
 
 html[data-report-theme="mainline"] {
-  color-scheme: dark;
-  --rt-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --rt-font-mono: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  color-scheme: light;
+  --rt-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --rt-font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, "JetBrains Mono", monospace;
 
-  /* Dark Palette: OpenBB Zinc */
-  --rt-bg: #09090b;
-  --rt-surface: #111114;
-  --rt-card: #16161a;
-  --rt-well: #0d0d10;
-  --rt-soft: #1d1d22;
-  --rt-hover: #27272e;
-  --rt-border: rgba(255, 255, 255, 0.08);
-  --rt-border-strong: rgba(255, 255, 255, 0.14);
-  --rt-divider: rgba(255, 255, 255, 0.055);
+  /* Ant Design 5.x Seed & Alias Tokens (Light Default) */
+  --ant-color-primary: #1677ff;
+  --ant-color-primary-text: #0958d9;
+  --ant-color-primary-btn: #0958d9;
+  --ant-color-primary-btn-hover: #003eb3;
+  --ant-color-primary-hover: #4096ff;
+  --ant-color-primary-active: #0958d9;
+  --ant-color-primary-bg: #e6f4ff;
+  --ant-color-primary-bg-hover: #d6e4ff;
+  --ant-color-primary-text-hover: #003eb3;
+  --ant-color-primary-border: #91caff;
 
-  --rt-text: #f4f4f5;
-  --rt-text-sec: #d4d4d8;
-  --rt-muted: #a1a1aa;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #f5f5f5;
+  --ant-color-bg-container: #ffffff;
+  --ant-color-bg-elevated: #ffffff;
+  --ant-color-fill-alter: #fafafa;
+  --ant-color-fill-tertiary: rgba(0, 0, 0, 0.04);
+  --ant-color-fill-secondary: rgba(0, 0, 0, 0.06);
 
-  /* Semantic & Terminal Accents (严格克制，保留A股红涨绿跌) */
-  --rt-link: #38bdf8;
-  --rt-link-soft: rgba(56, 189, 248, 0.12);
-  --rt-link-border: rgba(56, 189, 248, 0.30);
+  --ant-color-border: #d9d9d9;
+  --ant-color-border-secondary: #f0f0f0;
 
-  --rt-up: #f43f5e;
-  --rt-up-soft: rgba(244, 63, 94, 0.12);
-  --rt-red: #f43f5e;
-  --rt-down: #10b981;
-  --rt-down-soft: rgba(16, 185, 129, 0.12);
-  --rt-warn: #f59e0b;
-  --rt-warn-soft: rgba(245, 158, 11, 0.12);
+  --ant-color-text: rgba(0, 0, 0, 0.88);
+  --ant-color-text-secondary: rgba(0, 0, 0, 0.65);
+  --ant-color-text-tertiary: #595959;
 
-  /* Preserve dark stage for pastel SVG wordclouds */
-  --rt-wc-bg: #121216;
-  --rt-wc-border: rgba(255, 255, 255, 0.09);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.03), 0 1px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px 0 rgba(0, 0, 0, 0.02);
+  --ant-shadow-control: 0 2px 0 rgba(0, 0, 0, 0.02);
+  --ant-radius: 6px;
+  --ant-radius-lg: 8px;
 
-  /* Bridge legacy inline variables across all report modules */
+  /* A股语义色（Ant Design 5.x Dust Red / Polar Green / Gold / Purple，确保白底>=4.5:1） */
+  --ant-red: #cf1322;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: #fff1f0;
+  --ant-red-border: #ffa39e;
+
+  --ant-volcano: #ad2102;
+  --ant-volcano-bg: #fff2e8;
+  --ant-volcano-border: #ffbb96;
+
+  --ant-green: #237804;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: #f6ffed;
+  --ant-green-border: #b7eb8f;
+
+  --ant-cyan: #08979c;
+  --ant-cyan-bg: #e6fffb;
+  --ant-cyan-border: #87e8de;
+
+  --ant-gold: #874d00;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: #fffbe6;
+  --ant-gold-border: #ffe58f;
+
+  --ant-purple: #531dab;
+  --ant-purple-bg: #f9f0ff;
+  --ant-purple-border: #d3adf7;
+
+  /* 桥接全站既有 --rt-* 变量 */
+  --rt-bg: var(--ant-color-bg-layout);
+  --rt-surface: var(--ant-color-bg-container);
+  --rt-card: var(--ant-color-bg-elevated);
+  --rt-well: var(--ant-color-fill-alter);
+  --rt-soft: var(--ant-color-fill-alter);
+  --rt-hover: var(--ant-color-primary-bg);
+  --rt-border: var(--ant-color-border-secondary);
+  --rt-border-strong: var(--ant-color-border);
+  --rt-divider: var(--ant-color-border-secondary);
+
+  --rt-text: var(--ant-color-text);
+  --rt-text-sec: var(--ant-color-text-secondary);
+  --rt-muted: var(--ant-color-text-tertiary);
+  --rt-dim: var(--ant-color-text-tertiary);
+
+  --rt-link: var(--ant-color-primary-text);
+  --rt-link-soft: var(--ant-color-primary-bg);
+  --rt-link-border: var(--ant-color-primary-border);
+
+  --rt-up: var(--ant-red);
+  --rt-up-soft: var(--ant-red-bg);
+  --rt-red: var(--ant-red);
+  --rt-down: var(--ant-green);
+  --rt-down-soft: var(--ant-green-bg);
+  --rt-warn: var(--ant-gold);
+  --rt-warn-soft: var(--ant-gold-bg);
+
+  --rt-wc-bg: #141414;
+  --rt-wc-border: #303030;
+
+  /* 兼容历史页面变量 */
   --bg: var(--rt-bg);
   --bg-color: var(--rt-bg);
   --bg-primary: var(--rt-bg);
   --bg-main: var(--rt-bg);
+  --bg-secondary: var(--rt-well);
   --surface: var(--rt-surface);
   --card: var(--rt-surface);
   --card-bg: var(--rt-surface);
@@ -248,72 +307,95 @@ html[data-report-theme="mainline"] {
   --soft: var(--rt-soft);
   --line: var(--rt-border);
   --border-color: var(--rt-border);
+  --border-subtle: var(--rt-border);
   --text: var(--rt-text);
   --text-primary: var(--rt-text);
   --text-main: var(--rt-text);
   --text-bright: var(--rt-text);
   --text-white: var(--rt-text);
-  --text-secondary: var(--rt-muted);
+  --text-secondary: var(--rt-text-sec);
   --text-sub: var(--rt-muted);
-  --bg-secondary: var(--rt-well);
-  --border-subtle: var(--rt-border);
   --muted: var(--rt-muted);
   --accent-blue: var(--rt-link);
   --accent-red: var(--rt-up);
   --accent-red-deep: var(--rt-text);
   --accent-green: var(--rt-down);
+  --accent-yellow: var(--rt-warn);
   --accent-gold: var(--rt-warn);
   --red: var(--rt-up);
   --green: var(--rt-down);
   --amber: var(--rt-warn);
   --up: var(--rt-up);
   --down: var(--rt-down);
-  --glass-blur: blur(10px);
+  --glass-blur: none;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] {
-  color-scheme: light;
-  --rt-bg: #f8fafc;
-  --rt-surface: #ffffff;
-  --rt-card: #ffffff;
-  --rt-well: #f1f5f9;
-  --rt-soft: #eef2f6;
-  --rt-hover: #e2e8f0;
-  --rt-border: rgba(15, 23, 42, 0.09);
-  --rt-border-strong: rgba(15, 23, 42, 0.17);
-  --rt-divider: rgba(15, 23, 42, 0.06);
+/* Ant Design 5.x Dark Algorithm Tokens */
+html[data-report-theme="mainline"][data-color-mode="dark"] {
+  color-scheme: dark;
+  --ant-color-primary: #1668dc;
+  --ant-color-primary-text: #4096ff;
+  --ant-color-primary-hover: #3c89e8;
+  --ant-color-primary-active: #1554ad;
+  --ant-color-primary-bg: #111a2c;
+  --ant-color-primary-bg-hover: #15325b;
+  --ant-color-primary-text-hover: #69b1ff;
+  --ant-color-primary-border: #15325b;
 
-  --rt-text: #09090b;
-  --rt-text-sec: #27272a;
-  --rt-muted: #52525b;
-  --rt-dim: #71717a;
+  --ant-color-bg-layout: #0d0d0d;
+  --ant-color-bg-container: #141414;
+  --ant-color-bg-elevated: #1f1f1f;
+  --ant-color-fill-alter: #1d1d1d;
+  --ant-color-fill-tertiary: rgba(255, 255, 255, 0.06);
+  --ant-color-fill-secondary: rgba(255, 255, 255, 0.10);
 
-  --rt-link: #0284c7;
-  --rt-link-soft: rgba(2, 132, 199, 0.10);
-  --rt-link-border: rgba(2, 132, 199, 0.30);
+  --ant-color-border: #424242;
+  --ant-color-border-secondary: #303030;
 
-  --rt-up: #dc2626;
-  --rt-up-soft: rgba(220, 38, 38, 0.08);
-  --rt-red: #dc2626;
-  --rt-down: #059669;
-  --rt-down-soft: rgba(5, 150, 105, 0.09);
-  --rt-warn: #b45309;
-  --rt-warn-soft: rgba(180, 83, 9, 0.10);
+  --ant-color-text: rgba(255, 255, 255, 0.88);
+  --ant-color-text-secondary: rgba(255, 255, 255, 0.72);
+  --ant-color-text-tertiary: rgba(255, 255, 255, 0.56);
 
-  /* Wordcloud SVGs contain bright pastel ink calibrated for #161b22 */
-  --rt-wc-bg: #141418;
-  --rt-wc-border: rgba(15, 23, 42, 0.14);
+  --ant-shadow-card: 0 1px 2px 0 rgba(0, 0, 0, 0.35), 0 1px 6px -1px rgba(0, 0, 0, 0.25);
+  --ant-shadow-control: none;
+
+  --ant-red: #ff7875;
+  --ant-red-solid: #ff4d4f;
+  --ant-red-bg: rgba(255, 77, 79, 0.14);
+  --ant-red-border: rgba(255, 77, 79, 0.36);
+
+  --ant-volcano: #ff9c6e;
+  --ant-volcano-bg: rgba(250, 84, 28, 0.14);
+  --ant-volcano-border: rgba(250, 84, 28, 0.36);
+
+  --ant-green: #73d13d;
+  --ant-green-solid: #52c41a;
+  --ant-green-bg: rgba(82, 196, 26, 0.14);
+  --ant-green-border: rgba(82, 196, 26, 0.36);
+
+  --ant-cyan: #36cfc9;
+  --ant-cyan-bg: rgba(19, 194, 194, 0.14);
+  --ant-cyan-border: rgba(19, 194, 194, 0.36);
+
+  --ant-gold: #ffc53d;
+  --ant-gold-solid: #faad14;
+  --ant-gold-bg: rgba(250, 173, 20, 0.14);
+  --ant-gold-border: rgba(250, 173, 20, 0.36);
+
+  --ant-purple: #b37feb;
+  --ant-purple-bg: rgba(114, 46, 209, 0.16);
+  --ant-purple-border: rgba(179, 127, 235, 0.36);
 }
 
-/* Global reset & typographic precision */
+/* Global Reset & Typography */
 html[data-report-theme="mainline"],
 html[data-report-theme="mainline"] body {
-  background: var(--rt-bg) !important;
-  color: var(--rt-text) !important;
+  background: var(--ant-color-bg-layout) !important;
+  color: var(--ant-color-text) !important;
   font-family: var(--rt-font-sans) !important;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
-  line-height: 1.62;
-  letter-spacing: -0.005em;
+  line-height: 1.5714;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -326,70 +408,69 @@ html[data-report-theme="mainline"] *::after {
 }
 
 html[data-report-theme="mainline"] ::selection {
-  background: rgba(56, 189, 248, 0.28);
-  color: var(--rt-text);
+  background: var(--ant-color-primary-bg);
+  color: var(--ant-color-primary-text);
 }
 
 html[data-report-theme="mainline"] :focus-visible {
-  outline: 2px solid var(--rt-link) !important;
-  outline-offset: 2px;
+  outline: 2px solid var(--ant-color-primary) !important;
+  outline-offset: 1px;
 }
 
-/* Subtle terminal scrollbars */
 html[data-report-theme="mainline"] ::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-track {
-  background: var(--rt-bg);
+  background: transparent;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.28);
+  background: rgba(140, 140, 140, 0.35);
   border-radius: 999px;
 }
 html[data-report-theme="mainline"] ::-webkit-scrollbar-thumb:hover {
-  background: rgba(161, 161, 170, 0.48);
+  background: rgba(140, 140, 140, 0.55);
 }
 
-/* Container width rhythm */
+/* Layout Containers */
+html[data-report-theme="mainline"] .wrapper,
 html[data-report-theme="mainline"] .container,
 html[data-report-theme="mainline"] .wrap,
 html[data-report-theme="mainline"] main {
-  max-width: 1420px;
+  max-width: 1320px;
   margin-left: auto;
   margin-right: auto;
   overflow-wrap: anywhere;
 }
 
-/* Headings: Neutral crisp ink, zero heavy left border stripe or red-flooded headers */
+/* Ant Design Typography Hierarchy */
 html[data-report-theme="mainline"] h1,
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] h3,
 html[data-report-theme="mainline"] h4 {
   font-family: var(--rt-font-sans);
-  letter-spacing: -0.018em;
+  color: var(--ant-color-text);
   text-wrap: balance;
 }
 
 html[data-report-theme="mainline"] h1 {
-  color: var(--rt-text) !important;
-  font-size: clamp(22px, 2.3vw, 28px);
-  font-weight: 700;
-  line-height: 1.24;
+  color: var(--ant-color-text) !important;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
   text-shadow: none !important;
 }
 
 html[data-report-theme="mainline"] h2,
 html[data-report-theme="mainline"] .section-title {
-  color: var(--rt-text) !important;
-  font-size: 17px !important;
-  font-weight: 650 !important;
-  line-height: 1.38 !important;
-  margin: 34px 0 14px !important;
+  color: var(--ant-color-text) !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.5 !important;
+  margin: 20px 0 12px !important;
   padding: 0 0 10px 0 !important;
   border: none !important;
-  border-left: none !important;
-  border-bottom: 1px solid var(--rt-border) !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
   background: transparent !important;
   box-shadow: none !important;
   display: flex;
@@ -398,41 +479,59 @@ html[data-report-theme="mainline"] .section-title {
 }
 
 html[data-report-theme="mainline"] h3 {
-  color: var(--rt-text) !important;
-  font-size: 14.5px;
+  color: var(--ant-color-text) !important;
+  font-size: 15px;
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 html[data-report-theme="mainline"] a {
-  color: var(--rt-link);
+  color: var(--ant-color-primary-text);
+  transition: color 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+html[data-report-theme="mainline"] a:hover {
+  color: var(--ant-color-primary-hover);
 }
 
-/* Scroll targets under sticky nav */
 html[data-report-theme="mainline"] section[id],
 html[data-report-theme="mainline"] [id^="sec-"],
 html[data-report-theme="mainline"] h2[id] {
-  scroll-margin-top: 76px;
+  scroll-margin-top: 72px;
 }
 
-/* Top Navigation Dock (Unified Glass Zinc Utility Bar - higher specificity to beat body styles) */
+/* Ant Design Card & Global Surface Normalization */
+html[data-report-theme="mainline"] .card,
+html[data-report-theme="mainline"] .panel,
+html[data-report-theme="mainline"] .summary-card,
+html[data-report-theme="mainline"] .conclusion-card,
+html[data-report-theme="mainline"] .chart-container,
+html[data-report-theme="mainline"] .sub-tracks-drawer,
+html[data-report-theme="mainline"] .section-card,
+html[data-report-theme="mainline"] .box,
+html[data-report-theme="mainline"] .ant-card,
+html[data-report-theme="mainline"] .qt-concl-card {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  color: var(--ant-color-text) !important;
+}
+
+/* Top Navigation Dock (Ant Card + Ant Default Buttons) */
 html[data-report-theme="mainline"]:root body .top-nav,
 html[data-report-theme="mainline"] .report-nav,
 html[data-report-theme="mainline"] .topbar,
 html[data-report-theme="mainline"] .nav-bar,
 html[data-report-theme="mainline"] header.nav,
 html[data-report-theme="mainline"] body > nav {
-  background: color-mix(in srgb, var(--rt-surface) 92%, transparent) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  backdrop-filter: blur(12px);
-  box-shadow: none !important;
-  margin: 0 auto 14px !important;
-  padding: 8px 14px !important;
-}
-
-html[data-report-theme="mainline"]:root body .top-nav {
-  max-width: 1420px;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  backdrop-filter: none !important;
+  margin: 0 auto 12px !important;
+  padding: 10px 14px !important;
+  max-width: 1320px;
 }
 
 html[data-report-theme="mainline"] .top-nav-pills,
@@ -441,7 +540,7 @@ html[data-report-theme="mainline"] .nav-links {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a,
@@ -451,24 +550,25 @@ html[data-report-theme="mainline"] body > nav a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 30px;
-  padding: 4px 10px !important;
-  border-radius: 6px !important;
-  border: 1px solid var(--rt-border) !important;
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
-  font-weight: 550 !important;
+  min-height: 32px;
+  padding: 4px 12px !important;
+  border-radius: var(--ant-radius) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  box-shadow: var(--ant-shadow-control) !important;
+  transition: all 180ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"]:root body .top-nav a:hover,
 html[data-report-theme="mainline"] .report-nav a:hover,
 html[data-report-theme="mainline"] body > nav a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
 
@@ -476,198 +576,149 @@ html[data-report-theme="mainline"]:root body .top-nav a.active,
 html[data-report-theme="mainline"] .top-nav .nav-item.active,
 html[data-report-theme="mainline"] .top-nav span[style*="rgba(88,166,255"],
 html[data-report-theme="mainline"] .report-nav a.active {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
-  font-weight: 650 !important;
-}
-
-html[data-report-theme="mainline"] .top-nav .nav-title,
-html[data-report-theme="mainline"] .top-nav-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   font-weight: 600 !important;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
 }
 
-/* Segmented Dark / Light Theme Switcher */
+html[data-report-theme="mainline"] .top-nav > .qt-theme-switch {
+  grid-column: 1 / -1;
+  justify-self: end;
+}
+
+/* Ant Design Segmented Light/Dark Theme Switcher */
 html[data-report-theme="mainline"] .qt-theme-switch {
   display: inline-flex;
   align-items: center;
   gap: 2px;
   padding: 2px;
-  border-radius: 8px;
-  background: var(--rt-well);
-  border: 1px solid var(--rt-border);
+  border-radius: var(--ant-radius);
+  background: var(--ant-color-fill-tertiary);
+  border: 1px solid var(--ant-color-border-secondary);
   flex-shrink: 0;
   margin-left: auto;
 }
 
 html[data-report-theme="mainline"] .qt-theme-switch.qt-theme-floating {
   position: fixed;
-  top: 12px;
-  right: 16px;
+  top: 14px;
+  right: 18px;
   z-index: 9999;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+  background: var(--ant-color-bg-elevated);
+  border-color: var(--ant-color-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn {
   appearance: none;
   border: 1px solid transparent;
   background: transparent;
-  color: var(--rt-muted);
+  color: var(--ant-color-text-secondary);
   font-family: var(--rt-font-sans);
-  font-size: 11.5px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 500;
   line-height: 1;
-  padding: 6px 10px;
-  border-radius: 6px;
+  padding: 5px 10px;
+  border-radius: 4px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  gap: 5px;
+  transition: all 160ms cubic-bezier(0.645, 0.045, 0.355, 1);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn:hover {
-  color: var(--rt-text);
-  background: var(--rt-soft);
+  color: var(--ant-color-text);
+  background: var(--ant-color-fill-tertiary);
 }
 
 html[data-report-theme="mainline"] .qt-theme-btn[aria-pressed="true"] {
-  background: var(--rt-surface);
-  color: var(--rt-text);
-  border-color: var(--rt-border-strong);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text);
+  font-weight: 600;
+  border-color: transparent;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
 }
 
-/* Masthead / Dashboard Header */
-html[data-report-theme="mainline"] .dashboard-header {
-  max-width: 1420px;
-  margin: 0 auto 18px !important;
-  padding: 16px 20px !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  text-align: left !important;
-  box-shadow: none !important;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header h1 {
-  margin: 0 !important;
-  font-size: 22px !important;
-  color: var(--rt-text) !important;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-html[data-report-theme="mainline"] .dashboard-header .nav-links,
-html[data-report-theme="mainline"] .dashboard-header .meta-row {
+/* Ant Design Pro PageHeader (.dashboard-header) */
+html[data-report-theme="mainline"]:root body .dashboard-header {
+  max-width: 1320px;
+  margin: 0 auto 14px !important;
+  padding: 12px 18px !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
   justify-content: flex-start !important;
-  color: var(--rt-muted) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 12px !important;
+  flex-wrap: wrap !important;
+  gap: 10px 14px !important;
+  text-align: left !important;
 }
 
-html[data-report-theme="mainline"] .dashboard-header .nav-links a,
-html[data-report-theme="mainline"] .dashboard-header .nav-links span {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  border-radius: 6px !important;
-  padding: 4px 10px !important;
-  font-family: var(--rt-font-sans);
-  font-size: 12px !important;
-}
-
-/* In-Page Quick Directory (.report-toc) */
-html[data-report-theme="mainline"] .report-toc {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 10px 14px !important;
-  margin: 12px 0 18px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .report-toc strong {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-html[data-report-theme="mainline"] .report-toc a {
+html[data-report-theme="mainline"]:root body .dashboard-header h1 {
+  margin: 0 !important;
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
   display: inline-flex;
   align-items: center;
-  min-height: 28px;
-  padding: 3px 10px !important;
-  border-radius: 6px !important;
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12px !important;
+  gap: 8px;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry {
+  margin: 0 !important;
+}
+
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px !important;
+  font-size: 13px !important;
   font-weight: 500 !important;
+  line-height: 1.5 !important;
+  border-radius: var(--ant-radius) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
   text-decoration: none !important;
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  transition: all 180ms ease;
 }
 
-html[data-report-theme="mainline"] .report-toc a:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .research-subpage-entry a:hover {
+  border-color: var(--ant-color-primary-hover) !important;
+  background: var(--ant-color-primary-bg-hover, #d6e4ff) !important;
+  color: var(--ant-color-primary-text-hover, #003eb3) !important;
 }
 
-/* OpenBB Borderless Surface Panels & Cards (No Glowing Halos, No Thick Side Bars) */
-html[data-report-theme="mainline"] .card,
-html[data-report-theme="mainline"] .panel,
-html[data-report-theme="mainline"] .summary-card,
-html[data-report-theme="mainline"] .conclusion-card,
-html[data-report-theme="mainline"] .chart-container,
-html[data-report-theme="mainline"] .sub-tracks-drawer,
-html[data-report-theme="mainline"] .section-card,
-html[data-report-theme="mainline"] .box {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] .summary-card:hover {
-  transform: none !important;
-  border-color: var(--rt-border-strong) !important;
-  background: var(--rt-card) !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .label {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+  margin: 0 0 0 auto !important;
   font-size: 12px !important;
-  font-weight: 500 !important;
-}
-
-html[data-report-theme="mainline"] .summary-card .value {
+  color: var(--ant-color-text-tertiary) !important;
   font-family: var(--rt-font-mono);
-  font-variant-numeric: tabular-nums;
 }
 
-/* Enforce <=1px borders on cards/callouts to satisfy Craft Floor */
+html[data-report-theme="mainline"]:root body .dashboard-header .subtitle + .qt-theme-switch,
+html[data-report-theme="mainline"]:root body .dashboard-header .qt-theme-switch {
+  margin-left: 4px !important;
+}
+
+/* Enforce Craft Floor: <=1px Borders, Zero Glowing Box Shadows */
 html[data-report-theme="mainline"] [style*="border-left:4px"],
 html[data-report-theme="mainline"] [style*="border-left: 4px"],
 html[data-report-theme="mainline"] [style*="border-left:5px"],
 html[data-report-theme="mainline"] [style*="border-left: 5px"],
 html[data-report-theme="mainline"] [style*="border-left:3px"],
 html[data-report-theme="mainline"] [style*="border-left: 3px"],
+html[data-report-theme="mainline"] .verdict,
 html[data-report-theme="mainline"] .r-body,
 html[data-report-theme="mainline"] .fp-block-title,
+html[data-report-theme="mainline"] .dbd-card h3,
 html[data-report-theme="mainline"] .dbd-card h4,
+html[data-report-theme="mainline"] .dbd-section-title,
 html[data-report-theme="mainline"] .dbd-pb-title,
 html[data-report-theme="mainline"] .dbd-pb-cmd,
 html[data-report-theme="mainline"] .phase {
@@ -676,201 +727,246 @@ html[data-report-theme="mainline"] .phase {
 
 html[data-report-theme="mainline"] [style*="box-shadow: 0 0"],
 html[data-report-theme="mainline"] [style*="box-shadow:0 0"] {
-  box-shadow: none !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
-/* Decision Dashboard (.dbd-*) OpenBB Terminal Polish */
+/* Ant Design Decision Dashboard (.dbd-*) */
 html[data-report-theme="mainline"] .dbd-wrap {
-  margin: 18px 0 28px !important;
+  margin: 0 0 16px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-hero {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
-  border-radius: 10px !important;
-  padding: 18px 22px !important;
-  box-shadow: none !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
-  border-bottom: none !important;
-  margin: 0 0 6px !important;
-  padding: 0 !important;
-  color: var(--rt-text) !important;
-  font-size: 20px !important;
-  font-weight: 700 !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
-html[data-report-theme="mainline"] .dbd-desc {
-  color: var(--rt-text-sec) !important;
-  border-top-color: var(--rt-divider) !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-right {
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-radius: 8px !important;
-  padding: 10px 16px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-label {
-  color: var(--rt-muted) !important;
-  font-size: 11px !important;
-  font-weight: 600;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-pos-value {
-  color: var(--rt-text) !important;
-  font-family: var(--rt-font-mono);
-  font-size: 20px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-hero .dbd-win {
-  color: var(--rt-warn) !important;
+html[data-report-theme="mainline"] .dbd-headline {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 html[data-report-theme="mainline"] .dbd-hbox,
 html[data-report-theme="mainline"] .dbd-card,
+html[data-report-theme="mainline"] .dbd-plan-compact,
 html[data-report-theme="mainline"] .dbd-playbook,
 html[data-report-theme="mainline"] details.dbd-evidence {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  box-shadow: none !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
+/* Ant Alert/Callout Style Primary Headline Card */
 html[data-report-theme="mainline"] .dbd-hbox-primary {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  border-top: 2px solid var(--dbd-sc, var(--rt-link)) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  background-image: linear-gradient(180deg, var(--ant-color-primary-bg) 0%, var(--ant-color-bg-container) 78px) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hlbl {
+  color: var(--ant-color-primary-text) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
 }
 
 html[data-report-theme="mainline"] .dbd-hbig {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+html[data-report-theme="mainline"] .dbd-hsub {
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-pos-value,
+html[data-report-theme="mainline"] .dbd-pos-pill {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  padding: 2px 10px !important;
+  border-radius: 4px !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+}
+
+/* Gauge Card (Ant Progress Style) */
+html[data-report-theme="mainline"] .dbd-gauge-wrap .dbd-hlbl {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-track {
+  height: 8px !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #ff4d4f 0%, #faad14 48%, #52c41a 100%) !important;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-pin {
+  background: var(--ant-color-text) !important;
+  box-shadow: 0 0 0 2px var(--ant-color-bg-container), 0 1px 4px rgba(0, 0, 0, 0.35) !important;
+  border-radius: 2px;
+}
+
+html[data-report-theme="mainline"] .dbd-gauge-legend {
+  color: var(--ant-color-text-tertiary) !important;
+}
+
+/* Ant Statistic Cards (.dbd-grid / .dbd-card) */
+html[data-report-theme="mainline"] .dbd-card {
+  padding: 12px 14px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-card h3,
+html[data-report-theme="mainline"] .dbd-card h4 {
+  border-left: none !important;
+  border-left-width: 0 !important;
+  padding-left: 0 !important;
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  margin-bottom: 4px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-hsub,
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  color: var(--rt-text-sec) !important;
+html[data-report-theme="mainline"] .dbd-hsub span {
+  font-size: 13px !important;
 }
 
-html[data-report-theme="mainline"] .dbd-pb-cmd {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 7px !important;
-}
-
-html[data-report-theme="mainline"] .dbd-card h4 {
-  border-left: none !important;
-  padding-left: 0 !important;
-  color: var(--rt-muted) !important;
-  font-size: 11.5px !important;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi {
   font-family: var(--rt-font-mono);
-  color: var(--rt-text) !important;
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
+  line-height: 1.3;
 }
 
 html[data-report-theme="mainline"] .dbd-kpi.dbd-red {
-  color: var(--rt-up) !important;
+  color: var(--ant-red) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-green {
-  color: var(--rt-down) !important;
+  color: var(--ant-green) !important;
 }
 html[data-report-theme="mainline"] .dbd-kpi.dbd-yellow {
-  color: var(--rt-warn) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .dbd-kpi.dbd-blue {
+  color: var(--ant-color-primary-text) !important;
 }
 
-html[data-report-theme="mainline"]:root body .dbd-pb-title {
+html[data-report-theme="mainline"] .dbd-hint {
+  color: var(--ant-color-text-tertiary) !important;
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"] .dbd-section-title {
   border-left: none !important;
   border-left-width: 0 !important;
   padding-left: 0 !important;
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .dbd-scen.dbd-base {
-  box-shadow: none !important;
-  border: 1px solid var(--dbd-sc, var(--rt-link)) !important;
+/* Standalone Dashboard Hero Compatibility */
+html[data-report-theme="mainline"] .dbd-hero {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left h2 {
+  border-bottom: none !important;
+  margin: 0 0 4px !important;
+  padding: 0 !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-left .dbd-sub,
+html[data-report-theme="mainline"] .dbd-desc {
+  color: var(--ant-color-text-secondary) !important;
+  border-top-color: var(--ant-color-border-secondary) !important;
+}
+html[data-report-theme="mainline"] .dbd-hero .dbd-right {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-/* Wordclouds: Always maintain calibrated dark stage for pastel inks */
-html[data-report-theme="mainline"] [data-wc-stage],
-html[data-report-theme="mainline"] .wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  border-radius: 10px !important;
-  color: #f4f4f5 !important;
-}
-html[data-report-theme="mainline"] [data-wc-stage] h3,
-html[data-report-theme="mainline"] [data-wc-stage] h4,
-html[data-report-theme="mainline"] [data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
-}
-
-/* Tables: Crisp borderless horizontal hairlines + dense scannability */
+/* Ant Design Compact Bordered Tables */
 html[data-report-theme="mainline"] .table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   max-width: 100%;
-  border-radius: 8px;
+  border-radius: var(--ant-radius-lg);
 }
 
 html[data-report-theme="mainline"] table {
   width: 100%;
   border-collapse: collapse;
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   font-variant-numeric: tabular-nums;
-  border-radius: 8px;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg);
   overflow: hidden;
 }
 
+html[data-report-theme="mainline"]:root body table th,
 html[data-report-theme="mainline"] thead th,
 html[data-report-theme="mainline"] th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
-  border-bottom: 1px solid var(--rt-border-strong) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
   font-weight: 600 !important;
-  font-size: 11.5px !important;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  padding: 9px 10px !important;
+  font-size: 12.5px !important;
+  padding: 9px 12px !important;
   white-space: nowrap;
 }
 
+html[data-report-theme="mainline"] thead th:last-child,
+html[data-report-theme="mainline"] th:last-child,
+html[data-report-theme="mainline"] tbody td:last-child,
+html[data-report-theme="mainline"] td:last-child {
+  border-right: none !important;
+}
+
 html[data-report-theme="mainline"] td {
-  border-bottom: 1px solid var(--rt-divider) !important;
-  color: var(--rt-text-sec) !important;
-  font-size: 12.5px;
-  padding: 8px 10px !important;
+  border: none !important;
+  border-bottom: 1px solid var(--ant-color-border-secondary) !important;
+  border-right: 1px solid var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+  font-size: 13px;
+  padding: 8px 12px !important;
   vertical-align: middle;
 }
 
-html[data-report-theme="mainline"] tbody tr:hover td {
-  background: var(--rt-hover) !important;
-}
-
-/* Override global legacy tr:nth-child(2n) { background:#1b2128 } in both Dark & Light modes */
 html[data-report-theme="mainline"]:root body table tr,
 html[data-report-theme="mainline"]:root body table tr:nth-child(2n),
 html[data-report-theme="mainline"]:root body table tr:nth-child(even),
 html[data-report-theme="mainline"]:root body table tr:nth-child(odd) {
   background: transparent !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:nth-child(even) td {
-  background: color-mix(in srgb, var(--rt-soft) 50%, transparent) !important;
+  background: color-mix(in srgb, var(--ant-color-fill-alter) 65%, transparent) !important;
 }
+
 html[data-report-theme="mainline"]:root body table tbody tr:hover td {
-  background: var(--rt-hover) !important;
+  background: var(--ant-color-primary-bg) !important;
 }
-html[data-report-theme="mainline"]:root body table th {
-  background: var(--rt-soft) !important;
-  color: var(--rt-muted) !important;
+
+html[data-report-theme="mainline"] tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+html[data-report-theme="mainline"] td b {
+  color: var(--ant-color-text);
+  font-weight: 600;
 }
 
 html[data-report-theme="mainline"] td.report-num,
@@ -881,234 +977,136 @@ html[data-report-theme="mainline"] th.report-num {
 }
 
 html[data-report-theme="mainline"] .echelon-table .height-cell {
-  background: var(--rt-soft) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-primary-text) !important;
   font-family: var(--rt-font-mono);
+  font-weight: 600 !important;
 }
 
-html[data-report-theme="mainline"] .matrix-table .sub-th {
-  background: var(--rt-well) !important;
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"] .r-body {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-
-/* Status Chips & Trend Tags */
+/* Ant Design Tag Chips (.rating-item, .pct-red, .pct-yellow, .badge, .f-tag, .qt-chip) */
 html[data-report-theme="mainline"] .rating-bar {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-}
-html[data-report-theme="mainline"] .rating-tag,
-html[data-report-theme="mainline"] .lb-item,
-html[data-report-theme="mainline"] .lb-tab {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"] .lb-tab.active {
-  background: var(--rt-up) !important;
-  border-color: var(--rt-up) !important;
-  color: #ffffff !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-bottom: 12px !important;
+  gap: 8px !important;
 }
 
-/* Specialized Subpage Hub Cards (Screenshot 5 Upgrade) */
-html[data-report-theme="mainline"] .bottom-subpage-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 12px;
-  margin: 14px 0 22px;
-}
-
-html[data-report-theme="mainline"] .hub-card {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  padding: 16px 18px !important;
-  box-shadow: none !important;
-  transition: border-color 140ms ease, background-color 140ms ease;
-}
-
-html[data-report-theme="mainline"] .hub-card:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
-  transform: none !important;
-}
-
-html[data-report-theme="mainline"] .hub-card::before {
-  height: 2px !important;
-  opacity: 0.85;
-}
-
-html[data-report-theme="mainline"] .hub-card h3 {
-  color: var(--rt-text) !important;
-  font-size: 15px !important;
-  margin: 0 0 6px !important;
-}
-
-html[data-report-theme="mainline"] .hub-card p {
-  color: var(--rt-muted) !important;
-  font-size: 12.5px !important;
-  line-height: 1.55 !important;
-}
-
-html[data-report-theme="mainline"] .hub-card-btn {
+html[data-report-theme="mainline"] .rating-item {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 100%;
-  margin-top: 10px;
-  padding: 7px 12px !important;
-  border-radius: 7px !important;
-  background: var(--rt-soft) !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  gap: 6px;
+  padding: 3px 10px !important;
+  border-radius: 4px !important;
   font-size: 12.5px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  border: 1px solid var(--ant-color-border) !important;
+  background: var(--ant-color-fill-alter) !important;
+  color: var(--ant-color-text) !important;
+}
+
+html[data-report-theme="mainline"] .rating-item.rating-S {
+  background: var(--ant-red-bg) !important;
+  border-color: var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
   font-weight: 600 !important;
-  text-decoration: none !important;
-  box-shadow: none !important;
-  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+html[data-report-theme="mainline"] .rating-item.rating-A {
+  background: var(--ant-volcano-bg) !important;
+  border-color: var(--ant-volcano-border) !important;
+  color: var(--ant-volcano) !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-B\+,
+html[data-report-theme="mainline"] .rating-item.rating-B {
+  background: var(--ant-cyan-bg) !important;
+  border-color: var(--ant-cyan-border) !important;
+  color: var(--ant-cyan) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-C {
+  background: var(--ant-gold-bg) !important;
+  border-color: var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+}
+html[data-report-theme="mainline"] .rating-item.rating-D,
+html[data-report-theme="mainline"] .rating-item.rating-E,
+html[data-report-theme="mainline"] .rating-item.rating-N {
+  background: var(--ant-color-fill-alter) !important;
+  border-color: var(--ant-color-border) !important;
+  color: var(--ant-color-text-secondary) !important;
 }
 
-html[data-report-theme="mainline"] .hub-card-btn:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+html[data-report-theme="mainline"] .trend-tag {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin-left: 2px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .trend-up {
+  color: var(--ant-red) !important;
+}
+html[data-report-theme="mainline"] .trend-down {
+  color: var(--ant-green) !important;
+}
+html[data-report-theme="mainline"] .trend-flat {
+  color: var(--ant-color-text-tertiary) !important;
 }
 
-/* Subpage Conclusions & Legacy Inline Surface Bridges (Dark & Light Parity) */
-html[data-report-theme="mainline"] [style*="background:#0d1117"],
-html[data-report-theme="mainline"] [style*="background: #0d1117"],
-html[data-report-theme="mainline"] [style*="background:#0b0f19"],
-html[data-report-theme="mainline"] [style*="background:#0f141c"],
-html[data-report-theme="mainline"] [style*="background:#010409"],
-html[data-report-theme="mainline"] [style*="background:#090e15"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text) !important;
+html[data-report-theme="mainline"] .echelon-table .pct-red {
+  background: var(--ant-red-bg) !important;
+  border: 1px solid var(--ant-red-border) !important;
+  color: var(--ant-red) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
+}
+html[data-report-theme="mainline"] .echelon-table .pct-yellow {
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
+  color: var(--ant-gold) !important;
+  font-weight: 600 !important;
+  border-radius: 4px !important;
 }
 
-html[data-report-theme="mainline"] [style*="background:#161b22"],
-html[data-report-theme="mainline"] [style*="background: #161b22"],
-html[data-report-theme="mainline"] [style*="background:#111620"],
-html[data-report-theme="mainline"] [style*="background:rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22,27,34"],
-html[data-report-theme="mainline"] [style*="background: rgba(22, 27, 34"],
-html[data-report-theme="mainline"] [style*="background:rgba(0,0,0,0.5)"],
-html[data-report-theme="mainline"] [style*="background: rgba(0,0,0,0.5)"] {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"] .qt-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px !important;
+  line-height: 1.45 !important;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  background: var(--ant-color-fill-alter);
+  border: 1px solid var(--ant-color-border);
+  color: var(--ant-color-text-secondary);
 }
 
-html[data-report-theme="mainline"] [style*="background:#1c2128"],
-html[data-report-theme="mainline"] [style*="background: #1c2128"],
-html[data-report-theme="mainline"] [style*="background:#21262d"],
-html[data-report-theme="mainline"] [style*="background: #21262d"],
-html[data-report-theme="mainline"] [style*="background:#182637"],
-html[data-report-theme="mainline"] [style*="background:#192a40"] {
-  background: var(--rt-soft) !important;
+/* Main Report Section Cards */
+html[data-report-theme="mainline"] #sec-mainline-echelon-card,
+html[data-report-theme="mainline"] #sec-tactics-recap-section,
+html[data-report-theme="mainline"] #sec-baotuan-cb-summary {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
+  padding: 16px 18px !important;
+  margin-bottom: 14px !important;
 }
 
-html[data-report-theme="mainline"] [style*="border:1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #21262d"],
-html[data-report-theme="mainline"] [style*="border-color:#30363d"],
-html[data-report-theme="mainline"] [style*="border:1px solid #527a9c"],
-html[data-report-theme="mainline"] [style*="border: 1px solid #54718f"] {
-  border-color: var(--rt-border) !important;
+/* Wordclouds: Always maintain dark stage if rendered on standalone pages */
+html[data-report-theme="mainline"]:root body div[data-wc-stage],
+html[data-report-theme="mainline"]:root body section[data-wc-stage],
+html[data-report-theme="mainline"]:root body div.wc-stage {
+  background: var(--rt-wc-bg) !important;
+  border: 1px solid var(--rt-wc-border) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: rgba(255, 255, 255, 0.88) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #f0f6fc"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#dbe7f3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #e6edf3"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #c9d1d9"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e0e0e0"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8eef5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e6edf5"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="background:#0d1117"] b[style*="color:#fff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [data-wc-preserve-skip] {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#b1bac4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #8b949e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#9aa7b4"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #9aa7b4"] {
-  color: var(--rt-muted) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #58a6ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79b8ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#79c0ff"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#00cccc"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-plate {
-  color: var(--rt-link) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#bc8cff"] {
-  color: #7c3aed !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffcc00"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ffd700"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e3b341"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#d29922"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f0883e"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#e8b66a"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-name {
-  color: var(--rt-warn) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff8888"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#ff7b72"],
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#f85149"],
-html[data-report-theme="mainline"][data-color-mode="light"] .fp-stop {
-  color: var(--rt-up) !important;
-}
-
-/* Hot Theme Section (.hot-theme-section) dual-mode overrides */
-html[data-report-theme="mainline"]:root body .hot-theme-section {
-  --ht-bg: var(--rt-surface) !important;
-  --ht-card: var(--rt-well) !important;
-  --ht-line: var(--rt-border) !important;
-  --ht-text: var(--rt-text-sec) !important;
-  --ht-accent: var(--rt-link) !important;
-  --ht-muted: var(--rt-muted) !important;
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-radius: 10px !important;
-  color: var(--rt-text-sec) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section h2,
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card h3,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-verdict {
-  color: var(--rt-text) !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .learned-theme-card,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-focus-item,
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-thesis {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  border-left-width: 1px !important;
-}
-html[data-report-theme="mainline"]:root body .hot-theme-section .theme-follow {
-  color: var(--rt-muted) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .learned-theme-card header span,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-metric,
-html[data-report-theme="mainline"][data-color-mode="light"] .hot-theme-section .theme-cooling b {
-  color: var(--rt-warn) !important;
-}
-
-/* Portal Page (.wrap / publish_site.py) dual-mode overrides */
+/* Portal Page (.wrap / publish_site.py) Ant Design Upgrade */
 html[data-report-theme="mainline"]:root body .hero,
 html[data-report-theme="mainline"]:root body .verdict,
 html[data-report-theme="mainline"]:root body .dashboard-entry,
@@ -1116,201 +1114,251 @@ html[data-report-theme="mainline"]:root body .dragon-entry,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"],
 html[data-report-theme="mainline"]:root body div[style*="linear-gradient"]:not(.dbd-gauge-track):not([data-wc-stage]),
 html[data-report-theme="mainline"]:root body section[style*="linear-gradient"] {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
   border-left-width: 1px !important;
-  box-shadow: none !important;
+  border-radius: var(--ant-radius-lg) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
+
 html[data-report-theme="mainline"]:root body .dashboard-entry:hover,
 html[data-report-theme="mainline"]:root body .dragon-entry:hover,
 html[data-report-theme="mainline"]:root body a[style*="linear-gradient"]:hover {
-  background: var(--rt-card) !important;
-  border-color: var(--rt-border-strong) !important;
+  border-color: var(--ant-color-primary-border) !important;
+  background: var(--ant-color-bg-container) !important;
   transform: none !important;
 }
+
+html[data-report-theme="mainline"]:root body .btn {
+  background: var(--ant-color-primary-btn, #0958d9) !important;
+  color: #ffffff !important;
+  border-radius: var(--ant-radius) !important;
+  font-weight: 500 !important;
+  box-shadow: 0 2px 0 rgba(5, 145, 255, 0.1) !important;
+}
+html[data-report-theme="mainline"]:root body .btn:hover {
+  background: var(--ant-color-primary-btn-hover, #003eb3) !important;
+  color: #ffffff !important;
+}
+
 html[data-report-theme="mainline"]:root body .day {
-  background: var(--rt-surface) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .day:hover {
-  background: var(--rt-link-soft) !important;
-  border-color: var(--rt-link-border) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
 }
+
 html[data-report-theme="mainline"]:root body .de-title,
+html[data-report-theme="mainline"]:root body .verdict-stance,
 html[data-report-theme="mainline"]:root body .verdict-head,
 html[data-report-theme="mainline"]:root body .verdict-play,
 html[data-report-theme="mainline"]:root body .verdict-reads b,
 html[data-report-theme="mainline"]:root body .hero-info .date {
-  color: var(--rt-text) !important;
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-stance {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-play b {
+  color: var(--ant-color-primary-text) !important;
+}
+html[data-report-theme="mainline"]:root body .verdict-reads {
+  border-top-color: var(--ant-color-border-secondary) !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"]:root body .badge {
+  border-radius: 4px !important;
+  font-weight: 500 !important;
+}
+html[data-report-theme="mainline"]:root body .badge.ok {
+  color: var(--ant-green) !important;
+  background: var(--ant-green-bg) !important;
+  border: 1px solid var(--ant-green-border) !important;
+}
+html[data-report-theme="mainline"]:root body .badge.warn {
+  color: var(--ant-gold) !important;
+  background: var(--ant-gold-bg) !important;
+  border: 1px solid var(--ant-gold-border) !important;
 }
 html[data-report-theme="mainline"]:root body .de-label,
 html[data-report-theme="mainline"]:root body .de-right {
-  color: var(--rt-link) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 html[data-report-theme="mainline"]:root body .de-sub,
 html[data-report-theme="mainline"]:root body .tagline,
-html[data-report-theme="mainline"]:root body .hero-info .sub {
-  color: var(--rt-muted) !important;
+html[data-report-theme="mainline"]:root body .hero-info .label,
+html[data-report-theme="mainline"]:root body .hero-info .sub,
+html[data-report-theme="mainline"]:root body .verdict-label,
+html[data-report-theme="mainline"]:root body .month-label,
+html[data-report-theme="mainline"]:root body .section-title,
+html[data-report-theme="mainline"]:root body .empty,
+html[data-report-theme="mainline"]:root body footer {
+  color: var(--ant-color-text-tertiary) !important;
+}
+html[data-report-theme="mainline"]:root body .de-label,
+html[data-report-theme="mainline"]:root body .de-sub,
+html[data-report-theme="mainline"]:root body .verdict-label {
+  font-size: 12px !important;
 }
 
-/* Re-apply subtle borderless spacing & clean conclusion cards */
-html[data-report-theme="mainline"] .qt-concl-card {
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border);
-  border-radius: 10px;
-  padding: 16px 18px;
-}
-
-html[data-report-theme="mainline"] .qt-concl-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 10px;
-}
-
-html[data-report-theme="mainline"] .qt-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 600;
-  background: var(--rt-soft);
-  border: 1px solid var(--rt-border);
-  color: var(--rt-text-sec);
-}
-
-/* Keep crowding opportunity links readable */
-html[data-report-theme="mainline"] #sec-crowding-opportunity > a {
-  display: inline-flex;
-  align-items: center;
-  padding: 6px 12px;
-  border-radius: 8px;
-  background: var(--rt-surface);
-  border: 1px solid var(--rt-border-strong);
-  font-weight: 600;
-  text-decoration: none;
-}
-
-/* Daily Fupan Section + Recap + Next-Day Plan + Zhao Subpage Parity */
+/* Subpages Compatibility: Daily Fupan, Plan, Zhao, Chan, Hot Theme, Crowding */
 html[data-report-theme="mainline"]:root body .daily-fupan-section,
 html[data-report-theme="mainline"]:root body .trend-regime,
 html[data-report-theme="mainline"]:root body .phase-resonance-block,
 html[data-report-theme="mainline"]:root body .law-card,
 html[data-report-theme="mainline"]:root body .summary-item,
-html[data-report-theme="mainline"]:root body .top-part-navigator {
-  background: var(--rt-surface) !important;
+html[data-report-theme="mainline"]:root body .top-part-navigator,
+html[data-report-theme="mainline"]:root body .hot-theme-section {
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
-  box-shadow: none !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text-secondary) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .top-part-navigator a {
-  background: var(--rt-well) !important;
-  border: 1px solid var(--rt-border) !important;
-  color: var(--rt-text-sec) !important;
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border) !important;
+  border-radius: var(--ant-radius) !important;
+  color: var(--ant-color-text) !important;
 }
-
 html[data-report-theme="mainline"]:root body .top-part-navigator a:hover {
-  background: var(--rt-hover) !important;
-  border-color: var(--rt-border-strong) !important;
-  color: var(--rt-text) !important;
+  border-color: var(--ant-color-primary-hover) !important;
+  color: var(--ant-color-primary-text) !important;
 }
 
 html[data-report-theme="mainline"]:root body .part-banner {
-  background: var(--rt-surface) !important;
+  background: var(--ant-color-bg-container) !important;
   background-image: none !important;
-  border: 1px solid var(--rt-border-strong) !important;
-  border-top: 2px solid var(--rt-link) !important;
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .hero-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .sec-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .part-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .law-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .chart-title,
-html[data-report-theme="mainline"][data-color-mode="light"] .stock-name,
-html[data-report-theme="mainline"][data-color-mode="light"] .card .v,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-val,
-html[data-report-theme="mainline"][data-color-mode="light"] .sum-action-box {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] .part-subtitle,
-html[data-report-theme="mainline"][data-color-mode="light"] .top-part-navigator {
-  color: var(--rt-muted) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text) !important;
+  box-shadow: var(--ant-shadow-card) !important;
 }
 
 html[data-report-theme="mainline"]:root body .nav-cur {
-  background: var(--rt-link-soft) !important;
-  border: 1px solid var(--rt-link-border) !important;
-  color: var(--rt-link) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border: 1px solid var(--ant-color-primary-border) !important;
+  color: var(--ant-color-primary-text) !important;
+  border-radius: var(--ant-radius) !important;
 }
 
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.red {
-  color: var(--rt-up) !important;
-  background: var(--rt-up-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.blue {
-  color: var(--rt-link) !important;
-  background: var(--rt-link-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.amber {
-  color: var(--rt-warn) !important;
-  background: var(--rt-warn-soft) !important;
-}
-html[data-report-theme="mainline"][data-color-mode="light"] .f-tag.green {
-  color: var(--rt-down) !important;
-  background: var(--rt-down-soft) !important;
-}
-
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *),
-html[data-report-theme="mainline"][data-color-mode="light"] [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#ff"]):not([data-wc-stage] *) {
-  color: var(--rt-text) !important;
-}
-
-html[data-report-theme="mainline"] [style*="background:#30363d"],
-html[data-report-theme="mainline"] [style*="background: #30363d"],
-html[data-report-theme="mainline"] [style*="background:rgba(48,54,61"],
-html[data-report-theme="mainline"] [style*="background: rgba(48, 54, 61"],
-html[data-report-theme="mainline"] [style*="background:rgba(13,17,23"],
-html[data-report-theme="mainline"] [style*="background: rgba(13, 17, 23"] {
-  background: var(--rt-well) !important;
-  color: var(--rt-text-sec) !important;
+/* Light-Mode Fallback Guards for Standalone Subpage Inline Dark Styles */
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #0d1117"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0b0f19"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#0f141c"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#010409"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#090e15"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #161b22"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#111620"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22,27,34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: rgba(22, 27, 34"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #1c2128"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background: #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:#30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="background:rgba(13,17,23"] {
+  background: var(--ant-color-bg-container) !important;
+  color: var(--ant-color-text) !important;
 }
 
-/* Highest specificity guard for dark wordcloud stages & inner concept strip */
-html[data-report-theme="mainline"]:root body div[data-wc-stage],
-html[data-report-theme="mainline"]:root body section[data-wc-stage],
-html[data-report-theme="mainline"]:root body div.wc-stage {
-  background: var(--rt-wc-bg) !important;
-  border: 1px solid var(--rt-wc-border) !important;
-  color: #f4f4f5 !important;
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #30363d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border:1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border: 1px solid #21262d"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="border-color:#30363d"] {
+  border-color: var(--ant-color-border-secondary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] h3,
-html[data-report-theme="mainline"]:root body div[data-wc-stage] summary {
-  color: #f4f4f5 !important;
-  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #f0f6fc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#dbe7f3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #e6edf3"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #c9d1d9"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e0e0e0"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8eef5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e6edf5"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .hero-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .sec-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .part-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .law-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .chart-title,
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .stock-name {
+  color: var(--ant-color-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] {
-  background: #18181f !important;
-  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b1bac4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #8b949e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#9aa7b4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #9aa7b4"] {
+  color: var(--ant-color-text-tertiary) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] h4 {
-  color: #38bdf8 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #58a6ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79b8ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#79c0ff"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#8ab4f8"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#00cccc"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#a78bfa"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#b9a5f4"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-plate {
+  color: var(--ant-color-primary-text) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span {
-  background: #0d0d10 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#bc8cff"] {
+  color: var(--ant-purple) !important;
 }
-html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="margin-top:15px"] span b {
-  color: #f4f4f5 !important;
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#3fb950"] {
+  color: var(--ant-green) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff4444"] {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 10px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size:11px"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="font-size: 11px"] {
+  font-size: 12px !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffcc00"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ffd700"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e3b341"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#d29922"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f0883e"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#e8b66a"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-name {
+  color: var(--ant-gold) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff8888"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#ff7b72"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#f85149"],
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) .fp-stop {
+  color: var(--ant-red) !important;
+}
+
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:#fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *),
+html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *) {
+  color: var(--ant-color-text) !important;
 }
 
 /* Mobile Responsive Layout */
@@ -1318,32 +1366,20 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"] body {
     padding: 10px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header {
-    padding: 14px 14px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header {
+    padding: 12px 14px !important;
   }
-  html[data-report-theme="mainline"] .dashboard-header h1 {
-    font-size: 19px !important;
+  html[data-report-theme="mainline"]:root body .dashboard-header .subtitle {
+    margin-left: 0 !important;
   }
   html[data-report-theme="mainline"] .top-nav {
     padding: 8px 10px !important;
-    gap: 8px !important;
+    gap: 6px !important;
   }
   html[data-report-theme="mainline"] .top-nav a,
   html[data-report-theme="mainline"] .report-nav a {
     padding: 4px 8px !important;
-    font-size: 11.5px !important;
-  }
-  html[data-report-theme="mainline"] .qt-theme-btn {
-    padding: 5px 8px;
-    font-size: 11px;
-  }
-  html[data-report-theme="mainline"] h2,
-  html[data-report-theme="mainline"] .section-title {
-    font-size: 15.5px !important;
-    margin: 24px 0 12px !important;
-  }
-  html[data-report-theme="mainline"] .bottom-subpage-grid {
-    grid-template-columns: 1fr;
+    font-size: 12px !important;
   }
   html[data-report-theme="mainline"] .summary-grid,
   html[data-report-theme="mainline"] .dbd-grid,
@@ -1357,7 +1393,7 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
   html[data-report-theme="mainline"],
   html[data-report-theme="mainline"] body {
     background: #ffffff !important;
-    color: #111827 !important;
+    color: #141414 !important;
   }
   html[data-report-theme="mainline"] .top-nav,
   html[data-report-theme="mainline"] .report-nav,
@@ -1366,47 +1402,39 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     display: none !important;
   }
   html[data-report-theme="mainline"] .card,
-  html[data-report-theme="mainline"] .summary-card,
-  html[data-report-theme="mainline"] .dbd-hero,
+  html[data-report-theme="mainline"] .dbd-hbox,
   html[data-report-theme="mainline"] .dbd-card,
-  html[data-report-theme="mainline"] .hub-card {
-    background: #ffffff !important;
-    border: 1px solid #d1d5db !important;
+  html[data-report-theme="mainline"] .dbd-plan-compact {
+    border: 1px solid #d9d9d9 !important;
     box-shadow: none !important;
-    break-inside: avoid;
-  }
-  html[data-report-theme="mainline"] table {
-    break-inside: auto;
-  }
-  html[data-report-theme="mainline"] tr {
     break-inside: avoid;
   }
 }
 </style><script id="mainline-theme-controller">(function(){
-  var KEY='qt_theme_mode';
+  var KEY='qt_ant_theme_mode';
   function getMode(){
     try{
       var saved=localStorage.getItem(KEY);
       if(saved==='light'||saved==='dark') return saved;
     }catch(e){}
-    return 'dark';
+    return 'light';
   }
   function setRootMode(mode){
-    var m=(mode==='light')?'light':'dark';
+    var m=(mode==='dark')?'dark':'light';
     document.documentElement.setAttribute('data-color-mode',m);
     document.documentElement.style.colorScheme=m;
     return m;
   }
   function styleECharts(mode){
     if(typeof echarts==='undefined'||typeof echarts.getInstanceByDom!=='function') return;
-    var isLight=(mode==='light');
-    var bg=isLight?'#ffffff':'#111114';
-    var txt=isLight?'#09090b':'#f4f4f5';
-    var muted=isLight?'#52525b':'#a1a1aa';
-    var axisLine=isLight?'rgba(15,23,42,0.16)':'rgba(255,255,255,0.12)';
-    var splitLine=isLight?'rgba(15,23,42,0.08)':'rgba(255,255,255,0.06)';
-    var tipBg=isLight?'rgba(255,255,255,0.97)':'rgba(17,17,20,0.96)';
-    var zoomBg=isLight?'#f1f5f9':'#0d0d10';
+    var isLight=(mode!=='dark');
+    var bg=isLight?'#ffffff':'#1f1f1f';
+    var txt=isLight?'rgba(0,0,0,0.88)':'rgba(255,255,255,0.85)';
+    var muted=isLight?'rgba(0,0,0,0.58)':'rgba(255,255,255,0.56)';
+    var axisLine=isLight?'#d9d9d9':'#424242';
+    var splitLine=isLight?'#f0f0f0':'#303030';
+    var tipBg=isLight?'rgba(255,255,255,0.98)':'rgba(31,31,31,0.98)';
+    var zoomBg=isLight?'#fafafa':'#141414';
     var nodes=document.querySelectorAll('[_echarts_instance_]');
     for(var i=0;i<nodes.length;i++){
       try{
@@ -1450,22 +1478,24 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
     updateButtons(m);
     styleECharts(m);
   }
+  var SUN_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+  var MOON_SVG='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
   function mountToggle(){
     if(document.querySelector('.qt-theme-switch')) return;
-    var dock=document.querySelector('.top-nav')
+    var dock=document.querySelector('.dashboard-header')
+      ||document.querySelector('.top-nav')
       ||document.querySelector('.top-back')
       ||document.querySelector('.topbar')
       ||document.querySelector('.report-nav')
       ||document.querySelector('body > nav')
-      ||document.querySelector('.dashboard-header')
       ||document.body;
     if(!dock) return;
     var sw=document.createElement('div');
     sw.className='qt-theme-switch'+(dock===document.body?' qt-theme-floating':'');
     sw.setAttribute('role','group');
-    sw.setAttribute('aria-label','界面主题切换');
-    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">深色</button>'
-      +'<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="false">浅色</button>';
+    sw.setAttribute('aria-label','Ant Design 明暗模式切换');
+    sw.innerHTML='<button type="button" class="qt-theme-btn" data-mode="light" aria-pressed="true">'+SUN_SVG+'<span>浅色</span></button>'
+      +'<button type="button" class="qt-theme-btn" data-mode="dark" aria-pressed="false">'+MOON_SVG+'<span>深色</span></button>';
     sw.addEventListener('click',function(ev){
       var b=ev.target&&ev.target.closest?ev.target.closest('.qt-theme-btn[data-mode]'):null;
       if(!b) return;
@@ -2039,9 +2069,67 @@ html[data-report-theme="mainline"]:root body div[data-wc-stage] > div[style*="ma
 </style>
 <a class='dragon-teaser' href='https://mengkai666.github.io/quant_factor_tutorial/dragon/latest.html' target='_blank' rel='noopener'><div class='dt-label'>🐉 龙头接替 · 监管周期复盘</div><div class='dt-title'>以 爱丽家居(11板) 为锚的监管周期，8 只核心高标接替，2026-08-19 情绪崩溃(涨停79→36、跌停5→118)。</div><div class='dt-chain'>接替脊柱 (8 棒 · 30 次顶部标记): 立新能源 → 爱丽家居 → 五洲医疗 → 深中华A → 传智教育 …</div><div class='dt-right'>状态 崩溃/退潮 · 打开完整谱系 (接替链 / 监管阶梯 / 情绪崩溃) →</div></a>
 
-    <h2 class="section-title">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="7">AI算力</th><th colspan="2">机器人</th><th colspan="3">AI应用</th><th colspan="2">新能源电网</th><th colspan="1">军工航天</th><th colspan="4">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">PEEK</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">金融科技</th><th class="sub-th">储能</th><th class="sub-th">光伏</th><th class="sub-th">军工</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">航运</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td><div><b>海鸥股份</b></div></td><td></td><td></td><td></td><td></td><td><div><b>蓝盾光电</b></div></td><td><div><b>捷荣技术</b></div></td><td></td><td></td><td></td><td><div title="版权<br>黑龙江自贸区 | AI视频+文化传媒；1. AI视频：据2026年半年报，公司首部AI漫剧《穿越1988》完成170集制作上线，全网播放量突破1.2亿，红果热度值超4000万；“耕耘”大模型启动多模态升级，“耕耘易校通”实现公司出版单位部署应用。  2. 文化传媒：据2026年半年报，公司主要从事图书、期刊及电子出版物的出版、发行及印刷服务等业务，拥有出版物“编、印、发”完整的产业链，构建了图书、期刊、数字出版等各种传媒业态协调发展、相互补充的良好格局；省新华书城重装营业，“数媒阅读网”正式上线运营，公司上线运营“龙学在线”综合服务平台；发行板块北国书香网线上业务持续拓展..." style="cursor:help;"><b>龙版传媒</b></div></td><td><div title="稳定币<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。  1. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙数字人民币营销服务产品，并成功中标某家二层运营机构省分行2026年度数字人民币营销活动项目，进一步完善数字人民币全链路服务能力。  2. 金融科技：据2026..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td><div><b>海鸥住工</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">B级</td><td></td><td><div><b>中石科技</b></div></td><td><div><b>英集芯</b></div></td><td><div><b>九州一轨</b></div></td><td><div><b>金禄电子</b></div></td><td></td><td></td><td><div title="土地流转<br>网络直播 | 机器人概念；据2026年9月3日晚公告，爱仕达控股子公司浙江钱江机器人有限公司与鸿路钢构签署的《设备采购框架合作协议》到期。协议期内，鸿路钢构实际采购工业机器人920台，约为原计划焊接机器人本体特定机型1888台的49%。  机器人概念：据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按计划紧密推进。" style="cursor:help;"><b>爱仕达</b></div></td><td><div><b>肯特股份</b></div></td><td><div title="MLOps<br>短剧 | AI应用+AI智能体；1. AI应用：公司官网显示，其低代码开发平台可零门槛开放企业现有数字化运维/运营基础能力，通过智能中台+低代码开发者中心提供所见即所得、组件拖拽式的应用快速构建能力，公司亦曾于接受投资者调研时表示持续投入低代码和无代码技术研发。  2. AI智能体：据2026年半年报，公司确立“垂类大模型+知识图谱”双轮驱动策略，构建具备“感知-决策-执行”闭环能力的IT运维智能体（Agent），赋能故障预警、根因分析、信创数据库管理及自助数据分析等核心场景；公司IT运维智能体业务尚处于研发阶段，已产生少量收入。公司还积极推进“AIOS：企业级AI..." style="cursor:help;"><b>新炬网络</b></div><br><div><b>柏星龙</b></div><br><div title="文心千帆<br>短剧 | AI应用+基础建设；1. AI应用：据2026年半年度报告，公司依托BIM技术，持续投入人工智能技术的研发与迭代，打造具有行业竞争力的AI技术矩阵，不断拓宽AI设计的应用边界，如AI辅助生成系统、智能审图平台、图形引擎、识图引擎、通用多模态大模型等，加快AI技术与设计全流程的深度融合。  2. 基础建设：据2026年半年报，华阳国际是以设计和研发为龙头、以装配式建筑和BIM为核心技术的设计科技企业，拥有市政公用工程施工总承包二级资质、建筑工程施工总承包一级资质。" style="cursor:help;"><b>华阳国际</b></div></td><td><div title="互动真人<br>版权 | AI应用(AI视频)；据2026年半年报，公司持续推进AIGC技术在影视内容制作各环节的应用，围绕剧本创作、分镜设计、内容制作、后期处理及宣传推广等流程开展探索实践，积极推进相关技术与短剧、漫剧、真人剧等新型内容形态的融合应用，探索利用人工智能技术辅助内容开发、画面生成、角色设计、场景搭建及视频制作等环节，逐步完善AI辅助内容生产流程；在AI剧领域，公司通过对剧本开发、内容拆解、分镜设计及制作流程的优化，提高内容开发效率，并对AI生成内容进行人工审核及创作优化，持续提升内容的完成度和表现力。" style="cursor:help;"><b>欢瑞世纪</b></div></td><td></td><td><div><b>深中华A</b></div></td><td><div><b>江河集团</b></div></td><td></td><td><div title="种植业<br>土地流转 | 农业；据2026年半年报，亚盛集团主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b></div></td><td><div><b>金牛化工</b></div></td><td><div title="热力<br>电力 | 金刚石概念+热力；据9月3日财联社报道，根据中泰证券数据，2026年全球AI芯片用金刚石散热片市场大约87亿元人民币，到2030年将增至592亿元，年复合增长率超50%。  1. 金刚石概念：据2026年半年报，公司坚持以热电联产为主体，固废资源综合利用与CVD金刚石智造业务协同发展的&quot;一体两翼&quot;核心发展战略，CVD金刚石业务的产品包含单晶金刚石、多晶金刚石，终端产品主要为培育钻石、功能性金刚石等；控股子公司桦茂科技所处行业为人造金刚石行业，为CVD法生长金刚石。  2. 热力：据2026年半年报，恒盛能源属电力、热力生产和供应业，主要经..." style="cursor:help;"><b>恒盛能源</b></div></td><td><div title="造船<br>福建 | 海峡两岸+航运；据2026年9月3日晚公告，海通发展拟向不超过35名特定对象发行A股股票，募集资金总额不超过20亿元，将全部用于船舶购置项目（投资总额22.52亿元）。该项目计划通过购置的方式新增干散货船舶及多用途重吊船共16艘，旨在扩大公司运力规模、优化船队结构与全球航线布局，提升全球化市场服务能力。  海峡两岸+航运：公司位于福建省福州市。据2026年半年报，公司主要从事国际远洋以及国内沿海的干散货运输业务，为客户提供矿石、煤炭、粮食、化肥、件杂等多种货物的海上运输服务，现已成为环渤海湾到长江口岸的进江航线中煤炭运输货运量最大的民营航运企业之一；2026年上..." style="cursor:help;"><b>海通发展</b></div></td><td><div><b>神奇制药</b></div></td><td><div><b>会稽山</b><br><span class="ml-tag-other">(饮料)</span></div><br><div><b>新赛股份</b><br><span class="ml-tag-other">(农业)</span></div></td></tr></table></div>
+    <h2 class="section-title">🪜 主线天梯 (全市场强势股 × S/B级)</h2><div class="echelon-desc">全市场个股按强度 score = 20日涨幅% + 连板数×20 分级，仅展示S级和B级：S级≥80 / B级≥50。个股落入 (大主线×细分板块) 矩阵，悬停可见涨停原因（若有）。</div><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">级别</th><th colspan="7">AI算力</th><th colspan="2">机器人</th><th colspan="3">AI应用</th><th colspan="2">新能源电网</th><th colspan="1">军工航天</th><th colspan="4">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">算力</th><th class="sub-th">液冷</th><th class="sub-th">芯片</th><th class="sub-th">半导体</th><th class="sub-th">PCB</th><th class="sub-th">光通信</th><th class="sub-th">消费电子</th><th class="sub-th">机器人</th><th class="sub-th">PEEK</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">金融科技</th><th class="sub-th">储能</th><th class="sub-th">光伏</th><th class="sub-th">军工</th><th class="sub-th">有色</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">航运</th><th class="sub-th">医药</th></tr><tr><td class="row-title">S级</td><td><div><b>海鸥股份</b></div></td><td></td><td></td><td></td><td></td><td><div><b>蓝盾光电</b></div></td><td><div><b>捷荣技术</b></div></td><td></td><td></td><td></td><td><div title="版权<br>黑龙江自贸区 | AI视频+文化传媒；1. AI视频：据2026年半年报，公司首部AI漫剧《穿越1988》完成170集制作上线，全网播放量突破1.2亿，红果热度值超4000万；“耕耘”大模型启动多模态升级，“耕耘易校通”实现公司出版单位部署应用。
+ 
+ 2. 文化传媒：据2026年半年报，公司主要从事图书、期刊及电子出版物的出版、发行及印刷服务等业务，拥有出版物“编、印、发”完整的产业链，构建了图书、期刊、数字出版等各种传媒业态协调发展、相互补充的良好格局；省新华书城重装营业，“数媒阅读网”正式上线运营，公司上线运营“龙学在线”综合服务平台；发行板块北国书香网线上业务持续拓展..." style="cursor:help;"><b>龙版传媒</b></div></td><td><div title="稳定币<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。
+ 
+ 1. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙数字人民币营销服务产品，并成功中标某家二层运营机构省分行2026年度数字人民币营销活动项目，进一步完善数字人民币全链路服务能力。
+ 
+ 2. 金融科技：据2026..." style="cursor:help;"><b>楚天龙</b></div></td><td></td><td></td><td><div><b>海鸥住工</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">B级</td><td></td><td><div><b>中石科技</b></div></td><td><div><b>英集芯</b></div></td><td><div><b>九州一轨</b></div></td><td><div><b>金禄电子</b></div></td><td></td><td></td><td><div title="土地流转<br>网络直播 | 机器人概念；据2026年9月3日晚公告，爱仕达控股子公司浙江钱江机器人有限公司与鸿路钢构签署的《设备采购框架合作协议》到期。协议期内，鸿路钢构实际采购工业机器人920台，约为原计划焊接机器人本体特定机型1888台的49%。
+ 
+ 机器人概念：据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按计划紧密推进。" style="cursor:help;"><b>爱仕达</b></div></td><td><div><b>肯特股份</b></div></td><td><div title="MLOps<br>短剧 | AI应用+AI智能体；1. AI应用：公司官网显示，其低代码开发平台可零门槛开放企业现有数字化运维/运营基础能力，通过智能中台+低代码开发者中心提供所见即所得、组件拖拽式的应用快速构建能力，公司亦曾于接受投资者调研时表示持续投入低代码和无代码技术研发。
+ 
+ 2. AI智能体：据2026年半年报，公司确立“垂类大模型+知识图谱”双轮驱动策略，构建具备“感知-决策-执行”闭环能力的IT运维智能体（Agent），赋能故障预警、根因分析、信创数据库管理及自助数据分析等核心场景；公司IT运维智能体业务尚处于研发阶段，已产生少量收入。公司还积极推进“AIOS：企业级AI..." style="cursor:help;"><b>新炬网络</b></div><br><div><b>柏星龙</b></div><br><div title="文心千帆<br>短剧 | AI应用+基础建设；1. AI应用：据2026年半年度报告，公司依托BIM技术，持续投入人工智能技术的研发与迭代，打造具有行业竞争力的AI技术矩阵，不断拓宽AI设计的应用边界，如AI辅助生成系统、智能审图平台、图形引擎、识图引擎、通用多模态大模型等，加快AI技术与设计全流程的深度融合。
+ 
+ 2. 基础建设：据2026年半年报，华阳国际是以设计和研发为龙头、以装配式建筑和BIM为核心技术的设计科技企业，拥有市政公用工程施工总承包二级资质、建筑工程施工总承包一级资质。" style="cursor:help;"><b>华阳国际</b></div></td><td><div title="互动真人<br>版权 | AI应用(AI视频)；据2026年半年报，公司持续推进AIGC技术在影视内容制作各环节的应用，围绕剧本创作、分镜设计、内容制作、后期处理及宣传推广等流程开展探索实践，积极推进相关技术与短剧、漫剧、真人剧等新型内容形态的融合应用，探索利用人工智能技术辅助内容开发、画面生成、角色设计、场景搭建及视频制作等环节，逐步完善AI辅助内容生产流程；在AI剧领域，公司通过对剧本开发、内容拆解、分镜设计及制作流程的优化，提高内容开发效率，并对AI生成内容进行人工审核及创作优化，持续提升内容的完成度和表现力。" style="cursor:help;"><b>欢瑞世纪</b></div></td><td></td><td><div><b>深中华A</b></div></td><td><div><b>江河集团</b></div></td><td></td><td><div title="种植业<br>土地流转 | 农业；据2026年半年报，亚盛集团主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b></div></td><td><div><b>金牛化工</b></div></td><td><div title="热力<br>电力 | 金刚石概念+热力；据9月3日财联社报道，根据中泰证券数据，2026年全球AI芯片用金刚石散热片市场大约87亿元人民币，到2030年将增至592亿元，年复合增长率超50%。
+ 
+ 1. 金刚石概念：据2026年半年报，公司坚持以热电联产为主体，固废资源综合利用与CVD金刚石智造业务协同发展的&quot;一体两翼&quot;核心发展战略，CVD金刚石业务的产品包含单晶金刚石、多晶金刚石，终端产品主要为培育钻石、功能性金刚石等；控股子公司桦茂科技所处行业为人造金刚石行业，为CVD法生长金刚石。
+ 
+ 2. 热力：据2026年半年报，恒盛能源属电力、热力生产和供应业，主要经..." style="cursor:help;"><b>恒盛能源</b></div></td><td><div title="造船<br>福建 | 海峡两岸+航运；据2026年9月3日晚公告，海通发展拟向不超过35名特定对象发行A股股票，募集资金总额不超过20亿元，将全部用于船舶购置项目（投资总额22.52亿元）。该项目计划通过购置的方式新增干散货船舶及多用途重吊船共16艘，旨在扩大公司运力规模、优化船队结构与全球航线布局，提升全球化市场服务能力。
+ 
+ 海峡两岸+航运：公司位于福建省福州市。据2026年半年报，公司主要从事国际远洋以及国内沿海的干散货运输业务，为客户提供矿石、煤炭、粮食、化肥、件杂等多种货物的海上运输服务，现已成为环渤海湾到长江口岸的进江航线中煤炭运输货运量最大的民营航运企业之一；2026年上..." style="cursor:help;"><b>海通发展</b></div></td><td><div><b>神奇制药</b></div></td><td><div><b>会稽山</b><br><span class="ml-tag-other">(饮料)</span></div><br><div><b>新赛股份</b><br><span class="ml-tag-other">(农业)</span></div></td></tr></table></div>
 
-    <h2 class="section-title">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">32</td><td>农林牧渔<br>34%</td><td>AI应用<br>15%</td><td>柏星龙 古越龙山 敦煌种业 统一股份 湖南天雁 福建水泥 新五丰 会稽山 中国出版 合富中国 翠微股份 邦基科技 通达电气 安记食品 华天酒店 平潭发展 正虹科技 罗 牛 山 中水渔业 新 希 望 欢瑞世纪 源飞宠物 润贝航科 播恩集团 天邦食品 天沃科技 海欣食品 高争民爆 实丰文化 绿康生化 华阳国际 楚天龙</td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">6</td><td><div class="pct-yellow">其他<br>33%</div></td><td>农业种植<br>16%</td><td>亚盛集团 百大集团 海通发展 新炬网络 恒盛能源 爱仕达</td></tr><tr><td class="height-cell">5连板</td><td class="count-cell">1</td><td><div class="pct-red">AI短剧<br>100%</div></td><td>AI应用<br>100%</td><td>龙版传媒</td></tr></table><h2 class="section-title">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="1">AI算力</th><th colspan="1">机器人</th><th colspan="4">AI应用</th><th colspan="1">新能源电网</th><th colspan="2">军工航天</th><th colspan="3">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">液冷</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">智能驾驶</th><th class="sub-th">金融科技</th><th class="sub-th">氢能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">航运</th><th class="sub-th">医药</th></tr><tr><td class="row-title">5连板</td><td></td><td></td><td></td><td><div title="[5连板] 版权<br>黑龙江自贸区 | AI视频+文化传媒；1. AI视频：据2026年半年报，公司首部AI漫剧《穿越1988》完成170集制作上线，全网播放量突破1.2亿，红果热度值超4000万；“耕耘”大模型启动多模态升级，“耕耘易校通”实现公司出版单位部署应用。  2. 文化传媒：据2026年半年报，公司主要从事图书、期刊及电子出版物的出版、发行及印刷服务等业务，拥有出版物“编、印、发”完整的产业链，构建了图书、期刊、数字出版等各种传媒业态协调发展、相互补充的良好格局；省新华书城重装营业，“数媒阅读网”正式上线运营，公司上线运营“龙学在线”综合服务平台；发行板块北国书香网线上..." style="cursor:help;"><b>龙版传媒</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">2连板</td><td></td><td><div title="[2连板] 土地流转<br>网络直播 | 机器人概念；据2026年9月3日晚公告，爱仕达控股子公司浙江钱江机器人有限公司与鸿路钢构签署的《设备采购框架合作协议》到期。协议期内，鸿路钢构实际采购工业机器人920台，约为原计划焊接机器人本体特定机型1888台的49%。  机器人概念：据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按..." style="cursor:help;"><b>爱仕达</b></div></td><td><div title="[2连板] MLOps<br>短剧 | AI应用+AI智能体；1. AI应用：公司官网显示，其低代码开发平台可零门槛开放企业现有数字化运维/运营基础能力，通过智能中台+低代码开发者中心提供所见即所得、组件拖拽式的应用快速构建能力，公司亦曾于接受投资者调研时表示持续投入低代码和无代码技术研发。  2. AI智能体：据2026年半年报，公司确立“垂类大模型+知识图谱”双轮驱动策略，构建具备“感知-决策-执行”闭环能力的IT运维智能体（Agent），赋能故障预警、根因分析、信创数据库管理及自助数据分析等核心场景；公司IT运维智能体业务尚处于研发阶段，已产生少量收入。公司还积极推进“AIOS..." style="cursor:help;"><b>新炬网络</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] 热力<br>电力 | 金刚石概念+热力；据9月3日财联社报道，根据中泰证券数据，2026年全球AI芯片用金刚石散热片市场大约87亿元人民币，到2030年将增至592亿元，年复合增长率超50%。  1. 金刚石概念：据2026年半年报，公司坚持以热电联产为主体，固废资源综合利用与CVD金刚石智造业务协同发展的&quot;一体两翼&quot;核心发展战略，CVD金刚石业务的产品包含单晶金刚石、多晶金刚石，终端产品主要为培育钻石、功能性金刚石等；控股子公司桦茂科技所处行业为人造金刚石行业，为CVD法生长金刚石。  2. 热力：据2026年半年报，恒盛能源属电力、热力生产和供..." style="cursor:help;"><b>恒盛能源</b></div></td><td><div title="[2连板] 造船<br>福建 | 海峡两岸+航运；据2026年9月3日晚公告，海通发展拟向不超过35名特定对象发行A股股票，募集资金总额不超过20亿元，将全部用于船舶购置项目（投资总额22.52亿元）。该项目计划通过购置的方式新增干散货船舶及多用途重吊船共16艘，旨在扩大公司运力规模、优化船队结构与全球航线布局，提升全球化市场服务能力。  海峡两岸+航运：公司位于福建省福州市。据2026年半年报，公司主要从事国际远洋以及国内沿海的干散货运输业务，为客户提供矿石、煤炭、粮食、化肥、件杂等多种货物的海上运输服务，现已成为环渤海湾到长江口岸的进江航线中煤炭运输货运量最大的民营航运企业之一；..." style="cursor:help;"><b>海通发展</b></div></td><td></td><td><div title="[2连板] 种植业<br>土地流转 | 农业；据2026年半年报，亚盛集团主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[2连板] 蚂蚁概念<br>信托概念 | 零售；据2026年半年报，百大集团主营商业零售和租赁，自2008年起公司将杭州百货大楼等百货业资产委托给浙江银泰百货有限公司经营管理20年，每年可获得相对稳定的委托经营利润，受行业环境波动影响较低，是公司营收及利润的主要来源。" style="cursor:help;"><b>百大集团</b><br><span class="ml-tag-other">(商场)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[首板] 土地流转<br>新零售 | 算力(液冷)；据2026年半年报，公司主营产品包括传统润滑油液和新能源行业液冷及特种油脂，对新能源汽车、充电站桩、可再生能源、储能等行业客户提供液冷产品；其中超级充电桩浸没式热管理液IMF SYN 4005已与许继电气达成合作并实现规模供应，电桩专用浸没式热管理液IMF SYN 5005已完成某头部企业验证并实现规模生产和供应，数据中心浸没式热管理液已完成开发并进入实验测试阶段，液冷产品EG25已准入数据中心浸没式液冷头部企业。" style="cursor:help;"><b>统一股份</b></div></td><td></td><td><div><b>柏星龙</b></div><br><div title="[首板] 版权<br>文化传媒 | AI应用+文化传媒；1. AI应用：据2026年7月29日互动易，公司子公司中华书局旗下古联公司依托古籍数字资源建设古籍大模型，运用AI赋能实现古籍的文字识别、自动标点、可视化分析等，有效提升古籍整理效率和质量，其项目成果&quot;古籍智能整理平台&quot;与&quot;三联·文明寻踪&quot;融媒体出版项目均入选2025年度出版融合发展工程重点项目  2. 文化传媒：据2026年半年报，中国出版以图书、报纸、期刊等出版物出版为主业，是集出版、发行、物资供应、印刷等业务于一体的大型出版企业，旗下汇聚商务印书馆、中华书局、三联书店、人民文学出版..." style="cursor:help;"><b>中国出版</b></div><br><div title="[首板] 数字藏品<br>NFT概念 | 端侧AI(AI玩具)；据2026年半年报，公司玩具业务形成“AI智能电动玩具、IP动漫衍生品玩具、潮流玩具”三大产品线，重点发力AI智能玩具细分赛道。2026年5月，面向3-10岁儿童的麦克AI飞飞兔上市，眼睛升级为电子屏、内置丰富表情，可在对话中根据情绪自动切换，手上的胡萝卜升级为麦克风，拔出即可开启演唱模式，并联动喜马拉雅、贝瓦儿歌等正版信源库；同年8月，AI守护星上市，作为儿童智能穿戴设备采用无屏设计，并加入AI拍学及AI问答功能。" style="cursor:help;"><b>实丰文化</b></div><br><div title="[首板] 文心千帆<br>短剧 | AI应用+基础建设；1. AI应用：据2026年半年度报告，公司依托BIM技术，持续投入人工智能技术的研发与迭代，打造具有行业竞争力的AI技术矩阵，不断拓宽AI设计的应用边界，如AI辅助生成系统、智能审图平台、图形引擎、识图引擎、通用多模态大模型等，加快AI技术与设计全流程的深度融合。  2. 基础建设：据2026年半年报，华阳国际是以设计和研发为龙头、以装配式建筑和BIM为核心技术的设计科技企业，拥有市政公用工程施工总承包二级资质、建筑工程施工总承包一级资质。" style="cursor:help;"><b>华阳国际</b></div></td><td><div title="[5天4板] 互动真人<br>版权 | AI应用(AI视频)；据2026年半年报，公司持续推进AIGC技术在影视内容制作各环节的应用，围绕剧本创作、分镜设计、内容制作、后期处理及宣传推广等流程开展探索实践，积极推进相关技术与短剧、漫剧、真人剧等新型内容形态的融合应用，探索利用人工智能技术辅助内容开发、画面生成、角色设计、场景搭建及视频制作等环节，逐步完善AI辅助内容生产流程；在AI剧领域，公司通过对剧本开发、内容拆解、分镜设计及制作流程的优化，提高内容开发效率，并对AI生成内容进行人工审核及创作优化，持续提升内容的完成度和表现力。" style="cursor:help;"><b>欢瑞世纪</b></div></td><td><div title="[首板] ERP<br>区块链 | 智能驾驶(无人驾驶)；据2025年11月19日互动易，公司联合相关智驾方案提供商开展的无人物流车项目目前处于技术研究阶段，暂未形成产品和收入。" style="cursor:help;"><b>通达电气</b></div></td><td><div title="[4天2板] AI审核<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。  1. 数字货币：据2026年半年报，公司控股子公司海科融通主要硬件产品聚焦线下支付场景，推出多类收款设备，支持刷卡、二维码、人脸、数字人民币等不同支付方式，满足不同场景收款需求，包含传统POS、电签POS、智能POS、刷脸设备、收银插件、聚合码系列及收银一体机等。  2. 金融科技：据2026年半年报，公司控股子公司海科融通拥有全国范围内经营第三方支付业务的从业资质，主营收单业务，..." style="cursor:help;"><b>翠微股份</b></div><br><div title="[首板] 稳定币<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。  1. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙数字人民币营销服务产品，并成功中标某家二层运营机构省分行2026年度数字人民币营销活动项目，进一步完善数字人民币全链路服务能力。  2. 金融科技：..." style="cursor:help;"><b>楚天龙</b></div></td><td><div title="[首板] 上海国资<br>氢气储运 | 上海国资+专用设备；1. 上海国资：公司的最终控制人为上海市国有资产监督管理委员会。据风鸟企业工商信息，上海微电子装备（集团）股份有限公司为非上市国有控股企业，第一大股东为上海电气控股集团有限公司，持股比例32.09%。由此，天沃科技与上海微电子装备（集团）股份有限公司同受上海电气控股集团有限公司控制，二者为同一控股股东体系下的关联企业。  2. 专用设备：据2026年半年报，公司主营业务聚焦高端装备制造、国防建设、电力设计及系统解决方案三大业务板块：以子公司张化机为主体的高端装备制造业务，是国内大型非标容器制造企业之一，拥有特种设备设计与制造..." style="cursor:help;"><b>天沃科技</b></div></td><td><div title="[首板] 通用航空<br>石油石化 | 大飞机+AI眼镜；1. 大飞机：据2026年半年报，公司自研产品主要包括高分子材料类、胶带胶膜类、航电气瓶类、客/货舱零部件、精细化工类等，可等效替换国内运营的波音、空客多种型号客机上的进口航空器材，部分自研产品已写入中国商飞工艺材料产品批准书，作为航材原厂材料；截至2026年6月30日，公司共有超过3500个件号通过中国民航局航空器适航审定司批准，并与飞机制造商中国商飞（COMAC）建立了稳定的合作关系。  2. AI眼镜：据2026年半年报，公司推出的AI航检眼镜用于飞机巡检及维修，可以根据不同的机型设计专属的检查流程，并且快速生成工作流，..." style="cursor:help;"><b>润贝航科</b></div></td><td><div title="[首板] 低价股<br>国有企业 | 并购重组+汽车零部件；1. 并购重组：据2025年年报，报告期内，公司原间接控股股东兵器装备集团实施存续分立，分立为兵器装备集团和中国长安汽车（新设企业）。分立前兵器装备集团所持辰致集团100%股权均分立至中国长安汽车。分立完成后，中国长安汽车间接持有湖南天雁37.25%的股份，成为湖南天雁间接控股股东  2. 汽车零部件：据2026年半年报，公司属于汽车零部件及配件制造行业，主要生产和销售发动机涡轮增压器、气门等发动机零部件，持续为客户提供涡轮增压器、电子水泵等产品与服务，应用于乘用车、商用车、工程机械、农业机械等多个领域" style="cursor:help;"><b>湖南天雁</b></div></td><td><div title="[首板] 福建自贸区<br>福建 | 海峡两岸+水泥；公司是福建省最大的水泥生产企业，拥有&quot;建福&quot;、&quot;炼石&quot;两个品牌商标，均是&quot;福建省著名商标&quot;。据2026年半年报，公司主要从事水泥及熟料的生产及销售，拥有新型干法熟料水泥生产线共5条，熟料设计产能785万吨，产品主要有&quot;建福&quot;&quot;炼石&quot;两个品牌的各等级硅酸盐水泥，并取得核电工程用硅酸盐水泥、海工硅酸盐水泥两个特种水泥的生产许可。" style="cursor:help;"><b>福建水泥</b></div></td><td></td><td></td><td><div title="[首板] SPD<br>AI应用 | 海峡两岸+AI医疗；1. 海峡两岸：据2026年6月25日投资者关系活动记录表，公司作为台资背景企业，长期致力于两岸医疗卫生领域的交流与合作，历年来持续支持各项对台交流活动，在两岸医疗政策研讨、医院管理交流等方面积累了丰富经验。公司严格遵守信息披露相关规定，未主动参与或引导相关市场概念炒作。  2. AI医疗：据2026年9月2日公告，公司A-AI临床专科诊疗辅助智能体已于7月30日中标抚顺市中心医院风湿免疫科专科智能体项目，公司A、C、M产品分别在争取国家卫健委“智能技术在继续医学教育中的应用研究”课题单位相关项目的入院机会" style="cursor:help;"><b>合富中国</b></div></td><td><div title="[首板] 黄酒<br>白酒 | 酿酒(黄酒)；据2026年9月2日互动易，公司国酿、青花醉等高端产品总量增长，配合控量稳价、SKU精简及精益成本管理，上半年毛利率提升至40%以上。据2026年半年报，公司主要从事黄酒的研发、酿造、生产和销售等业务，旗下拥有古越龙山、鉴湖、女儿红、状元红、沈永和五大黄酒知名品牌，“古越龙山”是中国黄酒行业标志性品牌、钓鱼台国宾馆国宴专用黄酒，产品远销日本、欧洲、东南亚等45个国家和地区。" style="cursor:help;"><b>古越龙山</b><br><span class="ml-tag-other">(黄酒)</span></div><br><div title="[首板] 转基因<br>供销社 | 农业；据2026年半年报，公司主要从事各类农作物种子的研发、生产、加工、销售和脱水菜、番茄粉、番茄酱的生产、加工、销售；棉花及其副产品和其他农产品的收购、加工、仓储、贸易业务。种子产业是公司的主导产业，自有品种经营主要以玉米杂交种的研发、繁育、加工、销售为主，并开展小麦、瓜菜等农作物种子经营" style="cursor:help;"><b>敦煌种业</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div><b>新五丰</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div><b>会稽山</b><br><span class="ml-tag-other">(黄酒)</span></div><br><div title="[首板] 猪肉<br>饲料 | 饲料+猪肉；1. 饲料：据2026年半年报，公司自2007年成立以来一直从事猪饲料的研发、生产和销售业务，主要产品包括猪预混料、猪浓缩料、猪配合料等，目前已成功涉足猪料、蛋禽预混料、肉类反刍饲料、兽药销售等产业；公司不断优化饲料产品配方和生产工艺，产品品质在同类型产品中处于领先地位，在山东及东北地区具有较高的市场占有率和品牌知名度，销售区域主要覆盖华东、东北、华北、西南地区。  2. 猪肉：据2026年半年报，公司主动探索转型升级路线，逐步开展生猪养殖业务，落地推行&quot;公司+农户&quot;放养经营模式。" style="cursor:help;"><b>邦基科技</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 福建自贸区<br>食品饮料 | 海峡两岸+食品饮料；公司位于福建省泉州市。据2026年半年报，公司自成立以来一直专注于调味品的研发、生产和销售，调味品类主要产品包括排骨味调料、海鲜味调料、骨汤味调料、牛肉味调料、鸡鲜味调料、餐饮菜式调料等六大类产品；复合调味粉主要包括排骨味王调味料、大骨浓汤调味料、鸡粉等产品" style="cursor:help;"><b>安记食品</b><br><span class="ml-tag-other">(调味品)</span></div><br><div title="[首板] 预制菜<br>酒店 | 旅游(酒店)；8月25日证券时报报道，2026年中秋、国庆双节相隔3天，“请3休13”拼假方案在社交平台走红。  酒店：据2026年半年报，报告期内公司业务以酒店服务业为主业，开展轻资产化运营，持续盘活重资产。酒店业:公司旗下拥有“华天大酒店”“华天假日酒店”“华天精选酒店”品牌，以“自营+托管”的轻资产模式运营发展，截至报告期末，公司直营加托管酒店共55家，已开业49家（其中直营酒店20家，托管酒店29家），未开业6家，累计拥有会员606万人。" style="cursor:help;"><b>华天酒店</b><br><span class="ml-tag-other">(酒店)</span></div><br><div title="[首板] 福建自贸区<br>种植业 | 海峡两岸+种植业；公司地处福建省福州市，据2026年半年报，公司主要业务为造林营林、林木产品加工与销售等，其中造林营林业务包括苗木培育、林木种植及林木（苗木）产品销售，通过“林板一体化”工程为下游林产品加工业提供绿色、环保、可持续的原材料，公司目前经营林区以杉树、松树为主，已实现林业生产苗木的自给自足并有部分外销，所育苗木具有良种壮苗优势" style="cursor:help;"><b>平潭发展</b><br><span class="ml-tag-other">(林业)</span></div><br><div title="[首板] 猪肉<br>养殖业 | 农业(猪肉)；据2026年半年报，公司主营饲料、生猪养殖、饲料原料销售；生猪养殖业务主要采用母猪自养与“公司+农户”代养育肥两种模式，其中母猪自养模式由公司直接负责母猪饲养、仔猪生产与销售，母猪场主要以租赁方式运营，“公司+农户”模式由公司与养殖户签订代养合同并统一提供种苗、饲料、药品疫苗及技术服务，业务主要集中在湖南、安徽地区。截至2026年6月30日，公司存栏生物资产46,729头，其中自繁消耗性生物资产存栏40,839头，报告期内累计销售生猪5.32万头。" style="cursor:help;"><b>正虹科技</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div><b>罗 牛 山</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div title="[首板] 养殖业<br>水产品 | 农业(水产品)；据2026年半年报，公司主要业务涵盖远洋捕捞、水产品加工贸易及海上渔业服务等板块，其中远洋捕捞作业方式包括金枪鱼延绳钓、金枪鱼围网、鱿鱼钓、各种拖网作业等，捕捞作业区域遍布三大洋及南极海域。产品种类包括软体鱼、硬体鱼、虾、蟹、贝类及其制品，其中金枪鱼、鱿鱼、虾类及其制品为公司的拳头产品；此外，公司还提供海上加油与运输服务。" style="cursor:help;"><b>中水渔业</b><br><span class="ml-tag-other">(渔业)</span></div><br><div><b>新 希 望</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div title="[首板] 小红书概念<br>电子商务 | 宠物经济；据2026年半年报，公司专注于宠物用品和宠物食品的研发、生产和销售，主要产品包括宠物牵引用具、宠物玩具等宠物用品和宠物零食、宠物干粮、宠物湿粮等宠物食品，已成为国内规模较大的宠物产品制造商，在宠物牵引用具领域具备优势地位；其中宠物零食SKU达上千个，宠物牵引用具SKU达十万余个，年开发八千余款；公司在柬埔寨、孟加拉均设有海外生产基地，配备宠物零食、宠物牵引用具和宠物玩具等多条生产线，预计2026年下半年实现柬埔寨新产能的逐步投产。" style="cursor:help;"><b>源飞宠物</b><br><span class="ml-tag-other">(宠物食品)</span></div><br><div title="[3天2板] 饲料<br>农业 | 农业(饲料)；据2026年半年报，播恩集团是一家聚焦幼小动物营养、深耕教槽料、乳猪料等高端幼小动物营养产品的国家农业产业化重点龙头企业，报告期内公司从“幼小动物营养供应商”向“母仔一体化营养专家”持续升级，产品体系分为预混合饲料、浓缩饲料及覆盖仔猪、生长育肥猪、蛋鸡等全阶段的配合饲料三大类" style="cursor:help;"><b>播恩集团</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 猪肉<br>养殖业 | 农业(猪肉)；9月2日晚公告，子公司一海农业获衢江法院受理预重整，涉案五家子公司涉工程款12.96亿元及资金占用费等。若重整成功，利于优化资产负债，预计不影响本期及期后利润。其他前期诉讼仲裁正常推进；新增小额诉讼合计约1.11亿元，占净资产4.70%。  猪肉：据2026年半年报，天邦食品主营业务为生猪养殖和猪肉制品加工，主要产品为食品及食品相关类别中的商品猪、猪肉生鲜产品、猪肉加工产品等；2026年上半年实现商品猪销售388.75万头（其中仔猪销售146.83万头），销售头数同比增长31.41%（剔除仔猪后头数增长20.48%）；猪肉制品加工业务当..." style="cursor:help;"><b>天邦食品</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 预制菜<br>食品饮料 | 海峡两岸+预制菜；公司位于福建省福州市。据2026年半年报，公司主要从事速冻菜肴制品等食品的生产和销售，速冻菜肴制品包括黄金鲍、黑金鲍、带鱼、牛羊肉卷、培根等，旗下“东鸥”品牌主要为速冻菜肴制品；2026年上半年速冻菜肴制品生产量同比增长37.32%，主要系本报告期内速冻菜肴制品销售量增长，产量相应增长。" style="cursor:help;"><b>海欣食品</b><br><span class="ml-tag-other">(食品饮料)</span></div><br><div title="[首板] 民用爆破<br>西藏自治区 | 股权转让+民用爆破；1. 股权转让：据2026年8月9日晚公告，西藏建工建材集团有限公司将其所持高争民爆9419.56万股股份（占公司总股本的34%）无偿划转至西藏地质矿产集团有限公司。本次权益变动后，藏建集团持股比例由57.38%降至23.38%，不再为上市公司控股股东；地矿集团持股34%，成为高争民爆控股股东，实际控制人仍为西藏自治区国资委。本次划转不涉及上市公司资产、负债、业务及人员的转移。  2. 民用爆破：据2026年半年报，公司属民用爆破行业，是西藏自治区集研发、生产、销售、运输、爆破服务于一体的全产业链综合型企业，民爆产品主要包..." style="cursor:help;"><b>高争民爆</b><br><span class="ml-tag-other">(股权转让)</span></div><br><div title="[首板] 兽药<br>农业 | 兽药+海峡两岸；公司位于福建南平。据2026年半年报，公司是一家专注于兽药研发、生产和销售的高新技术企业，动保系列主要包括兽药原料药、制剂、益生菌及绿色微生物功能添加剂等，公司继续在微生物发酵类动保产品领域深耕，是全球同类产品的主要制造商之一，主要兽药产品均符合中国兽药典、美国药典及欧洲药典等标准，其中饲料级亚甲基水杨酸杆菌肽通过了美国FDA、cGMP现场检查，杆菌肽锌预混剂、硫酸黏菌素预混剂、黄霉素预混剂等均通过了澳大利亚农药和兽药管理局GMP现场检查。" style="cursor:help;"><b>绿康生化</b><br><span class="ml-tag-other">(兽药)</span></div></td></tr></table></div>
+    <h2 class="section-title">🏆 涨停梯队属性梳理</h2><div class="echelon-desc">该表按当日连板高度分组（首板→最高板），梳理每档的涨停属性与核心成分股。主属性为占比最高的板块，次属性为占比次高的板块。</div><table class="echelon-table"><tr><th>连板高度</th><th>数量</th><th>主属性</th><th>次属性</th><th>核心成分股</th></tr><tr><td class="height-cell">首板</td><td class="count-cell">32</td><td>农林牧渔<br>34%</td><td>AI应用<br>15%</td><td>柏星龙 古越龙山 敦煌种业 统一股份 湖南天雁 福建水泥 新五丰 会稽山 中国出版 合富中国 翠微股份 邦基科技 通达电气 安记食品 华天酒店 平潭发展 正虹科技 罗 牛 山 中水渔业 新 希 望 欢瑞世纪 源飞宠物 润贝航科 播恩集团 天邦食品 天沃科技 海欣食品 高争民爆 实丰文化 绿康生化 华阳国际 楚天龙</td></tr><tr><td class="height-cell">2连板</td><td class="count-cell">6</td><td><div class="pct-yellow">其他<br>33%</div></td><td>农业种植<br>16%</td><td>亚盛集团 百大集团 海通发展 新炬网络 恒盛能源 爱仕达</td></tr><tr><td class="height-cell">5连板</td><td class="count-cell">1</td><td><div class="pct-red">AI短剧<br>100%</div></td><td>AI应用<br>100%</td><td>龙版传媒</td></tr></table><h2 class="section-title">🏆 涨停板天梯 (按主线矩阵分布)</h2><div class="matrix-wrap"><table class="matrix-table"><tr><th rowspan="2" style="width:70px;">分支</th><th colspan="1">AI算力</th><th colspan="1">机器人</th><th colspan="4">AI应用</th><th colspan="1">新能源电网</th><th colspan="2">军工航天</th><th colspan="3">周期资源</th><th colspan="1">医药</th><th rowspan="2" class="other-ml-col">其它主线</th></tr><tr><th class="sub-th">液冷</th><th class="sub-th">机器人</th><th class="sub-th">AI应用</th><th class="sub-th">传媒</th><th class="sub-th">智能驾驶</th><th class="sub-th">金融科技</th><th class="sub-th">氢能</th><th class="sub-th">航天</th><th class="sub-th">军工</th><th class="sub-th">化工</th><th class="sub-th">新材料</th><th class="sub-th">航运</th><th class="sub-th">医药</th></tr><tr><td class="row-title">5连板</td><td></td><td></td><td></td><td><div title="[5连板] 版权<br>黑龙江自贸区 | AI视频+文化传媒；1. AI视频：据2026年半年报，公司首部AI漫剧《穿越1988》完成170集制作上线，全网播放量突破1.2亿，红果热度值超4000万；“耕耘”大模型启动多模态升级，“耕耘易校通”实现公司出版单位部署应用。
+ 
+ 2. 文化传媒：据2026年半年报，公司主要从事图书、期刊及电子出版物的出版、发行及印刷服务等业务，拥有出版物“编、印、发”完整的产业链，构建了图书、期刊、数字出版等各种传媒业态协调发展、相互补充的良好格局；省新华书城重装营业，“数媒阅读网”正式上线运营，公司上线运营“龙学在线”综合服务平台；发行板块北国书香网线上..." style="cursor:help;"><b>龙版传媒</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">4连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">3连板</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class="row-title">2连板</td><td></td><td><div title="[2连板] 土地流转<br>网络直播 | 机器人概念；据2026年9月3日晚公告，爱仕达控股子公司浙江钱江机器人有限公司与鸿路钢构签署的《设备采购框架合作协议》到期。协议期内，鸿路钢构实际采购工业机器人920台，约为原计划焊接机器人本体特定机型1888台的49%。
+ 
+ 机器人概念：据2026年9月2日投资者关系活动记录表，公司自2016年通过收购控股子公司钱江机器人切入工业机器人赛道，2026年上半年工业机器人业务出货量同比高增速；公司人形机器人业务系2024年开始酝酿、2026年正式落地的新业务板块，公司与智元机器人达成战略合作，当前以智元四足机器狗的委托制造为核心起点，产线筹建正按..." style="cursor:help;"><b>爱仕达</b></div></td><td><div title="[2连板] MLOps<br>短剧 | AI应用+AI智能体；1. AI应用：公司官网显示，其低代码开发平台可零门槛开放企业现有数字化运维/运营基础能力，通过智能中台+低代码开发者中心提供所见即所得、组件拖拽式的应用快速构建能力，公司亦曾于接受投资者调研时表示持续投入低代码和无代码技术研发。
+ 
+ 2. AI智能体：据2026年半年报，公司确立“垂类大模型+知识图谱”双轮驱动策略，构建具备“感知-决策-执行”闭环能力的IT运维智能体（Agent），赋能故障预警、根因分析、信创数据库管理及自助数据分析等核心场景；公司IT运维智能体业务尚处于研发阶段，已产生少量收入。公司还积极推进“AIOS..." style="cursor:help;"><b>新炬网络</b></div></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td><div title="[2连板] 热力<br>电力 | 金刚石概念+热力；据9月3日财联社报道，根据中泰证券数据，2026年全球AI芯片用金刚石散热片市场大约87亿元人民币，到2030年将增至592亿元，年复合增长率超50%。
+ 
+ 1. 金刚石概念：据2026年半年报，公司坚持以热电联产为主体，固废资源综合利用与CVD金刚石智造业务协同发展的&quot;一体两翼&quot;核心发展战略，CVD金刚石业务的产品包含单晶金刚石、多晶金刚石，终端产品主要为培育钻石、功能性金刚石等；控股子公司桦茂科技所处行业为人造金刚石行业，为CVD法生长金刚石。
+ 
+ 2. 热力：据2026年半年报，恒盛能源属电力、热力生产和供..." style="cursor:help;"><b>恒盛能源</b></div></td><td><div title="[2连板] 造船<br>福建 | 海峡两岸+航运；据2026年9月3日晚公告，海通发展拟向不超过35名特定对象发行A股股票，募集资金总额不超过20亿元，将全部用于船舶购置项目（投资总额22.52亿元）。该项目计划通过购置的方式新增干散货船舶及多用途重吊船共16艘，旨在扩大公司运力规模、优化船队结构与全球航线布局，提升全球化市场服务能力。
+ 
+ 海峡两岸+航运：公司位于福建省福州市。据2026年半年报，公司主要从事国际远洋以及国内沿海的干散货运输业务，为客户提供矿石、煤炭、粮食、化肥、件杂等多种货物的海上运输服务，现已成为环渤海湾到长江口岸的进江航线中煤炭运输货运量最大的民营航运企业之一；..." style="cursor:help;"><b>海通发展</b></div></td><td></td><td><div title="[2连板] 种植业<br>土地流转 | 农业；据2026年半年报，亚盛集团主业为农业，是一家集农作物种植、农产品加工、农业技术研发、农资服务、商贸流通为一体的现代农业企业集团，种植基地主要分布在甘肃、内蒙等地，种植作物覆盖牧草、马铃薯、制种玉米、啤酒花、中药材、果品、食葵、辣椒、香辛料等。" style="cursor:help;"><b>亚盛集团</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div title="[2连板] 蚂蚁概念<br>信托概念 | 零售；据2026年半年报，百大集团主营商业零售和租赁，自2008年起公司将杭州百货大楼等百货业资产委托给浙江银泰百货有限公司经营管理20年，每年可获得相对稳定的委托经营利润，受行业环境波动影响较低，是公司营收及利润的主要来源。" style="cursor:help;"><b>百大集团</b><br><span class="ml-tag-other">(商场)</span></div></td></tr><tr><td class="row-title">首板</td><td><div title="[首板] 土地流转<br>新零售 | 算力(液冷)；据2026年半年报，公司主营产品包括传统润滑油液和新能源行业液冷及特种油脂，对新能源汽车、充电站桩、可再生能源、储能等行业客户提供液冷产品；其中超级充电桩浸没式热管理液IMF SYN 4005已与许继电气达成合作并实现规模供应，电桩专用浸没式热管理液IMF SYN 5005已完成某头部企业验证并实现规模生产和供应，数据中心浸没式热管理液已完成开发并进入实验测试阶段，液冷产品EG25已准入数据中心浸没式液冷头部企业。" style="cursor:help;"><b>统一股份</b></div></td><td></td><td><div><b>柏星龙</b></div><br><div title="[首板] 版权<br>文化传媒 | AI应用+文化传媒；1. AI应用：据2026年7月29日互动易，公司子公司中华书局旗下古联公司依托古籍数字资源建设古籍大模型，运用AI赋能实现古籍的文字识别、自动标点、可视化分析等，有效提升古籍整理效率和质量，其项目成果&quot;古籍智能整理平台&quot;与&quot;三联·文明寻踪&quot;融媒体出版项目均入选2025年度出版融合发展工程重点项目
+ 
+ 2. 文化传媒：据2026年半年报，中国出版以图书、报纸、期刊等出版物出版为主业，是集出版、发行、物资供应、印刷等业务于一体的大型出版企业，旗下汇聚商务印书馆、中华书局、三联书店、人民文学出版..." style="cursor:help;"><b>中国出版</b></div><br><div title="[首板] 数字藏品<br>NFT概念 | 端侧AI(AI玩具)；据2026年半年报，公司玩具业务形成“AI智能电动玩具、IP动漫衍生品玩具、潮流玩具”三大产品线，重点发力AI智能玩具细分赛道。2026年5月，面向3-10岁儿童的麦克AI飞飞兔上市，眼睛升级为电子屏、内置丰富表情，可在对话中根据情绪自动切换，手上的胡萝卜升级为麦克风，拔出即可开启演唱模式，并联动喜马拉雅、贝瓦儿歌等正版信源库；同年8月，AI守护星上市，作为儿童智能穿戴设备采用无屏设计，并加入AI拍学及AI问答功能。" style="cursor:help;"><b>实丰文化</b></div><br><div title="[首板] 文心千帆<br>短剧 | AI应用+基础建设；1. AI应用：据2026年半年度报告，公司依托BIM技术，持续投入人工智能技术的研发与迭代，打造具有行业竞争力的AI技术矩阵，不断拓宽AI设计的应用边界，如AI辅助生成系统、智能审图平台、图形引擎、识图引擎、通用多模态大模型等，加快AI技术与设计全流程的深度融合。
+ 
+ 2. 基础建设：据2026年半年报，华阳国际是以设计和研发为龙头、以装配式建筑和BIM为核心技术的设计科技企业，拥有市政公用工程施工总承包二级资质、建筑工程施工总承包一级资质。" style="cursor:help;"><b>华阳国际</b></div></td><td><div title="[5天4板] 互动真人<br>版权 | AI应用(AI视频)；据2026年半年报，公司持续推进AIGC技术在影视内容制作各环节的应用，围绕剧本创作、分镜设计、内容制作、后期处理及宣传推广等流程开展探索实践，积极推进相关技术与短剧、漫剧、真人剧等新型内容形态的融合应用，探索利用人工智能技术辅助内容开发、画面生成、角色设计、场景搭建及视频制作等环节，逐步完善AI辅助内容生产流程；在AI剧领域，公司通过对剧本开发、内容拆解、分镜设计及制作流程的优化，提高内容开发效率，并对AI生成内容进行人工审核及创作优化，持续提升内容的完成度和表现力。" style="cursor:help;"><b>欢瑞世纪</b></div></td><td><div title="[首板] ERP<br>区块链 | 智能驾驶(无人驾驶)；据2025年11月19日互动易，公司联合相关智驾方案提供商开展的无人物流车项目目前处于技术研究阶段，暂未形成产品和收入。" style="cursor:help;"><b>通达电气</b></div></td><td><div title="[4天2板] AI审核<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。
+ 
+ 1. 数字货币：据2026年半年报，公司控股子公司海科融通主要硬件产品聚焦线下支付场景，推出多类收款设备，支持刷卡、二维码、人脸、数字人民币等不同支付方式，满足不同场景收款需求，包含传统POS、电签POS、智能POS、刷脸设备、收银插件、聚合码系列及收银一体机等。
+ 
+ 2. 金融科技：据2026年半年报，公司控股子公司海科融通拥有全国范围内经营第三方支付业务的从业资质，主营收单业务，..." style="cursor:help;"><b>翠微股份</b></div><br><div title="[首板] 稳定币<br>跨境支付 | 数字货币+金融科技；9月3日晚加密货币概念股走强，比特币重新站上8万美元。Strategy涨超17%，Circle涨超16%，Coinbase涨超10%。
+ 
+ 1. 数字货币：据2026年半年报，公司持续深化全链布局，为行业客户提供包括数币支付、智能合约、营销服务、自动分账等能力在内的数字人民币全栈产品“一站式”标准接入系统服务，继续保持在数字人民币硬钱包、发行/受理终端等领域的先发优势，推出楚天龙数字人民币营销服务产品，并成功中标某家二层运营机构省分行2026年度数字人民币营销活动项目，进一步完善数字人民币全链路服务能力。
+ 
+ 2. 金融科技：..." style="cursor:help;"><b>楚天龙</b></div></td><td><div title="[首板] 上海国资<br>氢气储运 | 上海国资+专用设备；1. 上海国资：公司的最终控制人为上海市国有资产监督管理委员会。据风鸟企业工商信息，上海微电子装备（集团）股份有限公司为非上市国有控股企业，第一大股东为上海电气控股集团有限公司，持股比例32.09%。由此，天沃科技与上海微电子装备（集团）股份有限公司同受上海电气控股集团有限公司控制，二者为同一控股股东体系下的关联企业。
+ 
+ 2. 专用设备：据2026年半年报，公司主营业务聚焦高端装备制造、国防建设、电力设计及系统解决方案三大业务板块：以子公司张化机为主体的高端装备制造业务，是国内大型非标容器制造企业之一，拥有特种设备设计与制造..." style="cursor:help;"><b>天沃科技</b></div></td><td><div title="[首板] 通用航空<br>石油石化 | 大飞机+AI眼镜；1. 大飞机：据2026年半年报，公司自研产品主要包括高分子材料类、胶带胶膜类、航电气瓶类、客/货舱零部件、精细化工类等，可等效替换国内运营的波音、空客多种型号客机上的进口航空器材，部分自研产品已写入中国商飞工艺材料产品批准书，作为航材原厂材料；截至2026年6月30日，公司共有超过3500个件号通过中国民航局航空器适航审定司批准，并与飞机制造商中国商飞（COMAC）建立了稳定的合作关系。
+ 
+ 2. AI眼镜：据2026年半年报，公司推出的AI航检眼镜用于飞机巡检及维修，可以根据不同的机型设计专属的检查流程，并且快速生成工作流，..." style="cursor:help;"><b>润贝航科</b></div></td><td><div title="[首板] 低价股<br>国有企业 | 并购重组+汽车零部件；1. 并购重组：据2025年年报，报告期内，公司原间接控股股东兵器装备集团实施存续分立，分立为兵器装备集团和中国长安汽车（新设企业）。分立前兵器装备集团所持辰致集团100%股权均分立至中国长安汽车。分立完成后，中国长安汽车间接持有湖南天雁37.25%的股份，成为湖南天雁间接控股股东
+ 
+ 2. 汽车零部件：据2026年半年报，公司属于汽车零部件及配件制造行业，主要生产和销售发动机涡轮增压器、气门等发动机零部件，持续为客户提供涡轮增压器、电子水泵等产品与服务，应用于乘用车、商用车、工程机械、农业机械等多个领域" style="cursor:help;"><b>湖南天雁</b></div></td><td><div title="[首板] 福建自贸区<br>福建 | 海峡两岸+水泥；公司是福建省最大的水泥生产企业，拥有&quot;建福&quot;、&quot;炼石&quot;两个品牌商标，均是&quot;福建省著名商标&quot;。据2026年半年报，公司主要从事水泥及熟料的生产及销售，拥有新型干法熟料水泥生产线共5条，熟料设计产能785万吨，产品主要有&quot;建福&quot;&quot;炼石&quot;两个品牌的各等级硅酸盐水泥，并取得核电工程用硅酸盐水泥、海工硅酸盐水泥两个特种水泥的生产许可。" style="cursor:help;"><b>福建水泥</b></div></td><td></td><td></td><td><div title="[首板] SPD<br>AI应用 | 海峡两岸+AI医疗；1. 海峡两岸：据2026年6月25日投资者关系活动记录表，公司作为台资背景企业，长期致力于两岸医疗卫生领域的交流与合作，历年来持续支持各项对台交流活动，在两岸医疗政策研讨、医院管理交流等方面积累了丰富经验。公司严格遵守信息披露相关规定，未主动参与或引导相关市场概念炒作。
+ 
+ 2. AI医疗：据2026年9月2日公告，公司A-AI临床专科诊疗辅助智能体已于7月30日中标抚顺市中心医院风湿免疫科专科智能体项目，公司A、C、M产品分别在争取国家卫健委“智能技术在继续医学教育中的应用研究”课题单位相关项目的入院机会" style="cursor:help;"><b>合富中国</b></div></td><td><div title="[首板] 黄酒<br>白酒 | 酿酒(黄酒)；据2026年9月2日互动易，公司国酿、青花醉等高端产品总量增长，配合控量稳价、SKU精简及精益成本管理，上半年毛利率提升至40%以上。据2026年半年报，公司主要从事黄酒的研发、酿造、生产和销售等业务，旗下拥有古越龙山、鉴湖、女儿红、状元红、沈永和五大黄酒知名品牌，“古越龙山”是中国黄酒行业标志性品牌、钓鱼台国宾馆国宴专用黄酒，产品远销日本、欧洲、东南亚等45个国家和地区。" style="cursor:help;"><b>古越龙山</b><br><span class="ml-tag-other">(黄酒)</span></div><br><div title="[首板] 转基因<br>供销社 | 农业；据2026年半年报，公司主要从事各类农作物种子的研发、生产、加工、销售和脱水菜、番茄粉、番茄酱的生产、加工、销售；棉花及其副产品和其他农产品的收购、加工、仓储、贸易业务。种子产业是公司的主导产业，自有品种经营主要以玉米杂交种的研发、繁育、加工、销售为主，并开展小麦、瓜菜等农作物种子经营" style="cursor:help;"><b>敦煌种业</b><br><span class="ml-tag-other">(农业种植)</span></div><br><div><b>新五丰</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div><b>会稽山</b><br><span class="ml-tag-other">(黄酒)</span></div><br><div title="[首板] 猪肉<br>饲料 | 饲料+猪肉；1. 饲料：据2026年半年报，公司自2007年成立以来一直从事猪饲料的研发、生产和销售业务，主要产品包括猪预混料、猪浓缩料、猪配合料等，目前已成功涉足猪料、蛋禽预混料、肉类反刍饲料、兽药销售等产业；公司不断优化饲料产品配方和生产工艺，产品品质在同类型产品中处于领先地位，在山东及东北地区具有较高的市场占有率和品牌知名度，销售区域主要覆盖华东、东北、华北、西南地区。
+ 
+ 2. 猪肉：据2026年半年报，公司主动探索转型升级路线，逐步开展生猪养殖业务，落地推行&quot;公司+农户&quot;放养经营模式。" style="cursor:help;"><b>邦基科技</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 福建自贸区<br>食品饮料 | 海峡两岸+食品饮料；公司位于福建省泉州市。据2026年半年报，公司自成立以来一直专注于调味品的研发、生产和销售，调味品类主要产品包括排骨味调料、海鲜味调料、骨汤味调料、牛肉味调料、鸡鲜味调料、餐饮菜式调料等六大类产品；复合调味粉主要包括排骨味王调味料、大骨浓汤调味料、鸡粉等产品" style="cursor:help;"><b>安记食品</b><br><span class="ml-tag-other">(调味品)</span></div><br><div title="[首板] 预制菜<br>酒店 | 旅游(酒店)；8月25日证券时报报道，2026年中秋、国庆双节相隔3天，“请3休13”拼假方案在社交平台走红。
+ 
+ 酒店：据2026年半年报，报告期内公司业务以酒店服务业为主业，开展轻资产化运营，持续盘活重资产。酒店业:公司旗下拥有“华天大酒店”“华天假日酒店”“华天精选酒店”品牌，以“自营+托管”的轻资产模式运营发展，截至报告期末，公司直营加托管酒店共55家，已开业49家（其中直营酒店20家，托管酒店29家），未开业6家，累计拥有会员606万人。" style="cursor:help;"><b>华天酒店</b><br><span class="ml-tag-other">(酒店)</span></div><br><div title="[首板] 福建自贸区<br>种植业 | 海峡两岸+种植业；公司地处福建省福州市，据2026年半年报，公司主要业务为造林营林、林木产品加工与销售等，其中造林营林业务包括苗木培育、林木种植及林木（苗木）产品销售，通过“林板一体化”工程为下游林产品加工业提供绿色、环保、可持续的原材料，公司目前经营林区以杉树、松树为主，已实现林业生产苗木的自给自足并有部分外销，所育苗木具有良种壮苗优势" style="cursor:help;"><b>平潭发展</b><br><span class="ml-tag-other">(林业)</span></div><br><div title="[首板] 猪肉<br>养殖业 | 农业(猪肉)；据2026年半年报，公司主营饲料、生猪养殖、饲料原料销售；生猪养殖业务主要采用母猪自养与“公司+农户”代养育肥两种模式，其中母猪自养模式由公司直接负责母猪饲养、仔猪生产与销售，母猪场主要以租赁方式运营，“公司+农户”模式由公司与养殖户签订代养合同并统一提供种苗、饲料、药品疫苗及技术服务，业务主要集中在湖南、安徽地区。截至2026年6月30日，公司存栏生物资产46,729头，其中自繁消耗性生物资产存栏40,839头，报告期内累计销售生猪5.32万头。" style="cursor:help;"><b>正虹科技</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div><b>罗 牛 山</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div title="[首板] 养殖业<br>水产品 | 农业(水产品)；据2026年半年报，公司主要业务涵盖远洋捕捞、水产品加工贸易及海上渔业服务等板块，其中远洋捕捞作业方式包括金枪鱼延绳钓、金枪鱼围网、鱿鱼钓、各种拖网作业等，捕捞作业区域遍布三大洋及南极海域。产品种类包括软体鱼、硬体鱼、虾、蟹、贝类及其制品，其中金枪鱼、鱿鱼、虾类及其制品为公司的拳头产品；此外，公司还提供海上加油与运输服务。" style="cursor:help;"><b>中水渔业</b><br><span class="ml-tag-other">(渔业)</span></div><br><div><b>新 希 望</b><br><span class="ml-tag-other">(猪肉)</span></div><br><div title="[首板] 小红书概念<br>电子商务 | 宠物经济；据2026年半年报，公司专注于宠物用品和宠物食品的研发、生产和销售，主要产品包括宠物牵引用具、宠物玩具等宠物用品和宠物零食、宠物干粮、宠物湿粮等宠物食品，已成为国内规模较大的宠物产品制造商，在宠物牵引用具领域具备优势地位；其中宠物零食SKU达上千个，宠物牵引用具SKU达十万余个，年开发八千余款；公司在柬埔寨、孟加拉均设有海外生产基地，配备宠物零食、宠物牵引用具和宠物玩具等多条生产线，预计2026年下半年实现柬埔寨新产能的逐步投产。" style="cursor:help;"><b>源飞宠物</b><br><span class="ml-tag-other">(宠物食品)</span></div><br><div title="[3天2板] 饲料<br>农业 | 农业(饲料)；据2026年半年报，播恩集团是一家聚焦幼小动物营养、深耕教槽料、乳猪料等高端幼小动物营养产品的国家农业产业化重点龙头企业，报告期内公司从“幼小动物营养供应商”向“母仔一体化营养专家”持续升级，产品体系分为预混合饲料、浓缩饲料及覆盖仔猪、生长育肥猪、蛋鸡等全阶段的配合饲料三大类" style="cursor:help;"><b>播恩集团</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 猪肉<br>养殖业 | 农业(猪肉)；9月2日晚公告，子公司一海农业获衢江法院受理预重整，涉案五家子公司涉工程款12.96亿元及资金占用费等。若重整成功，利于优化资产负债，预计不影响本期及期后利润。其他前期诉讼仲裁正常推进；新增小额诉讼合计约1.11亿元，占净资产4.70%。
+ 
+ 猪肉：据2026年半年报，天邦食品主营业务为生猪养殖和猪肉制品加工，主要产品为食品及食品相关类别中的商品猪、猪肉生鲜产品、猪肉加工产品等；2026年上半年实现商品猪销售388.75万头（其中仔猪销售146.83万头），销售头数同比增长31.41%（剔除仔猪后头数增长20.48%）；猪肉制品加工业务当..." style="cursor:help;"><b>天邦食品</b><br><span class="ml-tag-other">(饲料)</span></div><br><div title="[首板] 预制菜<br>食品饮料 | 海峡两岸+预制菜；公司位于福建省福州市。据2026年半年报，公司主要从事速冻菜肴制品等食品的生产和销售，速冻菜肴制品包括黄金鲍、黑金鲍、带鱼、牛羊肉卷、培根等，旗下“东鸥”品牌主要为速冻菜肴制品；2026年上半年速冻菜肴制品生产量同比增长37.32%，主要系本报告期内速冻菜肴制品销售量增长，产量相应增长。" style="cursor:help;"><b>海欣食品</b><br><span class="ml-tag-other">(食品饮料)</span></div><br><div title="[首板] 民用爆破<br>西藏自治区 | 股权转让+民用爆破；1. 股权转让：据2026年8月9日晚公告，西藏建工建材集团有限公司将其所持高争民爆9419.56万股股份（占公司总股本的34%）无偿划转至西藏地质矿产集团有限公司。本次权益变动后，藏建集团持股比例由57.38%降至23.38%，不再为上市公司控股股东；地矿集团持股34%，成为高争民爆控股股东，实际控制人仍为西藏自治区国资委。本次划转不涉及上市公司资产、负债、业务及人员的转移。
+ 
+ 2. 民用爆破：据2026年半年报，公司属民用爆破行业，是西藏自治区集研发、生产、销售、运输、爆破服务于一体的全产业链综合型企业，民爆产品主要包..." style="cursor:help;"><b>高争民爆</b><br><span class="ml-tag-other">(股权转让)</span></div><br><div title="[首板] 兽药<br>农业 | 兽药+海峡两岸；公司位于福建南平。据2026年半年报，公司是一家专注于兽药研发、生产和销售的高新技术企业，动保系列主要包括兽药原料药、制剂、益生菌及绿色微生物功能添加剂等，公司继续在微生物发酵类动保产品领域深耕，是全球同类产品的主要制造商之一，主要兽药产品均符合中国兽药典、美国药典及欧洲药典等标准，其中饲料级亚甲基水杨酸杆菌肽通过了美国FDA、cGMP现场检查，杆菌肽锌预混剂、硫酸黏菌素预混剂、黄霉素预混剂等均通过了澳大利亚农药和兽药管理局GMP现场检查。" style="cursor:help;"><b>绿康生化</b><br><span class="ml-tag-other">(兽药)</span></div></td></tr></table></div>
 
 <h2 class="section-title">📊 主线数据</h2><div class="ml-table-wrap"><table class="ml-data-table"><tr><th>方向</th><th colspan="9" class="ml-header rating-B">AI算力 (B级) <span class="trend-tag trend-flat">→走平</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th><th colspan="3" class="ml-header rating-D">机器人 (D级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th><th colspan="4" class="ml-header rating-B">AI应用 (B级) <span class="trend-tag trend-up">↑升温</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th><th colspan="7" class="ml-header rating-D">新能源电网 (D级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th><th colspan="6" class="ml-header rating-D">军工航天 (D级) <span class="trend-tag trend-flat">→走平</span><br><span class="rating-desc">零星表现 (资金零散参与)</span></th><th colspan="7" class="ml-header rating-B">周期资源 (B级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">重要分支 (资金稳定参与)</span></th><th colspan="2" class="ml-header rating-C">医药 (C级) <span class="trend-tag trend-down">↓退潮</span><br><span class="rating-desc">活跃参与 (有一定资金关注)</span></th></tr><tr><th>分支</th><td class="sub-cell rating-D">PCB<br><small>D级</small></td><td class="sub-cell rating-E">元件<br><small>E级</small></td><td class="sub-cell rating-D">光通信<br><small>D级</small></td><td class="sub-cell rating-E">半导体<br><small>E级</small></td><td class="sub-cell rating-E">存储<br><small>E级</small></td><td class="sub-cell rating-B">消费电子<br><small>B级</small></td><td class="sub-cell rating-B">液冷<br><small>B级</small></td><td class="sub-cell rating-D">算力<br><small>D级</small></td><td class="sub-cell rating-E">芯片<br><small>E级</small></td><td class="sub-cell rating-E">PEEK<br><small>E级</small></td><td class="sub-cell rating-E">减速器<br><small>E级</small></td><td class="sub-cell rating-B">机器人<br><small>B级</small></td><td class="sub-cell rating-A">AI应用<br><small>A级</small></td><td class="sub-cell rating-A">传媒<br><small>A级</small></td><td class="sub-cell rating-E">智能驾驶<br><small>E级</small></td><td class="sub-cell rating-D">金融科技<br><small>D级</small></td><td class="sub-cell rating-E">储能<br><small>E级</small></td><td class="sub-cell rating-E">光伏<br><small>E级</small></td><td class="sub-cell rating-E">核电<br><small>E级</small></td><td class="sub-cell rating-E">氢能<br><small>E级</small></td><td class="sub-cell rating-E">电力<br><small>E级</small></td><td class="sub-cell rating-E">电网<br><small>E级</small></td><td class="sub-cell rating-E">风电<br><small>E级</small></td><td class="sub-cell rating-E">低空经济<br><small>E级</small></td><td class="sub-cell rating-D">军工<br><small>D级</small></td><td class="sub-cell rating-E">卫星<br><small>E级</small></td><td class="sub-cell rating-E">无人机<br><small>E级</small></td><td class="sub-cell rating-E">航天<br><small>E级</small></td><td class="sub-cell rating-NA">船舶<br><small>—</small></td><td class="sub-cell rating-C">化工<br><small>C级</small></td><td class="sub-cell rating-D">新材料<br><small>D级</small></td><td class="sub-cell rating-D">有色<br><small>D级</small></td><td class="sub-cell rating-E">油气<br><small>E级</small></td><td class="sub-cell rating-E">煤炭<br><small>E级</small></td><td class="sub-cell rating-D">航运<br><small>D级</small></td><td class="sub-cell rating-E">黑色<br><small>E级</small></td><td class="sub-cell rating-E">创新药<br><small>E级</small></td><td class="sub-cell rating-D">医药<br><small>D级</small></td></tr></table></div>
 
