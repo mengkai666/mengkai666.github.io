@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-04 17:04:18",
+    "generated_at": "2026-12-04 18:30:04",
     "report_date": "2026-12-04",
     "target_date": "2026-12-07",
     "market_date": "2026-12-04",
@@ -292,7 +292,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 17.61,
+      "latest_close": 19.37,
       "height": 3
     },
     {
@@ -302,7 +302,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 7.28,
+      "latest_close": 8.01,
       "height": 3
     },
     {
@@ -312,7 +312,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 3.61,
+      "latest_close": 3.97,
       "height": 3
     },
     {
@@ -322,7 +322,7 @@
       "pool_type": "【2连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 15.37,
+      "latest_close": 16.91,
       "height": 2
     },
     {
@@ -332,7 +332,7 @@
       "pool_type": "【2连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 10.73,
+      "latest_close": 11.8,
       "height": 2
     },
     {
@@ -342,7 +342,7 @@
       "pool_type": "【2连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 41.34,
+      "latest_close": 49.61,
       "height": 2
     },
     {
@@ -352,7 +352,7 @@
       "pool_type": "【1板·主线中坚】",
       "entry_rule": "• 买点：高开 +2%~+6%（12.04~12.51元），率先放量回封打板（胜出者）。",
       "defense_rule": "同身位掉队或破分时黄线坚决止损。",
-      "latest_close": 25.0,
+      "latest_close": 27.5,
       "height": null
     },
     {
@@ -362,7 +362,7 @@
       "pool_type": "【2板】",
       "entry_rule": "• 买点：高开 +2%~+6%（12.04~12.51元），率先放量回封打板（胜出者）。",
       "defense_rule": "同身位掉队或破分时黄线坚决止损。",
-      "latest_close": 5.18,
+      "latest_close": 5.7,
       "height": null
     },
     {
@@ -372,7 +372,7 @@
       "pool_type": "【收24.19 (+8.18%) · MA5 20.43】",
       "entry_rule": "• 买点：常山北明（回踩分时黄线（23.59元）企稳后 0.5~1.0成 跟随。）",
       "defense_rule": "跌破 MA5 坚决止损。",
-      "latest_close": 22.36,
+      "latest_close": 24.19,
       "height": null
     }
   ],
@@ -403,19 +403,31 @@
     }
   ],
   "job": {
-    "job_id": "42d1f7898d874b0ba46c66f399453a77",
+    "job_id": "a38567f7fd2c4cfb97c178349fca7b52",
     "name": "盘后每日更新",
-    "status": "interrupted",
-    "started_at": "2026-12-02T18:30:01+08:00",
-    "finished_at": "2026-12-04T17:04:31+08:00",
+    "status": "running",
+    "started_at": "2026-12-04T18:30:01+08:00",
+    "finished_at": null,
     "steps": [
       {
         "name": "采集当日数据并构建最新 bundle.json",
-        "status": "interrupted",
-        "started_at": "2026-12-02T18:30:01+08:00"
+        "status": "succeeded",
+        "started_at": "2026-12-04T18:30:01+08:00",
+        "finished_at": "2026-12-04T18:30:26+08:00"
+      },
+      {
+        "name": "同步多端资产与精简 APK 静态目录",
+        "status": "succeeded",
+        "started_at": "2026-12-04T18:30:26+08:00",
+        "finished_at": "2026-12-04T18:30:32+08:00"
+      },
+      {
+        "name": "推送云端 GitHub Pages",
+        "status": "running",
+        "started_at": "2026-12-04T18:30:32+08:00"
       }
     ],
-    "message": "上次更新进程已退出，请重新运行更新。"
+    "message": ""
   },
   "strategy_evidence": {
     "schema_version": "strategy-evidence-inspection/v1",
@@ -460,8 +472,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "ccb3c0ff9fbf1358a611",
-  "observed_at": "2026-12-04T17:05:40+08:00",
+  "snapshot_id": "17cd2bec9284f0204165",
+  "observed_at": "2026-12-04T18:30:37+08:00",
   "alerts": {
     "active": [
       {
@@ -471,12 +483,6 @@
         "severity": "warning"
       },
       {
-        "key": "job_failed:42d1f7898d874b0ba46c66f399453a77",
-        "title": "上次更新未完成",
-        "detail": "上次更新进程已退出，请重新运行更新。",
-        "severity": "error"
-      },
-      {
         "key": "strategy_audit",
         "title": "缺少同日审计快照",
         "detail": "文字场景尚不能绑定验证证据；请查看策略规则与验证证据。",
@@ -484,6 +490,14 @@
       }
     ],
     "history": [
+      {
+        "key": "job_failed:42d1f7898d874b0ba46c66f399453a77",
+        "title": "上次更新未完成",
+        "detail": "上次更新进程已退出，请重新运行更新。",
+        "severity": "error",
+        "state": "resolved",
+        "observed_at": "2026-12-04T18:30:22+08:00"
+      },
       {
         "key": "job_failed:42d1f7898d874b0ba46c66f399453a77",
         "title": "上次更新未完成",
