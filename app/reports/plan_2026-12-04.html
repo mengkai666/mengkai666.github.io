@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="9f6179f06843d55f"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="report-date" content="2026-12-04"><meta name="target-trade-date" content="2026-12-07"><title>2026-12-04 抱团研究与明日预案</title><style>body{margin:0;background:#090e15;color:#e6edf3}</style><!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
+<!doctype html><html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="97aba52f3696853e"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="report-date" content="2026-12-04"><meta name="target-trade-date" content="2026-12-07"><title>2026-12-04 抱团研究与明日预案</title><style>body{margin:0;background:#090e15;color:#e6edf3}</style><!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
    主线强度追踪终端 · Ant Design 5.x 紧凑金融工作台设计系统
    默认：Ant Design 经典浅色工作台 (#f5f5f5 画布 + #ffffff 纯白卡片 + #1677ff 拂晓蓝)
    支持：顶部 Segmented 一键切换 Ant Design Dark 暗黑算法 (#141414 + #1f1f1f)
@@ -299,6 +299,15 @@ html[data-report-theme="mainline"] a {
 }
 html[data-report-theme="mainline"] a:hover {
   color: var(--ant-color-primary-hover);
+}
+html[data-report-theme="mainline"] #sec-daily-review-entry a.dr-entry-cta {
+  background: var(--ant-color-primary-btn) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ant-color-primary-btn) !important;
+}
+html[data-report-theme="mainline"] #sec-daily-review-entry a.dr-entry-cta:hover {
+  background: var(--ant-color-primary-btn-hover) !important;
+  color: #ffffff !important;
 }
 
 html[data-report-theme="mainline"] section[id],
@@ -1169,6 +1178,175 @@ html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:
   color: var(--ant-color-text) !important;
 }
 
+/* 主报告两大区块分组横幅（Ant Design Section Header） */
+html[data-report-theme="mainline"] .qt-hub-group {
+  margin: 18px 0 8px;
+}
+html[data-report-theme="mainline"] .qt-hub-banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 16px;
+  margin-bottom: 12px;
+  background: var(--ant-color-bg-container);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: var(--ant-radius-lg);
+  box-shadow: var(--ant-shadow-card);
+}
+html[data-report-theme="mainline"] .qt-hub-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+html[data-report-theme="mainline"] .qt-hub-tag-blue {
+  color: var(--ant-color-primary-text);
+  background: var(--ant-color-primary-bg);
+  border: 1px solid var(--ant-color-primary-border);
+}
+html[data-report-theme="mainline"] .qt-hub-tag-gold {
+  color: var(--ant-gold);
+  background: var(--ant-gold-bg);
+  border: 1px solid var(--ant-gold-border);
+}
+html[data-report-theme="mainline"] .qt-hub-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 19px !important;
+  line-height: 1.4 !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
+}
+
+/* 连板高度四大战法自适应预案 (.annual-tactics-guide / .atg-*) Ant Design 双模适配 */
+html[data-report-theme="mainline"] .annual-tactics-guide {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text) !important;
+  box-shadow: none !important;
+}
+html[data-report-theme="mainline"] .atg-rule-card {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius) !important;
+  padding: 10px 12px !important;
+  min-width: 0;
+}
+html[data-report-theme="mainline"] .atg-rule-cyan { border-top: 2px solid var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-rule-red { border-top: 2px solid var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-rule-gold { border-top: 2px solid var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-rule-purple { border-top: 2px solid var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-rule-title {
+  display: block;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px;
+}
+html[data-report-theme="mainline"] .atg-rule-cyan .atg-rule-title { color: var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-rule-red .atg-rule-title { color: var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-rule-gold .atg-rule-title { color: var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-rule-purple .atg-rule-title { color: var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-rule-desc {
+  font-size: 12px !important;
+  line-height: 1.55 !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"] .atg-plans-panel {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+}
+html[data-report-theme="mainline"] .atg-plan-card {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius) !important;
+  padding: 12px 14px !important;
+  min-width: 0;
+}
+html[data-report-theme="mainline"] .atg-plan-cyan { border-color: var(--ant-cyan-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-red { border-color: var(--ant-red-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-gold { border-color: var(--ant-gold-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-purple { border-color: var(--ant-purple-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+html[data-report-theme="mainline"] .atg-plan-name {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .atg-plan-cyan .atg-plan-name { color: var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-plan-red .atg-plan-name { color: var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-plan-gold .atg-plan-name { color: var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-plan-purple .atg-plan-name { color: var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-plan-body {
+  font-size: 12.5px !important;
+  line-height: 1.65 !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"] .atg-plan-body b {
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"] .atg-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.4;
+  border: 1px solid var(--ant-color-border);
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text-secondary);
+}
+html[data-report-theme="mainline"] .atg-badge-blue {
+  color: var(--ant-color-primary-text) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-cyan {
+  color: var(--ant-cyan) !important;
+  background: var(--ant-cyan-bg) !important;
+  border-color: var(--ant-cyan-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-red {
+  color: var(--ant-red) !important;
+  background: var(--ant-red-bg) !important;
+  border-color: var(--ant-red-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-gold {
+  color: var(--ant-gold) !important;
+  background: var(--ant-gold-bg) !important;
+  border-color: var(--ant-gold-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-purple {
+  color: var(--ant-purple) !important;
+  background: var(--ant-purple-bg) !important;
+  border-color: var(--ant-purple-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-neutral {
+  color: var(--ant-color-text-tertiary) !important;
+  background: var(--ant-color-fill-alter) !important;
+  border-color: var(--ant-color-border) !important;
+}
+html[data-report-theme="mainline"] .atg-col-cyan { color: var(--ant-cyan) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-blue { color: var(--ant-color-primary-text) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-red,
+html[data-report-theme="mainline"] .atg-col-stop { color: var(--ant-red) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-purple { color: var(--ant-purple) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text) !important; font-weight: 600; }
+
 /* Mobile Responsive Layout */
 @media (max-width: 760px) {
   html[data-report-theme="mainline"] body {
@@ -1506,10 +1684,10 @@ html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:
         <div class="np-watch">触发：首次回封且同题材至少 2 只保持红盘</div><div class="np-invalid">失效：跌破昨日收盘且题材无跟随</div></article><article class="np-card"><h3>华映科技 <span class="np-code">sz000536</span></h3>
         <p class="np-muted">仅观察，未获开仓许可</p><p>未复权收盘参考 3.97 · 2026-12-04</p>
         <div class="np-watch">触发：放量晋级且同梯队至少 1 只跟随</div><div class="np-invalid">失效：炸板后不能回封或同梯队集体转弱</div></article></div><p class="np-muted">收盘参考不是入场价。未提供实际持仓，本页不生成个人账户的加减仓数量。</p></div>
-      <div class="np-section"><h2>05 / 情景推演 · 2026-12-07</h2><p class="np-summary">以下是根据当前证据制定的条件预案，盘中结果尚未发生。仅记录条件，保持不开新仓；资格通过后再复核信号。</p><div class="np-scroll"><table class="np-wide"><thead><tr><th>情景</th><th>板块确认</th><th>股票应对</th><th>转债应对</th><th>失效 / 切换</th></tr></thead><tbody><tr><td><b>强势延续</b></td><td>AI算力高标 华映科技 竞价高开承接稳定，第二梯队（神州信息、华胜天成）同步换手转强，避免单股独苗硬顶。</td><td>常山北明(收24.19/MA5 20.43)、荣联科技(收13.77/MA5 11.66) 守稳均线承接区；其中 荣联科技(10日+89.67%)、慧博云通(10日+105.96%) 近期涨幅较大，需另外核对异常波动口径与公司公告；实际下单仅考虑规则筛选候选。</td><td>茂莱转债(收191.56)、山石转债(收153.33) 与正股同步走强且站稳日内均价线，溢价未单边急剧放大；急拉后先看回踩承接。</td><td>板块跟随消失、华映科技 炸板大面或核心跌破早盘承接区，取消延续判断。</td></tr><tr><td><b>分歧修复</b></td><td>早盘分歧回落后，等待 华映科技 或卡位先锋（神州信息、华胜天成）9:35 首次放量有效回封，且同题材至少 2 只红盘助攻。</td><td>核验 常山北明(收24.19/MA5 20.43)、荣联科技(收13.77/MA5 11.66) 回踩 MA5 支撑带缩量止跌并放量拐头；其中 荣联科技(10日+89.67%)、慧博云通(10日+105.96%) 近期涨幅较大，需另外核对异常波动口径与公司公告；新候选须同时满足三道开关。</td><td>正股率先止跌翻红，茂莱转债(收191.56)、山石转债(收153.33) 重回盘中分时均价线上方站稳；只记录可验证的股债共振信号。</td><td>10:00 仍无首板扩散、华映科技 回封再开或正股继续破位走弱，取消修复判断。</td></tr><tr><td><b>转弱防守</b></td><td>AI算力中位梯队（神州信息、华胜天成）连续掉队大跌、常山北明、红太阳、嘉环科技 等断板负反馈扩大。</td><td>取消新开仓观察触发，严禁抄底断板股（常山北明、红太阳、嘉环科技）。已有可卖持仓按原风险规则评估，新买股票受T+1约束。</td><td>茂莱转债(收191.56)、山石转债(收153.33) 出现债强股弱背离、高溢价主动压缩或跌破均价线时停止追价；按日内风控限额处理。</td><td>只有断板风险锚止跌、主线扩散恢复并重新通过资格核验，才转回观察。</td></tr></tbody></table></div><details><summary>广度弱、接力弱：高位退潮优先 · 规则引擎原始条件</summary><ul><li>市场广度弱</li><li>接力质量弱</li><li>高位负反馈需要先止住</li></ul><p><b>竞价 9:25</b></p><ul><li>高位核心竞价低于预期时不追</li><li>观察是否出现批量低开与撤单</li></ul><p><b>开盘 9:35</b></p><ul><li>9:35 前跌停和炸板不再扩张</li><li>高位反馈不继续向中位传导</li></ul><p><b>确认 10:00</b></p><ul><li>10:00 前至少看到宽度或晋级一项修复</li><li>否则维持风险优先</li></ul><p><b>午后</b></p><ul><li>午后只记录修复信号</li><li>修复未扩散前不启动交易候选</li></ul><b>失效条件</b><ul><li>跌停扩张并伴随高位负反馈</li><li>晋级继续恶化且核心失守</li></ul><p class="np-muted">上述为情景假设，仓位调整条款须在资格与信号通过后重新评估。</p></details><details><summary>风险观察：等待宽度与接力同时止跌 · 规则引擎原始条件</summary><ul><li>宽度弱</li><li>接力弱</li><li>当前跌停约58家</li></ul><p><b>竞价 9:25</b></p><ul><li>竞价只记录状态，不把高开当作反转</li><li>观察核心是否出现承接</li></ul><p><b>开盘 9:35</b></p><ul><li>9:35 前上涨家数不再恶化</li><li>高位负反馈收敛</li></ul><p><b>确认 10:00</b></p><ul><li>10:00 前宽度和接力至少一项明确改善</li><li>改善不能只来自单只个股</li></ul><p><b>午后</b></p><ul><li>午后确认修复能否扩散</li><li>未扩散则继续防守</li></ul><b>失效条件</b><ul><li>跌停继续增加</li><li>负反馈向中位梯队扩散</li></ul><p class="np-muted">上述为情景假设，仓位调整条款须在资格与信号通过后重新评估。</p></details></div>
+      <div class="np-section"><h2>05 / 情景推演 · 2026-12-07</h2><p class="np-summary">以下是根据当前证据制定的条件预案，盘中结果尚未发生。仅记录条件，保持不开新仓；资格通过后再复核信号。</p><div class="np-scroll"><table class="np-wide"><thead><tr><th>情景</th><th>板块确认</th><th>股票应对</th><th>转债应对</th><th>失效 / 切换</th></tr></thead><tbody><tr><td><b>强势延续</b></td><td>AI算力高标 华映科技 竞价高开承接稳定，第二梯队（神州信息、华胜天成）同步换手转强，避免单股独苗硬顶。</td><td>常山北明(收24.19/MA5 20.43)、荣联科技(收13.77/MA5 11.66) 守稳均线承接区；其中 荣联科技(10日+89.67%)、慧博云通(10日+105.96%) 近期涨幅较大，需另外核对异常波动口径与公司公告；实际下单仅考虑规则筛选候选。</td><td>茂莱转债(收191.56)、山石转债(收153.33) 与正股同步走强且站稳日内均价线，溢价未单边急剧放大；急拉后先看回踩承接。</td><td>板块跟随消失、华映科技 炸板大面或核心跌破早盘承接区，取消延续判断。</td></tr><tr><td><b>分歧修复</b></td><td>早盘分歧回落后，等待 华映科技 或卡位先锋（神州信息、华胜天成）9:35 首次放量有效回封，且同题材至少 2 只红盘助攻。</td><td>核验 常山北明(收24.19/MA5 20.43)、荣联科技(收13.77/MA5 11.66) 回踩 MA5 支撑带缩量止跌并放量拐头；其中 荣联科技(10日+89.67%)、慧博云通(10日+105.96%) 近期涨幅较大，需另外核对异常波动口径与公司公告；新候选须同时满足三道开关。</td><td>正股率先止跌翻红，茂莱转债(收191.56)、山石转债(收153.33) 重回盘中分时均价线上方站稳；只记录可验证的股债共振信号。</td><td>10:00 仍无首板扩散、华映科技 回封再开或正股继续破位走弱，取消修复判断。</td></tr><tr><td><b>转弱防守</b></td><td>AI算力中位梯队（神州信息、华胜天成）连续掉队大跌、高位断板股 等断板负反馈扩大。</td><td>取消新开仓观察触发，严禁抄底断板股（高位断板股）。已有可卖持仓按原风险规则评估，新买股票受T+1约束。</td><td>茂莱转债(收191.56)、山石转债(收153.33) 出现债强股弱背离、高溢价主动压缩或跌破均价线时停止追价；按日内风控限额处理。</td><td>只有断板风险锚止跌、主线扩散恢复并重新通过资格核验，才转回观察。</td></tr></tbody></table></div><details><summary>广度弱、接力弱：高位退潮优先 · 规则引擎原始条件</summary><ul><li>市场广度弱</li><li>接力质量弱</li><li>高位负反馈需要先止住</li></ul><p><b>竞价 9:25</b></p><ul><li>高位核心竞价低于预期时不追</li><li>观察是否出现批量低开与撤单</li></ul><p><b>开盘 9:35</b></p><ul><li>9:35 前跌停和炸板不再扩张</li><li>高位反馈不继续向中位传导</li></ul><p><b>确认 10:00</b></p><ul><li>10:00 前至少看到宽度或晋级一项修复</li><li>否则维持风险优先</li></ul><p><b>午后</b></p><ul><li>午后只记录修复信号</li><li>修复未扩散前不启动交易候选</li></ul><b>失效条件</b><ul><li>跌停扩张并伴随高位负反馈</li><li>晋级继续恶化且核心失守</li></ul><p class="np-muted">上述为情景假设，仓位调整条款须在资格与信号通过后重新评估。</p></details><details><summary>风险观察：等待宽度与接力同时止跌 · 规则引擎原始条件</summary><ul><li>宽度弱</li><li>接力弱</li><li>当前跌停约58家</li></ul><p><b>竞价 9:25</b></p><ul><li>竞价只记录状态，不把高开当作反转</li><li>观察核心是否出现承接</li></ul><p><b>开盘 9:35</b></p><ul><li>9:35 前上涨家数不再恶化</li><li>高位负反馈收敛</li></ul><p><b>确认 10:00</b></p><ul><li>10:00 前宽度和接力至少一项明确改善</li><li>改善不能只来自单只个股</li></ul><p><b>午后</b></p><ul><li>午后确认修复能否扩散</li><li>未扩散则继续防守</li></ul><b>失效条件</b><ul><li>跌停继续增加</li><li>负反馈向中位梯队扩散</li></ul><p class="np-muted">上述为情景假设，仓位调整条款须在资格与信号通过后重新评估。</p></details></div>
       <div class="np-section"><h2>盘中执行顺序</h2><div class="np-timeline"><div class="np-card"><p class="np-time">9:25 · 竞价</p><p>核对公告、主线核心与风险锚；高开幅度不能单独确认抱团。</p></div><div class="np-card"><p class="np-time">9:35 · 承接</p><p>比较核心与跟随股，记录回落承接、上涨家数和跌停反馈。</p></div><div class="np-card"><p class="np-time">10:00 · 确认</p><p>核对梯队晋级和板块扩散；仍未确认则取消相应触发。</p></div><div class="np-card"><p class="np-time">午后 · 复核</p><p>检查强势是否扩散或回吐；债股背离时降低预期，更新失效记录。</p></div></div><p class="np-tagline">股票 T+1：新买股票当日不能卖出。转债可日内回转，但需考虑价差、滑点与流动性；隔夜是否持有应由策略风险约束决定。</p></div>
-      <details><summary>不追名单 · 断板与证据失效</summary><p>常山北明（昨6板）、红太阳（昨3板）、嘉环科技（昨2板）、东华软件（昨2板）、先锋电子（昨2板）、荣联科技（昨2板）、捷昌驱动（昨2板）、直真科技（昨2板）、深圳华强（昨2板）、山石网科（昨2板）、新亚制程（昨2板）</p><p class="np-muted">断板仅作为风险观察，不推断次日必跌或任何反弹都为出货。追价前还须排查公告、涨跌停与不可成交风险。</p></details>
-      <details><summary>昨日预案对账</summary><p>2026-12-03 · 观察池 123 只：34 只收涨、88 只收跌，等权 -3.16%</p><p class="np-muted">观察池收盘表现，不等于策略成交收益或胜率。</p><div class="np-scroll"><table><thead><tr><th>标的</th><th>当时角色</th><th>单日表现</th><th>结果</th></tr></thead><tbody><tr><td>三未信安 <span class="np-code">sh688489</span></td><td>观察池</td><td><span class="np-up">+20.00%</span></td><td>涨停 · 2 板</td></tr><tr><td>东方海洋 <span class="np-code">sz002086</span></td><td>风险锚</td><td><span class="np-up">+10.09%</span></td><td>涨停 · 1 板</td></tr><tr><td>兰石重装 <span class="np-code">sh603169</span></td><td>观察池</td><td><span class="np-up">+10.04%</span></td><td>涨停 · 2 板</td></tr><tr><td>江南化工 <span class="np-code">sz002226</span></td><td>观察池</td><td><span class="np-up">+10.03%</span></td><td>涨停 · 2 板</td></tr><tr><td>大唐电信 <span class="np-code">sh600198</span></td><td>进攻观察</td><td><span class="np-up">+10.03%</span></td><td>涨停 · 3 板</td></tr><tr><td>电科网安 <span class="np-code">sz002268</span></td><td>观察池</td><td><span class="np-up">+10.02%</span></td><td>涨停 · 2 板</td></tr><tr><td>博菲电气 <span class="np-code">sz001255</span></td><td>观察池</td><td><span class="np-up">+10.00%</span></td><td>涨停 · 2 板</td></tr><tr><td>华胜天成 <span class="np-code">sh600410</span></td><td>风险锚</td><td><span class="np-up">+10.00%</span></td><td>涨停 · 1 板</td></tr><tr><td>金浦钛业 <span class="np-code">sz000545</span></td><td>观察池</td><td><span class="np-up">+10.00%</span></td><td>涨停 · 2 板</td></tr><tr><td>格尔软件 <span class="np-code">sh603232</span></td><td>进攻观察</td><td><span class="np-up">+9.99%</span></td><td>涨停 · 3 板</td></tr><tr><td>华映科技 <span class="np-code">sz000536</span></td><td>进攻观察</td><td><span class="np-up">+9.97%</span></td><td>涨停 · 3 板</td></tr><tr><td>神州信息 <span class="np-code">sz000555</span></td><td>观察池</td><td><span class="np-up">+9.97%</span></td><td>涨停 · 2 板</td></tr><tr><td>东方嘉盛 <span class="np-code">sz002889</span></td><td>风险锚</td><td><span class="np-up">+9.97%</span></td><td>涨停 · 1 板</td></tr><tr><td>荣联科技 <span class="np-code">sz002642</span></td><td>进攻观察</td><td><span class="np-up">+9.29%</span></td><td>断板（昨 2 板）</td></tr><tr><td>常山北明 <span class="np-code">sz000158</span></td><td>风险锚</td><td><span class="np-up">+8.18%</span></td><td>断板（昨 6 板）</td></tr><tr><td>恒宝股份 <span class="np-code">sz002104</span></td><td>观察池</td><td><span class="np-up">+8.03%</span></td><td>断板（昨 1 板）</td></tr><tr><td>吉大正元 <span class="np-code">sz003029</span></td><td>观察池</td><td><span class="np-up">+6.78%</span></td><td>断板（昨 1 板）</td></tr><tr><td>东信和平 <span class="np-code">sz002017</span></td><td>观察池</td><td><span class="np-up">+6.76%</span></td><td>断板（昨 1 板）</td></tr><tr><td>国盾量子 <span class="np-code">sh688027</span></td><td>观察池</td><td><span class="np-up">+5.43%</span></td><td>断板（昨 1 板）</td></tr><tr><td>正丹股份 <span class="np-code">sz300641</span></td><td>观察池</td><td><span class="np-up">+5.37%</span></td><td>断板（昨 1 板）</td></tr><tr><td>楚天龙 <span class="np-code">sz003040</span></td><td>观察池</td><td><span class="np-up">+5.05%</span></td><td>断板（昨 1 板）</td></tr><tr><td>利欧股份 <span class="np-code">sz002131</span></td><td>观察池</td><td><span class="np-up">+4.32%</span></td><td>断板（昨 1 板）</td></tr><tr><td>獐子岛 <span class="np-code">sz002069</span></td><td>观察池</td><td><span class="np-up">+4.28%</span></td><td>断板（昨 1 板）</td></tr><tr><td>证通电子 <span class="np-code">sz002197</span></td><td>风险锚</td><td><span class="np-up">+4.01%</span></td><td></td></tr><tr><td>海洋王 <span class="np-code">sz002724</span></td><td>风险锚</td><td><span class="np-up">+3.31%</span></td><td></td></tr><tr><td>科大国创 <span class="np-code">sz300520</span></td><td>观察池</td><td><span class="np-up">+3.10%</span></td><td>断板（昨 1 板）</td></tr><tr><td>先锋电子 <span class="np-code">sz002767</span></td><td>进攻观察</td><td><span class="np-up">+2.92%</span></td><td>断板（昨 2 板）</td></tr><tr><td>顺鑫农业 <span class="np-code">sz000860</span></td><td>风险锚</td><td><span class="np-up">+2.48%</span></td><td></td></tr><tr><td>深圳华强 <span class="np-code">sz000062</span></td><td>进攻观察</td><td><span class="np-up">+2.22%</span></td><td>断板（昨 2 板）</td></tr><tr><td>日出东方 <span class="np-code">sh603366</span></td><td>风险锚</td><td><span class="np-up">+2.09%</span></td><td></td></tr><tr><td>启明信息 <span class="np-code">sz002232</span></td><td>观察池</td><td><span class="np-up">+1.97%</span></td><td>断板（昨 1 板）</td></tr><tr><td>集泰股份 <span class="np-code">sz002909</span></td><td>观察池</td><td><span class="np-up">+1.20%</span></td><td>断板（昨 1 板）</td></tr><tr><td>东方环宇 <span class="np-code">sh603706</span></td><td>风险锚</td><td><span class="np-up">+0.43%</span></td><td></td></tr><tr><td>飞利信 <span class="np-code">sz300287</span></td><td>风险锚</td><td><span class="np-up">+0.22%</span></td><td></td></tr><tr><td>国脉科技 <span class="np-code">sz002093</span></td><td>观察池</td><td><span class="np-neutral">+0.00%</span></td><td>断板（昨 1 板）</td></tr><tr><td>上海沿浦 <span class="np-code">sh605128</span></td><td>风险锚</td><td><span class="np-down">-0.15%</span></td><td></td></tr><tr><td>欧克科技 <span class="np-code">sz001223</span></td><td>观察池</td><td><span class="np-down">-0.39%</span></td><td>断板（昨 1 板）</td></tr><tr><td>东华软件 <span class="np-code">sz002065</span></td><td>进攻观察</td><td><span class="np-down">-0.41%</span></td><td>断板（昨 2 板）</td></tr><tr><td>北化股份 <span class="np-code">sz002246</span></td><td>观察池</td><td><span class="np-down">-0.61%</span></td><td>断板（昨 1 板）</td></tr><tr><td>山石网科 <span class="np-code">sh688030</span></td><td>进攻观察</td><td><span class="np-down">-1.18%</span></td><td>断板（昨 2 板）</td></tr><tr><td>神马股份 <span class="np-code">sh600810</span></td><td>观察池</td><td><span class="np-down">-1.80%</span></td><td>断板（昨 1 板）</td></tr><tr><td>数据港 <span class="np-code">sh603881</span></td><td>风险锚</td><td><span class="np-down">-1.89%</span></td><td></td></tr><tr><td>保利联合 <span class="np-code">sz002037</span></td><td>观察池</td><td><span class="np-down">-1.94%</span></td><td>断板（昨 1 板）</td></tr><tr><td>北大医药 <span class="np-code">sz000788</span></td><td>观察池</td><td><span class="np-down">-2.34%</span></td><td>断板（昨 1 板）</td></tr><tr><td>黑牡丹 <span class="np-code">sh600510</span></td><td>风险锚</td><td><span class="np-down">-2.40%</span></td><td></td></tr><tr><td>恒铭达 <span class="np-code">sz002947</span></td><td>风险锚</td><td><span class="np-down">-2.40%</span></td><td></td></tr><tr><td>罗曼股份 <span class="np-code">sh605289</span></td><td>观察池</td><td><span class="np-down">-2.41%</span></td><td>断板（昨 1 板）</td></tr><tr><td>金自天正 <span class="np-code">sh600560</span></td><td>观察池</td><td><span class="np-down">-2.53%</span></td><td>断板（昨 1 板）</td></tr><tr><td>新时达 <span class="np-code">sz002527</span></td><td>风险锚</td><td><span class="np-down">-2.73%</span></td><td></td></tr><tr><td>江苏华辰 <span class="np-code">sh603097</span></td><td>风险锚</td><td><span class="np-down">-3.22%</span></td><td></td></tr><tr><td>众合科技 <span class="np-code">sz000925</span></td><td>风险锚</td><td><span class="np-down">-3.34%</span></td><td></td></tr><tr><td>长华化学 <span class="np-code">sz301518</span></td><td>观察池</td><td><span class="np-down">-4.63%</span></td><td>断板（昨 1 板）</td></tr><tr><td>家家悦 <span class="np-code">sh603708</span></td><td>风险锚</td><td><span class="np-down">-4.65%</span></td><td></td></tr><tr><td>大胜达 <span class="np-code">sh603687</span></td><td>风险锚</td><td><span class="np-down">-4.66%</span></td><td></td></tr><tr><td>怡 亚 通 <span class="np-code">sz002183</span></td><td>风险锚</td><td><span class="np-down">-4.70%</span></td><td></td></tr><tr><td>易普力 <span class="np-code">sz002096</span></td><td>观察池</td><td><span class="np-down">-4.78%</span></td><td>断板（昨 1 板）</td></tr><tr><td>盛邦安全 <span class="np-code">sh688651</span></td><td>观察池</td><td><span class="np-down">-4.91%</span></td><td>断板（昨 1 板）</td></tr><tr><td>纬德信息 <span class="np-code">sh688171</span></td><td>观察池</td><td><span class="np-down">-5.03%</span></td><td>断板（昨 1 板）</td></tr><tr><td>直真科技 <span class="np-code">sz003007</span></td><td>进攻观察</td><td><span class="np-down">-5.16%</span></td><td>断板（昨 2 板）</td></tr><tr><td>箭牌家居 <span class="np-code">sz001322</span></td><td>观察池</td><td><span class="np-down">-5.21%</span></td><td>断板（昨 1 板）</td></tr><tr><td>大洋生物 <span class="np-code">sz003017</span></td><td>观察池</td><td><span class="np-down">-5.51%</span></td><td>断板（昨 1 板）</td></tr><tr><td>供销大集 <span class="np-code">sz000564</span></td><td>观察池</td><td><span class="np-down">-5.63%</span></td><td>断板（昨 1 板）</td></tr><tr><td>联盛化学 <span class="np-code">sz301212</span></td><td>观察池</td><td><span class="np-down">-5.71%</span></td><td>断板（昨 1 板）</td></tr><tr><td>建设工业 <span class="np-code">sz002265</span></td><td>观察池</td><td><span class="np-down">-5.90%</span></td><td>断板（昨 1 板）</td></tr><tr><td>广电运通 <span class="np-code">sz002152</span></td><td>观察池</td><td><span class="np-down">-6.14%</span></td><td>断板（昨 1 板）</td></tr><tr><td>合众思壮 <span class="np-code">sz002383</span></td><td>观察池</td><td><span class="np-down">-6.19%</span></td><td>断板（昨 1 板）</td></tr><tr><td>康冠科技 <span class="np-code">sz001308</span></td><td>观察池</td><td><span class="np-down">-6.21%</span></td><td>断板（昨 1 板）</td></tr><tr><td>智明达 <span class="np-code">sh688636</span></td><td>风险锚</td><td><span class="np-down">-6.34%</span></td><td></td></tr><tr><td>华工科技 <span class="np-code">sz000988</span></td><td>风险锚</td><td><span class="np-down">-6.39%</span></td><td></td></tr><tr><td>泛亚微透 <span class="np-code">sh688386</span></td><td>风险锚</td><td><span class="np-down">-6.41%</span></td><td></td></tr><tr><td>骏亚科技 <span class="np-code">sh603386</span></td><td>风险锚</td><td><span class="np-down">-6.49%</span></td><td></td></tr><tr><td>鹿山新材 <span class="np-code">sh603051</span></td><td>风险锚</td><td><span class="np-down">-6.80%</span></td><td></td></tr><tr><td>华昌化工 <span class="np-code">sz002274</span></td><td>观察池</td><td><span class="np-down">-6.92%</span></td><td>断板（昨 1 板）</td></tr><tr><td>凯美特气 <span class="np-code">sz002549</span></td><td>观察池</td><td><span class="np-down">-7.14%</span></td><td>断板（昨 1 板）</td></tr><tr><td>恒盛能源 <span class="np-code">sh605580</span></td><td>风险锚</td><td><span class="np-down">-7.28%</span></td><td></td></tr><tr><td>中科江南 <span class="np-code">sz301153</span></td><td>观察池</td><td><span class="np-down">-7.29%</span></td><td>断板（昨 1 板）</td></tr><tr><td>绿能慧充 <span class="np-code">sh600212</span></td><td>观察池</td><td><span class="np-down">-7.29%</span></td><td>断板（昨 1 板）</td></tr><tr><td>通宇通讯 <span class="np-code">sz002792</span></td><td>风险锚</td><td><span class="np-down">-7.30%</span></td><td></td></tr><tr><td>中盐化工 <span class="np-code">sh600328</span></td><td>观察池</td><td><span class="np-down">-7.41%</span></td><td>断板（昨 1 板）</td></tr><tr><td>香飘飘 <span class="np-code">sh603711</span></td><td>风险锚</td><td><span class="np-down">-7.43%</span></td><td></td></tr><tr><td>雪峰科技 <span class="np-code">sh603227</span></td><td>观察池</td><td><span class="np-down">-7.43%</span></td><td>断板（昨 1 板）</td></tr><tr><td>凯龙股份 <span class="np-code">sz002783</span></td><td>观察池</td><td><span class="np-down">-7.51%</span></td><td>断板（昨 1 板）</td></tr><tr><td>金洲管道 <span class="np-code">sz002443</span></td><td>风险锚</td><td><span class="np-down">-7.77%</span></td><td></td></tr><tr><td>方邦股份 <span class="np-code">sh688020</span></td><td>风险锚</td><td><span class="np-down">-7.89%</span></td><td></td></tr><tr><td>大晟文化 <span class="np-code">sh600892</span></td><td>风险锚</td><td><span class="np-down">-7.96%</span></td><td></td></tr><tr><td>波导股份 <span class="np-code">sh600130</span></td><td>风险锚</td><td><span class="np-down">-7.99%</span></td><td></td></tr><tr><td>德美化工 <span class="np-code">sz002054</span></td><td>观察池</td><td><span class="np-down">-8.01%</span></td><td>断板（昨 1 板）</td></tr><tr><td>天鹅股份 <span class="np-code">sh603029</span></td><td>观察池</td><td><span class="np-down">-8.03%</span></td><td>断板（昨 1 板）</td></tr><tr><td>红太阳 <span class="np-code">sz000525</span></td><td>确认观察</td><td><span class="np-down">-8.07%</span></td><td>断板（昨 3 板）</td></tr><tr><td>中化国际 <span class="np-code">sh600500</span></td><td>观察池</td><td><span class="np-down">-8.10%</span></td><td>断板（昨 1 板）</td></tr><tr><td>威尔泰 <span class="np-code">sz002058</span></td><td>观察池</td><td><span class="np-down">-8.53%</span></td><td>断板（昨 1 板）</td></tr><tr><td>滨化股份 <span class="np-code">sh601678</span></td><td>观察池</td><td><span class="np-down">-8.62%</span></td><td>断板（昨 1 板）</td></tr><tr><td>昆船智能 <span class="np-code">sz301311</span></td><td>观察池</td><td><span class="np-down">-8.93%</span></td><td>断板（昨 1 板）</td></tr><tr><td>星光股份 <span class="np-code">sz002076</span></td><td>观察池</td><td><span class="np-down">-8.97%</span></td><td>断板（昨 1 板）</td></tr><tr><td>中原环保 <span class="np-code">sz000544</span></td><td>风险锚</td><td><span class="np-down">-9.20%</span></td><td></td></tr><tr><td>金牛化工 <span class="np-code">sh600722</span></td><td>观察池</td><td><span class="np-down">-9.44%</span></td><td>断板（昨 1 板）</td></tr><tr><td>安德利 <span class="np-code">sh605198</span></td><td>观察池</td><td><span class="np-down">-9.51%</span></td><td>断板（昨 1 板）</td></tr><tr><td>亚太实业 <span class="np-code">sz000691</span></td><td>观察池</td><td><span class="np-down">-9.60%</span></td><td>断板（昨 1 板）</td></tr><tr><td>中化装备 <span class="np-code">sh600579</span></td><td>观察池</td><td><span class="np-down">-9.62%</span></td><td>断板（昨 1 板）</td></tr><tr><td>六国化工 <span class="np-code">sh600470</span></td><td>观察池</td><td><span class="np-down">-9.87%</span></td><td>断板（昨 1 板）</td></tr><tr><td>亚联发展 <span class="np-code">sz002316</span></td><td>观察池</td><td><span class="np-down">-9.95%</span></td><td>跌停</td></tr><tr><td>百合花 <span class="np-code">sh603823</span></td><td>观察池</td><td><span class="np-down">-9.96%</span></td><td>断板（昨 1 板）</td></tr><tr><td>昊华科技 <span class="np-code">sh600378</span></td><td>观察池</td><td><span class="np-down">-9.97%</span></td><td>断板（昨 1 板）</td></tr><tr><td>壶化股份 <span class="np-code">sz003002</span></td><td>观察池</td><td><span class="np-down">-9.97%</span></td><td>跌停</td></tr><tr><td>多氟多 <span class="np-code">sz002407</span></td><td>观察池</td><td><span class="np-down">-9.98%</span></td><td>跌停</td></tr><tr><td>北矿科技 <span class="np-code">sh600980</span></td><td>风险锚</td><td><span class="np-down">-9.98%</span></td><td>跌停</td></tr><tr><td>中欣氟材 <span class="np-code">sz002915</span></td><td>观察池</td><td><span class="np-down">-9.99%</span></td><td>跌停</td></tr><tr><td>捷昌驱动 <span class="np-code">sh603583</span></td><td>进攻观察</td><td><span class="np-down">-9.99%</span></td><td>跌停</td></tr><tr><td>国机精工 <span class="np-code">sz002046</span></td><td>观察池</td><td><span class="np-down">-9.99%</span></td><td>跌停</td></tr><tr><td>城地香江 <span class="np-code">sh603887</span></td><td>风险锚</td><td><span class="np-down">-10.00%</span></td><td>跌停</td></tr><tr><td>泰晶科技 <span class="np-code">sh603738</span></td><td>观察池</td><td><span class="np-down">-10.01%</span></td><td>跌停</td></tr><tr><td>和远气体 <span class="np-code">sz002971</span></td><td>观察池</td><td><span class="np-down">-10.01%</span></td><td>跌停</td></tr><tr><td>顺灏股份 <span class="np-code">sz002565</span></td><td>风险锚</td><td><span class="np-down">-10.01%</span></td><td>跌停</td></tr><tr><td>兴欣新材 <span class="np-code">sz001358</span></td><td>观察池</td><td><span class="np-down">-10.01%</span></td><td>跌停</td></tr><tr><td>荣丰控股 <span class="np-code">sz000668</span></td><td>观察池</td><td><span class="np-down">-10.01%</span></td><td>跌停</td></tr><tr><td>中农联合 <span class="np-code">sz003042</span></td><td>观察池</td><td><span class="np-down">-10.02%</span></td><td>跌停</td></tr><tr><td>嘉环科技 <span class="np-code">sh603206</span></td><td>进攻观察</td><td><span class="np-down">-10.02%</span></td><td>跌停</td></tr><tr><td>红墙股份 <span class="np-code">sz002809</span></td><td>观察池</td><td><span class="np-down">-10.03%</span></td><td>跌停</td></tr><tr><td>新亚制程 <span class="np-code">sz002388</span></td><td>进攻观察</td><td><span class="np-down">-10.03%</span></td><td>跌停</td></tr><tr><td>国泰集团 <span class="np-code">sh603977</span></td><td>观察池</td><td><span class="np-down">-10.04%</span></td><td>跌停</td></tr><tr><td>中亦科技 <span class="np-code">sz301208</span></td><td>观察池</td><td><span class="np-down">-10.25%</span></td><td>断板（昨 1 板）</td></tr><tr><td>迪尔化工 <span class="np-code">bj920304</span></td><td>观察池</td><td><span class="np-down">-14.68%</span></td><td>断板（昨 1 板）</td></tr><tr><td>中船特气 <span class="np-code">sh688146</span></td><td>观察池</td><td><span class="np-down">-15.59%</span></td><td>断板（昨 1 板）</td></tr></tbody></table></div></details>
+      <details><summary>不追名单 · 断板与证据失效</summary><p>同日未形成可核验的断板名单；不等于市场没有风险。</p><p class="np-muted">断板仅作为风险观察，不推断次日必跌或任何反弹都为出货。追价前还须排查公告、涨跌停与不可成交风险。</p></details>
+      <details><summary>昨日预案对账</summary><p class="np-muted">缺少上一交易日预案或价格，暂不评分。</p></details>
       <details><summary>数据来源与缺失说明（6 项待核验）</summary><ul><li>部分个股证据缺失或日期不一致，已从当前名单排除。</li><li>价格强势代理；新旧身份来自当日正式跟踪，不代表机构资金或可成交确认。</li><li>前复权当前缓存研究价；存在复权修订，不能当作保证成交价。</li><li>项目题材归类的涨停样本，非全板块资金流；连板家数不是连续强势天数。</li><li>百龙转债部分字段待补齐；缺失值以“—”显示。</li><li>奥士转债保留原有跟踪身份，同日数据待补。</li></ul><ul><li>C:\Users\mengk\Desktop\quant_factor_tutorial\output\抱团周期分析_2026-12-04.json 2026-12-04</li><li>report_context.research_brief 2026-12-04</li><li>C:\Users\mengk\Desktop\quant_factor_tutorial\output\research_briefs\research_brief_2026-12-02.json 2026-12-02</li><li>C:\Users\mengk\Desktop\quant_factor_tutorial\output\research_briefs\research_brief_2026-12-03.json 2026-12-03</li><li>https://www.jisilu.cn/data/cbnew/redeem_list/ </li><li>https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData </li><li>https://datacenter-web.eastmoney.com/api/data/v1/get </li><li>https://hq.sinajs.cn/list= </li><li>C:\Users\mengk\Desktop\quant_factor_tutorial\data\cb_daily_snapshots\evidence\2026-12-04 </li></ul><p class="np-muted">本页按报告日读取本地快照。不会在渲染时抓取新行情，也不会用后续交易日覆盖历史证据。指标口径及个别条款仍以对应来源为准。</p></details>
       <div class="np-footer">预案有效期：2026-12-07，下一交易日需重新生成。表格中的价格用于复盘参考，盘中触发需要实时行情确认。</div><nav class="np-nav"><a href="本地导航入口.html">本地导航入口</a><a href="主线强度追踪.html">返回主线报告</a><a href="抱团周期分析_2026-12-04.html">完整周期证据</a><a href="可转债抱团复盘与追踪_2026-12-04.html">转债完整数据</a><a href="site/plan/2026-12-04.html">今日完整复盘</a></nav>
     </section></body></html>

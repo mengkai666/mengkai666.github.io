@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="9f6179f06843d55f"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="97aba52f3696853e"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-11-04">
 <script type="application/json" id="report-integrity">{"market_date":"2026-11-04","metrics":{"chinese_name_coverage":100.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth"],"price_coverage_pct":100.0,"quadrant_rows":54,"quality_disclosures":["breadth: price_cache / 2026-11-04"],"representative_rows":24},"report_date":"2026-11-04","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -516,6 +516,15 @@ html[data-report-theme="mainline"] a {
 }
 html[data-report-theme="mainline"] a:hover {
   color: var(--ant-color-primary-hover);
+}
+html[data-report-theme="mainline"] #sec-daily-review-entry a.dr-entry-cta {
+  background: var(--ant-color-primary-btn) !important;
+  color: #ffffff !important;
+  border: 1px solid var(--ant-color-primary-btn) !important;
+}
+html[data-report-theme="mainline"] #sec-daily-review-entry a.dr-entry-cta:hover {
+  background: var(--ant-color-primary-btn-hover) !important;
+  color: #ffffff !important;
 }
 
 html[data-report-theme="mainline"] section[id],
@@ -1385,6 +1394,175 @@ html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color:
 html[data-report-theme="mainline"]:not([data-color-mode="dark"]) [style*="color: #fff"]:not(.tag):not(.part-tag):not(.badge):not(.btn):not(.lb-tab):not(.qt-theme-btn):not([style*="background:#da3633"]):not([style*="background:#238636"]):not([style*="background:#1f6feb"]):not([style*="background:#1677ff"]):not([data-wc-stage] *) {
   color: var(--ant-color-text) !important;
 }
+
+/* 主报告两大区块分组横幅（Ant Design Section Header） */
+html[data-report-theme="mainline"] .qt-hub-group {
+  margin: 18px 0 8px;
+}
+html[data-report-theme="mainline"] .qt-hub-banner {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 16px;
+  margin-bottom: 12px;
+  background: var(--ant-color-bg-container);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: var(--ant-radius-lg);
+  box-shadow: var(--ant-shadow-card);
+}
+html[data-report-theme="mainline"] .qt-hub-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+html[data-report-theme="mainline"] .qt-hub-tag-blue {
+  color: var(--ant-color-primary-text);
+  background: var(--ant-color-primary-bg);
+  border: 1px solid var(--ant-color-primary-border);
+}
+html[data-report-theme="mainline"] .qt-hub-tag-gold {
+  color: var(--ant-gold);
+  background: var(--ant-gold-bg);
+  border: 1px solid var(--ant-gold-border);
+}
+html[data-report-theme="mainline"] .qt-hub-title {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 19px !important;
+  line-height: 1.4 !important;
+  font-weight: 600 !important;
+  color: var(--ant-color-text) !important;
+}
+
+/* 连板高度四大战法自适应预案 (.annual-tactics-guide / .atg-*) Ant Design 双模适配 */
+html[data-report-theme="mainline"] .annual-tactics-guide {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+  color: var(--ant-color-text) !important;
+  box-shadow: none !important;
+}
+html[data-report-theme="mainline"] .atg-rule-card {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius) !important;
+  padding: 10px 12px !important;
+  min-width: 0;
+}
+html[data-report-theme="mainline"] .atg-rule-cyan { border-top: 2px solid var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-rule-red { border-top: 2px solid var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-rule-gold { border-top: 2px solid var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-rule-purple { border-top: 2px solid var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-rule-title {
+  display: block;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px;
+}
+html[data-report-theme="mainline"] .atg-rule-cyan .atg-rule-title { color: var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-rule-red .atg-rule-title { color: var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-rule-gold .atg-rule-title { color: var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-rule-purple .atg-rule-title { color: var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-rule-desc {
+  font-size: 12px !important;
+  line-height: 1.55 !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"] .atg-plans-panel {
+  background: var(--ant-color-bg-container) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius-lg) !important;
+}
+html[data-report-theme="mainline"] .atg-plan-card {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+  border-radius: var(--ant-radius) !important;
+  padding: 12px 14px !important;
+  min-width: 0;
+}
+html[data-report-theme="mainline"] .atg-plan-cyan { border-color: var(--ant-cyan-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-red { border-color: var(--ant-red-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-gold { border-color: var(--ant-gold-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-purple { border-color: var(--ant-purple-border) !important; }
+html[data-report-theme="mainline"] .atg-plan-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+html[data-report-theme="mainline"] .atg-plan-name {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+html[data-report-theme="mainline"] .atg-plan-cyan .atg-plan-name { color: var(--ant-cyan) !important; }
+html[data-report-theme="mainline"] .atg-plan-red .atg-plan-name { color: var(--ant-red) !important; }
+html[data-report-theme="mainline"] .atg-plan-gold .atg-plan-name { color: var(--ant-gold) !important; }
+html[data-report-theme="mainline"] .atg-plan-purple .atg-plan-name { color: var(--ant-purple) !important; }
+html[data-report-theme="mainline"] .atg-plan-body {
+  font-size: 12.5px !important;
+  line-height: 1.65 !important;
+  color: var(--ant-color-text-secondary) !important;
+}
+html[data-report-theme="mainline"] .atg-plan-body b {
+  color: var(--ant-color-text) !important;
+}
+html[data-report-theme="mainline"] .atg-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  line-height: 1.4;
+  border: 1px solid var(--ant-color-border);
+  background: var(--ant-color-bg-container);
+  color: var(--ant-color-text-secondary);
+}
+html[data-report-theme="mainline"] .atg-badge-blue {
+  color: var(--ant-color-primary-text) !important;
+  background: var(--ant-color-primary-bg) !important;
+  border-color: var(--ant-color-primary-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-cyan {
+  color: var(--ant-cyan) !important;
+  background: var(--ant-cyan-bg) !important;
+  border-color: var(--ant-cyan-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-red {
+  color: var(--ant-red) !important;
+  background: var(--ant-red-bg) !important;
+  border-color: var(--ant-red-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-gold {
+  color: var(--ant-gold) !important;
+  background: var(--ant-gold-bg) !important;
+  border-color: var(--ant-gold-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-purple {
+  color: var(--ant-purple) !important;
+  background: var(--ant-purple-bg) !important;
+  border-color: var(--ant-purple-border) !important;
+}
+html[data-report-theme="mainline"] .atg-badge-neutral {
+  color: var(--ant-color-text-tertiary) !important;
+  background: var(--ant-color-fill-alter) !important;
+  border-color: var(--ant-color-border) !important;
+}
+html[data-report-theme="mainline"] .atg-col-cyan { color: var(--ant-cyan) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-blue { color: var(--ant-color-primary-text) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-red,
+html[data-report-theme="mainline"] .atg-col-stop { color: var(--ant-red) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-purple { color: var(--ant-purple) !important; font-weight: 600; }
+html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text) !important; font-weight: 600; }
 
 /* Mobile Responsive Layout */
 @media (max-width: 760px) {
