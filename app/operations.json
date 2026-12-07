@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-07 17:08:07",
+    "generated_at": "2026-12-07 18:30:40",
     "report_date": "2026-12-07",
     "target_date": "2026-12-08",
     "market_date": "2026-12-07",
@@ -286,7 +286,7 @@
       "pool_type": "【4连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 19.37,
+      "latest_close": 21.31,
       "height": 4
     },
     {
@@ -296,7 +296,7 @@
       "pool_type": "【4连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 3.97,
+      "latest_close": 4.37,
       "height": 4
     },
     {
@@ -306,7 +306,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 11.8,
+      "latest_close": 12.98,
       "height": 3
     },
     {
@@ -316,7 +316,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 16.91,
+      "latest_close": 18.6,
       "height": 3
     },
     {
@@ -326,7 +326,7 @@
       "pool_type": "【3连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 25.51,
+      "latest_close": 28.06,
       "height": 3
     },
     {
@@ -336,7 +336,7 @@
       "pool_type": "【2连板梯队】",
       "entry_rule": "连板风向标。核验早盘竞价承接与分时换手回封强度，严防无量一字炸板。",
       "defense_rule": "5日均线或前一日涨停收盘价为防守参考位。",
-      "latest_close": 13.06,
+      "latest_close": 14.37,
       "height": 2
     },
     {
@@ -346,7 +346,7 @@
       "pool_type": "【2板·主线中坚】",
       "entry_rule": "• 买点：高开 +2%~+6%（13.37~13.90元），率先放量回封打板（胜出者）。",
       "defense_rule": "同身位掉队或破分时黄线坚决止损。",
-      "latest_close": 11.92,
+      "latest_close": 13.11,
       "height": null
     },
     {
@@ -356,7 +356,7 @@
       "pool_type": "【2板·主线中坚】",
       "entry_rule": "• 买点：高开 +2%~+6%（13.37~13.90元），率先放量回封打板（胜出者）。",
       "defense_rule": "同身位掉队或破分时黄线坚决止损。",
-      "latest_close": 12.86,
+      "latest_close": 14.15,
       "height": null
     },
     {
@@ -366,7 +366,7 @@
       "pool_type": "【2板】",
       "entry_rule": "• 买点：高开 +2%~+6%（13.37~13.90元），率先放量回封打板（胜出者）。",
       "defense_rule": "同身位掉队或破分时黄线坚决止损。",
-      "latest_close": 17.2,
+      "latest_close": 18.92,
       "height": null
     }
   ],
@@ -397,29 +397,34 @@
     }
   ],
   "job": {
-    "job_id": "82ab5938f25b4ac3a784c56c8319e916",
+    "job_id": "e130fe886336471ba71210d3ebea5144",
     "name": "盘后每日更新",
-    "status": "succeeded",
-    "started_at": "2026-12-04T21:30:01+08:00",
-    "finished_at": "2026-12-04T21:32:36+08:00",
+    "status": "running",
+    "started_at": "2026-12-07T18:30:00+08:00",
+    "finished_at": null,
     "steps": [
+      {
+        "name": "生成独立收盘复盘",
+        "status": "succeeded",
+        "started_at": "2026-12-07T18:30:00+08:00",
+        "finished_at": "2026-12-07T18:30:39+08:00"
+      },
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-04T21:30:01+08:00",
-        "finished_at": "2026-12-04T21:31:19+08:00"
+        "started_at": "2026-12-07T18:30:39+08:00",
+        "finished_at": "2026-12-07T18:32:33+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
         "status": "succeeded",
-        "started_at": "2026-12-04T21:31:19+08:00",
-        "finished_at": "2026-12-04T21:31:25+08:00"
+        "started_at": "2026-12-07T18:32:33+08:00",
+        "finished_at": "2026-12-07T18:32:39+08:00"
       },
       {
         "name": "推送云端 GitHub Pages",
-        "status": "succeeded",
-        "started_at": "2026-12-04T21:31:25+08:00",
-        "finished_at": "2026-12-04T21:32:36+08:00"
+        "status": "running",
+        "started_at": "2026-12-07T18:32:39+08:00"
       }
     ],
     "message": ""
@@ -467,8 +472,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "56072977cf510215beef",
-  "observed_at": "2026-12-07T17:08:33+08:00",
+  "snapshot_id": "f7fbd8163cf9ac079b55",
+  "observed_at": "2026-12-07T18:32:43+08:00",
   "alerts": {
     "active": [
       {
