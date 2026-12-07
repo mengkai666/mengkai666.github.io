@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-07 18:30:40",
+    "generated_at": "2026-12-07 21:30:05",
     "report_date": "2026-12-07",
     "target_date": "2026-12-08",
     "market_date": "2026-12-07",
@@ -397,34 +397,34 @@
     }
   ],
   "job": {
-    "job_id": "e130fe886336471ba71210d3ebea5144",
+    "job_id": "1827e202cb4d4bcbaf21c9e2bb3e3b97",
     "name": "盘后每日更新",
     "status": "running",
-    "started_at": "2026-12-07T18:30:00+08:00",
+    "started_at": "2026-12-07T21:30:00+08:00",
     "finished_at": null,
     "steps": [
       {
         "name": "生成独立收盘复盘",
         "status": "succeeded",
-        "started_at": "2026-12-07T18:30:00+08:00",
-        "finished_at": "2026-12-07T18:30:39+08:00"
+        "started_at": "2026-12-07T21:30:00+08:00",
+        "finished_at": "2026-12-07T21:30:03+08:00"
       },
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-07T18:30:39+08:00",
-        "finished_at": "2026-12-07T18:32:33+08:00"
+        "started_at": "2026-12-07T21:30:03+08:00",
+        "finished_at": "2026-12-07T21:30:22+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
         "status": "succeeded",
-        "started_at": "2026-12-07T18:32:33+08:00",
-        "finished_at": "2026-12-07T18:32:39+08:00"
+        "started_at": "2026-12-07T21:30:22+08:00",
+        "finished_at": "2026-12-07T21:30:26+08:00"
       },
       {
         "name": "推送云端 GitHub Pages",
         "status": "running",
-        "started_at": "2026-12-07T18:32:39+08:00"
+        "started_at": "2026-12-07T21:30:26+08:00"
       }
     ],
     "message": ""
@@ -472,8 +472,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "f7fbd8163cf9ac079b55",
-  "observed_at": "2026-12-07T18:32:43+08:00",
+  "snapshot_id": "096a09cd07bddae91861",
+  "observed_at": "2026-12-07T21:30:30+08:00",
   "alerts": {
     "active": [
       {
