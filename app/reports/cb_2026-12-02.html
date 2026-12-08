@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-report-date="2026-12-02" data-report-theme="mainline" data-report-theme-revision="97aba52f3696853e"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh-CN" data-report-date="2026-12-02" data-report-theme="mainline" data-report-theme-revision="6c93421f4705e5d3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>可转债同日观察与条件预案 · 2026-12-02</title><style>html,body{margin:0;background:#0d1117}
 .cb-report{--cb-bg:#161b22;--cb-panel:#0d1117;--cb-line:#30363d;--cb-text:#f0f6fc;--cb-muted:#8b949e;--cb-accent:#58a6ff;--cb-warn:#e3b341;color:var(--cb-text);font:14px/1.75 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Microsoft YaHei UI','Microsoft YaHei',sans-serif;overflow-wrap:anywhere}
 .cb-report *{box-sizing:border-box;min-width:0}.cb-report a{color:var(--cb-accent);text-underline-offset:4px}.cb-report a:focus-visible,.cb-report summary:focus-visible,.cb-scroll:focus-visible{outline:2px solid var(--cb-warn);outline-offset:4px}
@@ -1361,6 +1361,22 @@ html[data-report-theme="mainline"] .atg-col-stop { color: var(--ant-red) !import
 html[data-report-theme="mainline"] .atg-col-purple { color: var(--ant-purple) !important; font-weight: 600; }
 html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text) !important; font-weight: 600; }
 
+/* Embedded Adaptive Tactics inside Top Conditional Execution Plan (.atg-embedded-tactics) */
+html[data-report-theme="mainline"] .atg-embedded-tactics {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ant-color-border-secondary);
+}
+
+html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plans-panel {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+}
+
+html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plan-card {
+  background: var(--ant-color-bg-container) !important;
+}
+
 /* Mobile Responsive Layout */
 @media (max-width: 760px) {
   html[data-report-theme="mainline"] body {
@@ -1383,7 +1399,8 @@ html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text)
   }
   html[data-report-theme="mainline"] .summary-grid,
   html[data-report-theme="mainline"] .dbd-grid,
-  html[data-report-theme="mainline"] .dbd-headline {
+  html[data-report-theme="mainline"] .dbd-headline,
+  html[data-report-theme="mainline"] .atg-plans-grid {
     grid-template-columns: 1fr !important;
   }
 }

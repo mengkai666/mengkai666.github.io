@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="97aba52f3696853e"><head><meta charset="UTF-8">
+<html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="6c93421f4705e5d3"><head><meta charset="UTF-8">
 <meta name="report-date" content="2026-10-13">
 <script type="application/json" id="report-integrity">{"market_date":"2026-10-13","metrics":{"chinese_name_coverage":100.0,"code_fallback_count":0,"critical_blocked":[],"degraded_modules":["breadth"],"price_coverage_pct":100.0,"quadrant_rows":54,"quality_disclosures":["breadth: price_cache / 2026-10-13"],"representative_rows":24},"report_date":"2026-10-13","schema":"report-integrity/v1"}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
@@ -1564,6 +1564,22 @@ html[data-report-theme="mainline"] .atg-col-stop { color: var(--ant-red) !import
 html[data-report-theme="mainline"] .atg-col-purple { color: var(--ant-purple) !important; font-weight: 600; }
 html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text) !important; font-weight: 600; }
 
+/* Embedded Adaptive Tactics inside Top Conditional Execution Plan (.atg-embedded-tactics) */
+html[data-report-theme="mainline"] .atg-embedded-tactics {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--ant-color-border-secondary);
+}
+
+html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plans-panel {
+  background: var(--ant-color-fill-alter) !important;
+  border: 1px solid var(--ant-color-border-secondary) !important;
+}
+
+html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plan-card {
+  background: var(--ant-color-bg-container) !important;
+}
+
 /* Mobile Responsive Layout */
 @media (max-width: 760px) {
   html[data-report-theme="mainline"] body {
@@ -1586,7 +1602,8 @@ html[data-report-theme="mainline"] .atg-col-stock { color: var(--ant-color-text)
   }
   html[data-report-theme="mainline"] .summary-grid,
   html[data-report-theme="mainline"] .dbd-grid,
-  html[data-report-theme="mainline"] .dbd-headline {
+  html[data-report-theme="mainline"] .dbd-headline,
+  html[data-report-theme="mainline"] .atg-plans-grid {
     grid-template-columns: 1fr !important;
   }
 }

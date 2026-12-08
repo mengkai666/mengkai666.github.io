@@ -1,16 +1,28 @@
 [
   {
+    "date": "2026-12-08",
+    "degree": 89,
+    "status": "亢奋共振期",
+    "color_tag": "rose",
+    "turnover": "1.56万亿",
+    "zt_count": 108,
+    "dt_count": 4,
+    "top_stock": "电科网安",
+    "max_height": "5板",
+    "position": "5 ~ 7 成（主升共振进攻）",
+    "is_latest": true
+  },
+  {
     "date": "2026-12-07",
-    "degree": 26,
-    "status": "极度冰点期",
+    "degree": 4,
+    "status": "冰点 · 空仓观望",
     "color_tag": "emerald",
-    "turnover": "1.57万亿",
+    "turnover": "1.85万亿",
     "zt_count": 51,
     "dt_count": 42,
-    "top_stock": "格尔软件",
-    "max_height": "5板",
-    "position": "1 ~ 3 成（基准1成·弱转强加至3成）",
-    "is_latest": true
+    "top_stock": "捷荣技术",
+    "max_height": "4板",
+    "position": "1 ~ 3 成（基准1成·弱转强加至3成）"
   },
   {
     "date": "2026-12-04",
@@ -347,17 +359,5 @@
     "top_stock": "大业股份",
     "max_height": "5板",
     "position": "function copyMorningPlanDigest() { const text = `【晨会操盘内参 · 核心作战卡片】\\n` + `基准日期：2026-10-22 ｜ 目标交易日：2026-10-23\\n` + `定性军规：🚨 跌停潮爆发 (49 家) · 极端退潮冰点期\\n` + `仓位上限：1 成 (默认动作：不开新仓，只观察条件是否成立)\\n\\n` + `【优先级作战矩阵】\\n` + `P0 空间先锋：大业股份 / 海洋王 · 5 进 6\\n` + `- 触发：9:25 竞价放量换手推升（禁顶一字诱多），同题材有首板助攻\\n` + `- 止损：炸板>3分钟不回封或跌破分时均线立即放弃/止损\\n\\n` + `P1 中位卡位：三峡新材 / 星光股份 · 3 进 4\\n` + `- 触发：9:25 竞价量比与封单最强胜出，且需同题材首板助攻联动；仓位上限≤1成\\n\\n` + `P2 低位防守：哈空调 / 上海九百 / 出版传媒 / 海量数据 / 天洋新材 · 2 进 3\\n` + `- 触发：细分题材出现≥2只首板助攻，放量回封极轻仓套利观察\\n\\n` + `P3 风险熔断：吉大正元 / 东安动力 / 长春一东 / 京城股份\\n` + `- 监控：9:25 若 吉大正元 等继续大单焊死一字跌停，全天新仓计划全线作废，执行 0 仓位\\n\\n` + `P-Black 禁买雷区：吉大正元、东安动力、长春一东、京城股份、慕思股份、福莱新材、海正药业、宁波东力、科森科技、凡拓数创\\n` + `- 禁令：严禁低吸、抄底、追反包！\\n\\n` + `【分时熔断底线】\\n` + `- 09:25 竞价：跌停>15家或吉大正元焊死跌停，全天彻底空仓\\n` + `- 10:00 盘中：上涨家数<1500家无合力，严禁开新仓`; if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(function() { alert(\"✅ 晨会操盘卡片已成功复制到剪贴板！\"); }).catch(function() { prompt(\"请手动复制操盘卡片文本：\", text); }); } else { prompt(\"请手动复制操盘卡片文本：\", text); } }"
-  },
-  {
-    "date": "2026-10-21",
-    "degree": 71,
-    "status": "亢奋 · 主升",
-    "color_tag": "rose",
-    "turnover": "1.85万亿",
-    "zt_count": 154,
-    "dt_count": 6,
-    "top_stock": "吉大正元",
-    "max_height": "4板",
-    "position": "5 ~ 7 成顺势进攻"
   }
 ]
