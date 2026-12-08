@@ -1,7 +1,7 @@
 window.__INITIAL_BUNDLE__ = {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-08 18:11:57",
+    "updated_at": "2026-12-08 18:30:16",
     "date": "2026-12-08",
     "report_date": "2026-12-08",
     "target_date": "2026-12-09",
@@ -1347,7 +1347,7 @@ window.__INITIAL_BUNDLE__ = {
               "id": 2555618,
               "title": "市场延续震荡筑底，科技成长赛道承压调整，大消费板块迎集中修复",
               "img": "https://image.cls.cn/images/20261208/0D8xxpreNH_2500x1500.jpg",
-              "read_count": "575478",
+              "read_count": "583691",
               "time": 1796691953
             }
           }
@@ -18144,7 +18144,7 @@ window.__INITIAL_BUNDLE__ = {
     "abnormal": {
       "available": true,
       "date": "2026-12-08",
-      "time": 1796724762,
+      "time": 1796725832,
       "many_abnormal_count": 21,
       "tomorrow_triggers": [
         {
@@ -18652,14 +18652,110 @@ window.__INITIAL_BUNDLE__ = {
     ],
     "live": [
       {
+        "id": 2556425,
+        "title": "习近平会见波兰总理图斯克",
+        "brief": "【习近平会见波兰总理图斯克】12月8日下午，国家主席习近平在北京人民大会堂会见来华进行正式访问的波兰总理图斯克。\n\n习近平指出，波兰是最早承认新中国的国家之一，中波友谊源远流长。2016年中波关系升格为全面战略伙伴关系以来，双方务实合作成果丰硕，为两国人民带来实实在在的福祉。今年是两国建立全面战略伙伴关系10周年，双方要以此为契机，总结经验、携手发展，共同开启友好合作新篇章。\n\n习近平强调，中波建交77年来关系平稳发展表明，只要理性客观看待对方，相互尊重、平等相待，社会制度的不同不会影响双边关系发展大局。中方愿同波方保持高层交往，深化两国政府、立法机构、政党交流合作，筑牢政治互信根基。今年是中",
+        "content": "【习近平会见波兰总理图斯克】12月8日下午，国家主席习近平在北京人民大会堂会见来华进行正式访问的波兰总理图斯克。\n\n习近平指出，波兰是最早承认新中国的国家之一，中波友谊源远流长。2016年中波关系升格为全面战略伙伴关系以来，双方务实合作成果丰硕，为两国人民带来实实在在的福祉。今年是两国建立全面战略伙伴关系10周年，双方要以此为契机，总结经验、携手发展，共同开启友好合作新篇章。\n\n习近平强调，中波建交77年来关系平稳发展表明，只要理性客观看待对方，相互尊重、平等相待，社会制度的不同不会影响双边关系发展大局。中方愿同波方保持高层交往，深化两国政府、立法机构、政党交流合作，筑牢政治互信根基。今年是中国“十五五”开局之年。中国将进一步培育新兴产业，升级传统产业，积极扩大自主开放。中波双方要加强发展战略对接，深入挖掘产业升级、绿色转型、智能制造等领域合作潜力，高质量共建“一带一路”，保障中欧班列安全平稳运营，为两国企业创造更加稳定、便利、透明的营商环境，不断做大合作“蛋糕”。中波两国人民对彼此怀有友好感情，双方要继续推动教育、地方、媒体、智库等各界人士多交往、多走动，夯实两国关系发展的民意和社会基础。\n\n习近平指出，中欧是全面战略伙伴。在全球不确定性上升背景下，中欧加强合作尤为重要。中欧之间存在的分歧很多是阶段性的，可以在发展中得到解决。中波双方要加强对话沟通，共同倡导平等有序的世界多极化、普惠包容的经济全球化，推动改革完善全球治理，致力于中欧关系的发展和世界的和平、稳定与繁荣。\n\n图斯克表示，中国是具有全球影响力的大国，习近平主席是世界级领导人。尽管波中政治制度不同，波中两国始终保持密切友好关系。波兰视中国为可靠、稳定的友好合作伙伴，对中国取得的伟大发展成就深感钦佩，期待进一步密切对华关系。波方坚定奉行一个中国政策，愿同中方密切高层交往，加强各领域互利合作，增进民间友好，推动两国关系得到更大发展。欧洲与中国已形成紧密相互依存关系，应当照顾彼此关切，通过对话解决分歧，实现共赢。中国是国际事务中的稳定性、确定性、建设性力量。波方愿同中方加强协调沟通，共同维护世界和平与繁荣。\n\n王毅参加会见。 （央视新闻）",
+        "time": 1796725724,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 9138,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2556421,
+        "title": "黎巴嫩总统签署法令 将涉真主党案移交司法委员会审理",
+        "brief": "【黎巴嫩总统签署法令 将涉真主党案移交司法委员会审理】财联社12月8日电，黎巴嫩总统约瑟夫·奥恩当地时间8日正式签署法令，将涉真主党案移交司法委员会审理。今年10月，黎巴嫩安全部队在黎东部一处检查站拦截了一辆载有数百公斤爆炸物的车辆。真主党随后承认，该车属于该组织，所载爆炸物用于打击黎南部的以色列军队。黎巴嫩军事检察机关随后以危害国家内部安全等罪名，对涉案的13名真主党成员提起诉讼。12月1日，黎巴嫩内阁决定，将这起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。5日，黎巴嫩真主党领导人纳伊姆·卡西姆表示，反对黎政府近期针对真主党采取的一系列措施，并表示将持续举行抗议活",
+        "content": "【黎巴嫩总统签署法令 将涉真主党案移交司法委员会审理】财联社12月8日电，黎巴嫩总统约瑟夫·奥恩当地时间8日正式签署法令，将涉真主党案移交司法委员会审理。今年10月，黎巴嫩安全部队在黎东部一处检查站拦截了一辆载有数百公斤爆炸物的车辆。真主党随后承认，该车属于该组织，所载爆炸物用于打击黎南部的以色列军队。黎巴嫩军事检察机关随后以危害国家内部安全等罪名，对涉案的13名真主党成员提起诉讼。12月1日，黎巴嫩内阁决定，将这起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。5日，黎巴嫩真主党领导人纳伊姆·卡西姆表示，反对黎政府近期针对真主党采取的一系列措施，并表示将持续举行抗议活动。 （央视新闻）",
+        "time": 1796725635,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 11151,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2556420,
+        "title": "相关方辟谣Seedance 3.0“首发权”：不存在“二选一” 即梦等多平台均接入阿里模型",
+        "brief": "【相关方辟谣Seedance 3.0“首发权”：不存在“二选一” 即梦等多平台均接入阿里模型】一位负责Seedance的销售经理回应称，Seedance系列模型面向客户的API服务都是统一时间上线开放，并不存在面向特定客户的“首发权”，所以也不可能有基于首发权的独家合作要求。“Seedance 3.0确实关注度很高，很多客户来咨询，但目前确实没有这方面的独家合作。”该销售经理表示。查阅多个主流视频Agent平台发现，多个平台已上线HappyWan，并未受到“二选一”传闻影响。甚至字节旗下的即梦AI，也第一时间宣布接入HappyWan。所谓“狙击HappyWan”并不成立。",
+        "content": "【相关方辟谣Seedance 3.0“首发权”：不存在“二选一” 即梦等多平台均接入阿里模型】一位负责Seedance的销售经理回应称，Seedance系列模型面向客户的API服务都是统一时间上线开放，并不存在面向特定客户的“首发权”，所以也不可能有基于首发权的独家合作要求。“Seedance 3.0确实关注度很高，很多客户来咨询，但目前确实没有这方面的独家合作。”该销售经理表示。查阅多个主流视频Agent平台发现，多个平台已上线HappyWan，并未受到“二选一”传闻影响。甚至字节旗下的即梦AI，也第一时间宣布接入HappyWan。所谓“狙击HappyWan”并不成立。 （21财经）",
+        "time": 1796725563,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 18076,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2556417,
+        "title": "阳光股份：算力服务协议交付时间调整至2027年3月31日",
+        "brief": "【阳光股份：算力服务协议交付时间调整至2027年3月31日】财联社12月8日电，阳光股份(000608.SZ)公告称，公司控股子公司阳光金汇与A公司签署服务协议补充协议，上调服务器租赁服务单价并增加服务数量，原协议服务费含税总价由6.33亿元变更为11.04亿元，增幅74.48%。截至2026年11月30日已交付合同约定总数量的51.8%，双方同意剩余算力服务数量不晚于2027年3月31日交付完毕。",
+        "content": "【阳光股份：算力服务协议交付时间调整至2027年3月31日】财联社12月8日电，阳光股份(000608.SZ)公告称，公司控股子公司阳光金汇与A公司签署服务协议补充协议，上调服务器租赁服务单价并增加服务数量，原协议服务费含税总价由6.33亿元变更为11.04亿元，增幅74.48%。截至2026年11月30日已交付合同约定总数量的51.8%，双方同意剩余算力服务数量不晚于2027年3月31日交付完毕。",
+        "time": 1796725462,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 24357,
+        "is_top": true,
+        "plate_list": [],
+        "stock_list": [
+          {
+            "code": "sz000608",
+            "name": "阳光股份"
+          }
+        ]
+      },
+      {
+        "id": 2556412,
+        "title": "工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合",
+        "brief": "【工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合】工信部召开新一代通信网建设推进会。会议强调，要强化对新一代通信网的国家战略性公共基础设施属性的认识，加强新一代通信网规划建设，体系化推动各项重点任务落实落细。要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。要主动适应和赋能人工智能发展，全面推进网络智能化升级，推动网络架构向以支持人工智能应用为中心演进，加快构建适配人工智能时代的网络安全防御体系，强化",
+        "content": "【工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合】财联社12月8日电，工信部召开新一代通信网建设推进会。会议强调，要强化对新一代通信网的国家战略性公共基础设施属性的认识，加强新一代通信网规划建设，体系化推动各项重点任务落实落细。要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。要主动适应和赋能人工智能发展，全面推进网络智能化升级，推动网络架构向以支持人工智能应用为中心演进，加快构建适配人工智能时代的网络安全防御体系，强化网络安全韧性。要健全协同推进机制，深化跨部门统筹协调，强化政策要素保障，推进新一代通信网与水网、新型电网、算力网、城市地下管网、物流网等协同规划建设，持续深化跨行业基础设施共建共享。",
+        "time": 1796725023,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 44610,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2556407,
+        "title": "财联社12月8日电，美银全球研究将壳牌目标价从3950便士上调至4250便士，将道达尔能源目标价从89欧元上调至97欧元。",
+        "brief": "财联社12月8日电，美银全球研究将壳牌目标价从3950便士上调至4250便士，将道达尔能源目标价从89欧元上调至97欧元。",
+        "content": "财联社12月8日电，美银全球研究将壳牌目标价从3950便士上调至4250便士，将道达尔能源目标价从89欧元上调至97欧元。",
+        "time": 1796724847,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 36530,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2556406,
+        "title": "财联社12月8日电，据报道，白宫敦促企业向政府共享网络安全威胁情报。",
+        "brief": "财联社12月8日电，据报道，白宫敦促企业向政府共享网络安全威胁情报。",
+        "content": "财联社12月8日电，据报道，白宫敦促企业向政府共享网络安全威胁情报。",
+        "time": 1796724840,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 48785,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2556403,
-        "title": "招商轮船：拟投资不超50亿元建造9艘集装箱船舶",
-        "brief": "【招商轮船：拟投资不超50亿元建造9艘集装箱船舶】财联社12月8日电，招商轮船(601872.SH)公告称，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
-        "content": "【招商轮船：拟投资不超50亿元建造9艘集装箱船舶】财联社12月8日电，招商轮船(601872.SH)公告称，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
+        "title": "招商轮船：控股子公司拟投资不超50亿元建造9艘集装箱船舶",
+        "brief": "【招商轮船：控股子公司拟投资不超50亿元建造9艘集装箱船舶】财联社12月8日电，招商轮船(601872.SH)公告称，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
+        "content": "【招商轮船：控股子公司拟投资不超50亿元建造9艘集装箱船舶】财联社12月8日电，招商轮船(601872.SH)公告称，公司董事会同意下属控股子公司安通控股通过公开采购方式投资建造9艘集装箱船舶，其中5艘6000TEU型、4艘4300TEU型，投资总额拟不超过50亿元。",
         "time": 1796724740,
         "level": "C",
         "is_red": false,
-        "reading_num": 1953,
+        "reading_num": 47049,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18677,7 +18773,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724662,
         "level": "C",
         "is_red": false,
-        "reading_num": 13424,
+        "reading_num": 63386,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18690,7 +18786,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724655,
         "level": "C",
         "is_red": false,
-        "reading_num": 11693,
+        "reading_num": 68798,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18703,7 +18799,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724626,
         "level": "C",
         "is_red": false,
-        "reading_num": 11859,
+        "reading_num": 53092,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18721,7 +18817,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724437,
         "level": "C",
         "is_red": false,
-        "reading_num": 23346,
+        "reading_num": 64322,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18734,7 +18830,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724409,
         "level": "C",
         "is_red": false,
-        "reading_num": 22774,
+        "reading_num": 65107,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18747,7 +18843,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796724184,
         "level": "C",
         "is_red": false,
-        "reading_num": 35548,
+        "reading_num": 78510,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18760,7 +18856,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723985,
         "level": "C",
         "is_red": false,
-        "reading_num": 40782,
+        "reading_num": 96252,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18778,7 +18874,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723906,
         "level": "C",
         "is_red": false,
-        "reading_num": 44225,
+        "reading_num": 92455,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18791,7 +18887,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723866,
         "level": "C",
         "is_red": false,
-        "reading_num": 49127,
+        "reading_num": 100223,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18804,7 +18900,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723656,
         "level": "C",
         "is_red": false,
-        "reading_num": 52368,
+        "reading_num": 95664,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18822,7 +18918,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723428,
         "level": "C",
         "is_red": false,
-        "reading_num": 61636,
+        "reading_num": 108305,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18835,7 +18931,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723401,
         "level": "C",
         "is_red": false,
-        "reading_num": 73834,
+        "reading_num": 115954,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18848,7 +18944,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723347,
         "level": "C",
         "is_red": false,
-        "reading_num": 69556,
+        "reading_num": 123084,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -18866,7 +18962,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723334,
         "level": "C",
         "is_red": false,
-        "reading_num": 69299,
+        "reading_num": 117321,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18879,7 +18975,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723202,
         "level": "C",
         "is_red": false,
-        "reading_num": 78655,
+        "reading_num": 130781,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18892,7 +18988,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796723074,
         "level": "C",
         "is_red": false,
-        "reading_num": 86005,
+        "reading_num": 130029,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18905,7 +19001,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722861,
         "level": "C",
         "is_red": false,
-        "reading_num": 98236,
+        "reading_num": 143813,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18918,7 +19014,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722778,
         "level": "C",
         "is_red": false,
-        "reading_num": 101664,
+        "reading_num": 149681,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18931,7 +19027,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722441,
         "level": "C",
         "is_red": false,
-        "reading_num": 126435,
+        "reading_num": 169177,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18944,7 +19040,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722372,
         "level": "C",
         "is_red": false,
-        "reading_num": 125390,
+        "reading_num": 177824,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18957,7 +19053,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722346,
         "level": "C",
         "is_red": false,
-        "reading_num": 114796,
+        "reading_num": 158255,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18970,7 +19066,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722253,
         "level": "C",
         "is_red": false,
-        "reading_num": 122235,
+        "reading_num": 166379,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -18996,7 +19092,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722112,
         "level": "C",
         "is_red": false,
-        "reading_num": 129215,
+        "reading_num": 172985,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19009,7 +19105,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722108,
         "level": "C",
         "is_red": false,
-        "reading_num": 130539,
+        "reading_num": 174566,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19022,7 +19118,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722105,
         "level": "C",
         "is_red": false,
-        "reading_num": 134554,
+        "reading_num": 183550,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19035,7 +19131,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722103,
         "level": "C",
         "is_red": false,
-        "reading_num": 136209,
+        "reading_num": 182971,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19048,7 +19144,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722099,
         "level": "C",
         "is_red": false,
-        "reading_num": 131206,
+        "reading_num": 176412,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19061,7 +19157,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722096,
         "level": "C",
         "is_red": false,
-        "reading_num": 140783,
+        "reading_num": 187794,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19074,7 +19170,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722093,
         "level": "C",
         "is_red": false,
-        "reading_num": 132666,
+        "reading_num": 175930,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19087,7 +19183,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722089,
         "level": "C",
         "is_red": false,
-        "reading_num": 130192,
+        "reading_num": 179868,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19100,103 +19196,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796722024,
         "level": "C",
         "is_red": false,
-        "reading_num": 134994,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556333,
-        "title": "财联社12月8日电，标普确认阿里巴巴“A+”长期信用评级，评级展望维持稳定。",
-        "brief": "财联社12月8日电，标普确认阿里巴巴“A+”长期信用评级，评级展望维持稳定。",
-        "content": "财联社12月8日电，标普确认阿里巴巴“A+”长期信用评级，评级展望维持稳定。",
-        "time": 1796721930,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 143120,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556324,
-        "title": "先惠技术：自7月17日至今 累计与宁德时代方面签订13.48亿元销售合同",
-        "brief": "【先惠技术：自7月17日至今 累计与宁德时代方面签订13.48亿元销售合同】财联社12月8日电，先惠技术(688155.SH)公告称，自2026年7月17日起至本公告披露日，公司及控股子公司福建东恒累计收到宁德时代及其控股子公司各类合同及定点通知单，金额合计约为13.48亿元（不含税）。",
-        "content": "【先惠技术：自7月17日至今 累计与宁德时代方面签订13.48亿元销售合同】财联社12月8日电，先惠技术(688155.SH)公告称，自2026年7月17日起至本公告披露日，公司及控股子公司福建东恒累计收到宁德时代及其控股子公司各类合同及定点通知单，金额合计约为13.48亿元（不含税）。",
-        "time": 1796721587,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 149054,
-        "is_top": true,
-        "plate_list": [],
-        "stock_list": [
-          {
-            "code": "sh688155",
-            "name": "先惠技术"
-          }
-        ]
-      },
-      {
-        "id": 2556319,
-        "title": "国家药监局局长黄果会见美国药品研究与制造企业协会全球董事会主席戴福睿",
-        "brief": "【国家药监局局长黄果会见美国药品研究与制造企业协会全球董事会主席戴福睿】财联社12月8日电，国家药品监督管理局局长黄果12月8日上午在京会见了美国药品研究与制造企业协会（PhRMA）全球董事会主席戴福睿先生和PhRMA全球首席执行官康瑞泽先生一行。黄果表示，中国国家药监局正在全力打造适应产业发展规模、匹配创新研发需求、具有国际竞争力的现代化监管体系，进一步完善企业可执行、可预期的监管制度，鼓励支持全球制药企业将更多新药好药引入中国。戴福睿表示，中国是全球新药研发、生产、供应不可或缺的部分，PhRMA各成员企业将持续深化与中国的合作，更好地满足中国乃至全球患者的用药需求。康瑞泽表示，PhRMA将",
-        "content": "【国家药监局局长黄果会见美国药品研究与制造企业协会全球董事会主席戴福睿】财联社12月8日电，国家药品监督管理局局长黄果12月8日上午在京会见了美国药品研究与制造企业协会（PhRMA）全球董事会主席戴福睿先生和PhRMA全球首席执行官康瑞泽先生一行。黄果表示，中国国家药监局正在全力打造适应产业发展规模、匹配创新研发需求、具有国际竞争力的现代化监管体系，进一步完善企业可执行、可预期的监管制度，鼓励支持全球制药企业将更多新药好药引入中国。戴福睿表示，中国是全球新药研发、生产、供应不可或缺的部分，PhRMA各成员企业将持续深化与中国的合作，更好地满足中国乃至全球患者的用药需求。康瑞泽表示，PhRMA将持续支持中国药品监管国际化。国家药监局相关司局和直属单位负责同志参加会见。",
-        "time": 1796721296,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 183728,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556315,
-        "title": "深圳1宗涉宅用地溢价58.82%成交",
-        "brief": "【深圳1宗涉宅用地溢价58.82%成交】财联社12月8日电，深圳龙岗区1宗涉宅用地12月8日出让，土地出让面积25826.53㎡（合38.74亩），规划建筑面积70176.00㎡，容积率2.72，起始价12.75亿元，起始楼面价18169元/㎡。该地块吸引了3家竞买人现场竞价，经过149轮竞价，最终由华润置地以20.25亿元竞得，成交楼面价28856元/㎡，溢价率58.82%。",
-        "content": "【深圳1宗涉宅用地溢价58.82%成交】财联社12月8日电，深圳龙岗区1宗涉宅用地12月8日出让，土地出让面积25826.53㎡（合38.74亩），规划建筑面积70176.00㎡，容积率2.72，起始价12.75亿元，起始楼面价18169元/㎡。该地块吸引了3家竞买人现场竞价，经过149轮竞价，最终由华润置地以20.25亿元竞得，成交楼面价28856元/㎡，溢价率58.82%。",
-        "time": 1796721153,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 181567,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556314,
-        "title": "财联社12月8日电，美国新云（Neocloud）公司股价盘前上涨，此前连续两个交易日下跌。CoreWeave上涨5.3%，Nebius上涨5.1%，IREN上涨",
-        "brief": "财联社12月8日电，美国新型云（Neocloud）公司股价盘前上涨，此前连续两个交易日下跌。CoreWeave上涨5.3%，Nebius上涨5.1%，IREN上涨4.2%。",
-        "content": "财联社12月8日电，美国新云（Neocloud）公司股价盘前上涨，此前连续两个交易日下跌。CoreWeave上涨5.3%，Nebius上涨5.1%，IREN上涨4.2%。",
-        "time": 1796721142,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 188844,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556313,
-        "title": "中证协召开国际业务专业委员会全体会议",
-        "brief": "【中证协召开国际业务专业委员会全体会议】财联社12月8日电，中国证券业协会国际业务专业委员会全体会议2026年11月27日在北京召开。会议深入学习贯彻党的二十届五中全会精神，总结2026年委员会工作。会议由委员会主任委员、高盛（中国）总经理索莉晖主持，协会相关负责人出席会议并讲话，证监会机构司、国际司、科技司相关同志，以及委员会委员等30余人参加会议。会议总结了2026年委员会在推动行业数据跨境和资金跨境、开展一流投行系列专题研究、组织提升跨境能力交流培训等方面的工作成果，并就国际业务中合规风控、垂直一体化管理的实践经验进行了交流讨论。会议强调，委员会要持续深化思想引领，发挥好行业经验共享、交",
-        "content": "【中证协召开国际业务专业委员会全体会议】财联社12月8日电，中国证券业协会国际业务专业委员会全体会议2026年11月27日在北京召开。会议深入学习贯彻党的二十届五中全会精神，总结2026年委员会工作。会议由委员会主任委员、高盛（中国）总经理索莉晖主持，协会相关负责人出席会议并讲话，证监会机构司、国际司、科技司相关同志，以及委员会委员等30余人参加会议。会议总结了2026年委员会在推动行业数据跨境和资金跨境、开展一流投行系列专题研究、组织提升跨境能力交流培训等方面的工作成果，并就国际业务中合规风控、垂直一体化管理的实践经验进行了交流讨论。会议强调，委员会要持续深化思想引领，发挥好行业经验共享、交流研讨的平台功能，积极参与证监会、协会专题调研和课题攻坚，引导行业机构不断深化对国际业务合规与风险管理的认识，促进国际业务稳健运营、规范发展。下一步，委员会将在证监会指导下，紧扣“十五五”规划纲要关于对外开放和资本市场建设的目标任务，以推动中资机构提升跨境金融综合服务能力和外资机构更好融入中国资本市场为工作主线，进一步发挥好“交流、议事、办事”平台作用，推动行业国际化发展迈上新台阶。",
-        "time": 1796721107,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 178928,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2556312,
-        "title": "中国公民横滨遇袭 中国使馆要求日方依法严惩",
-        "brief": "【中国公民横滨遇袭 中国使馆要求日方依法严惩】财联社12月8日电，中国驻日本大使馆8日就一名中国公民在横滨遇袭事件表示，已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保护在日中国公民生命财产安全。使馆说，12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。中国驻日本大使馆再次提醒在日中国公民务必提高安全防范意识，加强自我保护。如遇紧急情况，请及时报警并联系中国驻日使领馆寻求协助。",
-        "content": "【中国公民横滨遇袭 中国使馆要求日方依法严惩】财联社12月8日电，中国驻日本大使馆8日就一名中国公民在横滨遇袭事件表示，已第一时间向日本当地警方提出交涉，要求日方依法严惩施暴者，切实保护在日中国公民生命财产安全。使馆说，12月3日，一名61岁中国籍女性在日本横滨桥通商店街购物途中，遭陌生男子尾随并殴打至严重颅脑损伤，被紧急送医抢救。嫌疑人被日本警方当场控制。中国驻日本大使馆再次提醒在日中国公民务必提高安全防范意识，加强自我保护。如遇紧急情况，请及时报警并联系中国驻日使领馆寻求协助。 （新华社）",
-        "time": 1796721055,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 194132,
+        "reading_num": 179756,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19209,7 +19209,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796714386,
         "level": "B",
         "is_red": true,
-        "reading_num": 691267,
+        "reading_num": 744611,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19235,7 +19235,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796713300,
         "level": "B",
         "is_red": true,
-        "reading_num": 779964,
+        "reading_num": 824070,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19257,7 +19257,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796706517,
         "level": "B",
         "is_red": true,
-        "reading_num": 1382037,
+        "reading_num": 1409795,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19270,7 +19270,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796706444,
         "level": "B",
         "is_red": true,
-        "reading_num": 1355077,
+        "reading_num": 1382701,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19288,7 +19288,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796706438,
         "level": "B",
         "is_red": true,
-        "reading_num": 1446966,
+        "reading_num": 1476358,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19301,7 +19301,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796704573,
         "level": "B",
         "is_red": true,
-        "reading_num": 1401867,
+        "reading_num": 1436152,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19319,7 +19319,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796703003,
         "level": "B",
         "is_red": true,
-        "reading_num": 1587141,
+        "reading_num": 1618332,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19332,7 +19332,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796702919,
         "level": "B",
         "is_red": true,
-        "reading_num": 1551067,
+        "reading_num": 1577521,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19345,7 +19345,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796701921,
         "level": "B",
         "is_red": true,
-        "reading_num": 1491431,
+        "reading_num": 1515896,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19379,7 +19379,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796700733,
         "level": "B",
         "is_red": true,
-        "reading_num": 1684485,
+        "reading_num": 1712280,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19397,7 +19397,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796698894,
         "level": "B",
         "is_red": true,
-        "reading_num": 1520815,
+        "reading_num": 1543123,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19415,7 +19415,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796697210,
         "level": "B",
         "is_red": true,
-        "reading_num": 1809518,
+        "reading_num": 1836322,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19428,7 +19428,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796697031,
         "level": "B",
         "is_red": true,
-        "reading_num": 1831716,
+        "reading_num": 1859232,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19441,7 +19441,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796695283,
         "level": "B",
         "is_red": true,
-        "reading_num": 1876722,
+        "reading_num": 1898885,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19454,7 +19454,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796693691,
         "level": "B",
         "is_red": true,
-        "reading_num": 1878915,
+        "reading_num": 1897936,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19472,7 +19472,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796693236,
         "level": "B",
         "is_red": true,
-        "reading_num": 2030006,
+        "reading_num": 2050634,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19530,7 +19530,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796693166,
         "level": "B",
         "is_red": true,
-        "reading_num": 2015026,
+        "reading_num": 2035266,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -19548,7 +19548,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796689392,
         "level": "B",
         "is_red": true,
-        "reading_num": 2051460,
+        "reading_num": 2067390,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19561,7 +19561,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796686878,
         "level": "B",
         "is_red": true,
-        "reading_num": 2373069,
+        "reading_num": 2394393,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19574,7 +19574,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796681031,
         "level": "B",
         "is_red": true,
-        "reading_num": 2290837,
+        "reading_num": 2307197,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19587,7 +19587,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796677226,
         "level": "B",
         "is_red": true,
-        "reading_num": 2308903,
+        "reading_num": 2324889,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19600,7 +19600,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796654411,
         "level": "B",
         "is_red": true,
-        "reading_num": 2274384,
+        "reading_num": 2285830,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19613,7 +19613,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796653866,
         "level": "B",
         "is_red": true,
-        "reading_num": 2441431,
+        "reading_num": 2453996,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19626,7 +19626,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796652104,
         "level": "B",
         "is_red": true,
-        "reading_num": 2470301,
+        "reading_num": 2483597,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19639,7 +19639,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796648513,
         "level": "B",
         "is_red": true,
-        "reading_num": 2389523,
+        "reading_num": 2402186,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19652,7 +19652,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796647323,
         "level": "B",
         "is_red": true,
-        "reading_num": 2473933,
+        "reading_num": 2485817,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19670,7 +19670,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796645882,
         "level": "B",
         "is_red": true,
-        "reading_num": 2472208,
+        "reading_num": 2484427,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19683,7 +19683,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796644119,
         "level": "B",
         "is_red": true,
-        "reading_num": 2635881,
+        "reading_num": 2648699,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19696,7 +19696,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796644041,
         "level": "B",
         "is_red": true,
-        "reading_num": 2484952,
+        "reading_num": 2496457,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19709,7 +19709,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796643044,
         "level": "B",
         "is_red": true,
-        "reading_num": 2463789,
+        "reading_num": 2475104,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19727,7 +19727,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796640105,
         "level": "B",
         "is_red": true,
-        "reading_num": 2453607,
+        "reading_num": 2464050,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19745,7 +19745,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796639707,
         "level": "B",
         "is_red": true,
-        "reading_num": 2573960,
+        "reading_num": 2585879,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19763,7 +19763,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796639670,
         "level": "B",
         "is_red": true,
-        "reading_num": 2429989,
+        "reading_num": 2439846,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19776,7 +19776,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796638989,
         "level": "B",
         "is_red": true,
-        "reading_num": 2590186,
+        "reading_num": 2601347,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19794,7 +19794,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796638770,
         "level": "B",
         "is_red": true,
-        "reading_num": 2673101,
+        "reading_num": 2684704,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19812,7 +19812,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796637973,
         "level": "B",
         "is_red": true,
-        "reading_num": 2666310,
+        "reading_num": 2677786,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19825,7 +19825,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796637470,
         "level": "B",
         "is_red": true,
-        "reading_num": 2761986,
+        "reading_num": 2774208,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19843,7 +19843,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796637436,
         "level": "B",
         "is_red": true,
-        "reading_num": 2426705,
+        "reading_num": 2436250,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19856,20 +19856,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1796636661,
         "level": "B",
         "is_red": true,
-        "reading_num": 2665607,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2555100,
-        "title": "两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%",
-        "brief": "财联社12月7日电，财政部等两部门发布全国社会保障基金境内投资管理办法。办法提出，直接股权投资、非上市公司优先股合计不得高于20%；产业投资基金和股权投资基金合计不得高于10%；上市公司优先股和非上市公司优先股合计不得高于5%。",
-        "content": "【两部门：全国社会保障基金投资股票、存托凭证、混合型证券投资基金等合计不得高于40%】财联社12月7日电，财政部、 人力资源社会保障部公布《全国社会保障基金境内投资管理办法》，股票、存托凭证、混合型证券投资基金、股票型证券投资基金、基础设施领域不动产投资信托基金、上市公司优先股，合计不得高于40%。直接股权投资、非上市公司优先股合计不得高于20%；产业投资基金和股权投资基金合计不得高于10%；上市公司优先股和非上市公司优先股合计不得高于5%。",
-        "time": 1796636415,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2511158,
+        "reading_num": 2677205,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20934,7 +20921,7 @@ window.__INITIAL_BUNDLE__ = {
                 "id": 2555618,
                 "title": "市场延续震荡筑底，科技成长赛道承压调整，大消费板块迎集中修复",
                 "img": "https://image.cls.cn/images/20261208/0D8xxpreNH_2500x1500.jpg",
-                "read_count": "575969",
+                "read_count": "583691",
                 "time": 1796691953
               }
             }
@@ -96056,7 +96043,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 2051460,
+          "reading_num": 2067390,
           "stock_list": [],
           "plate_list": []
         },
@@ -96070,7 +96057,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 2470301,
+          "reading_num": 2483597,
           "stock_list": [],
           "plate_list": []
         },
@@ -96084,13 +96071,13 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 2426705,
+          "reading_num": 2436250,
           "stock_list": [],
           "plate_list": []
         }
       ],
       "red_count": 40,
-      "total_count": 80
+      "total_count": 79
     },
     "live_broadcast": {
       "commentary": {
@@ -96661,6 +96648,6 @@ window.__INITIAL_BUNDLE__ = {
     },
     "unavailable": [],
     "degraded": false,
-    "generated_at": "2026-12-08 18:12:42"
+    "generated_at": "2026-12-08 18:30:32"
   }
 };
