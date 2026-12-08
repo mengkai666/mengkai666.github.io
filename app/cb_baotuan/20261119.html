@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-report-date="2026-11-19" data-report-theme="mainline" data-report-theme-revision="6c93421f4705e5d3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="zh-CN" data-report-date="2026-11-19" data-report-theme="mainline" data-report-theme-revision="816a907008389ab3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>可转债同日观察与条件预案 · 2026-11-19</title><style>html,body{margin:0;background:#0d1117}
 .cb-report{--cb-bg:#161b22;--cb-panel:#0d1117;--cb-line:#30363d;--cb-text:#f0f6fc;--cb-muted:#8b949e;--cb-accent:#58a6ff;--cb-warn:#e3b341;color:var(--cb-text);font:14px/1.75 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Microsoft YaHei UI','Microsoft YaHei',sans-serif;overflow-wrap:anywhere}
 .cb-report *{box-sizing:border-box;min-width:0}.cb-report a{color:var(--cb-accent);text-underline-offset:4px}.cb-report a:focus-visible,.cb-report summary:focus-visible,.cb-scroll:focus-visible{outline:2px solid var(--cb-warn);outline-offset:4px}
@@ -1375,6 +1375,57 @@ html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plans-panel {
 
 html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plan-card {
   background: var(--ant-color-bg-container) !important;
+}
+
+/* Collapsible Drawer Strip (.qt-collapse-box) — Ant Design 5.x Light/Dark */
+html[data-report-theme="mainline"] .qt-collapse-box {
+  background: var(--ant-color-fill-alter);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: 6px;
+  padding: 9px 14px;
+  transition: border-color 0.15s ease;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-box:hover,
+html[data-report-theme="mainline"] .qt-collapse-box[open] {
+  border-color: var(--ant-color-primary-border);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ant-color-primary-text);
+  list-style: none;
+  user-select: none;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-summary::-webkit-details-marker {
+  display: none;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-box[open] .qt-collapse-arrow {
+  transform: rotate(90deg);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-hint {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ant-color-text-tertiary);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-body {
+  margin-top: 10px;
 }
 
 /* Mobile Responsive Layout */

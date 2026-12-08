@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="6c93421f4705e5d3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-11-02 今日深度复盘 · 明日实战预案</title><style>body{margin:0;background:#090e15;color:#e6edf3}</style><!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
+<!doctype html><html lang="zh-CN" data-report-theme="mainline" data-report-theme-revision="816a907008389ab3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-11-02 今日深度复盘 · 明日实战预案</title><style>body{margin:0;background:#090e15;color:#e6edf3}</style><!-- mainline-report-theme:start --><style id="mainline-report-theme">/* ==========================================================================
    主线强度追踪终端 · Ant Design 5.x 紧凑金融工作台设计系统
    默认：Ant Design 经典浅色工作台 (#f5f5f5 画布 + #ffffff 纯白卡片 + #1677ff 拂晓蓝)
    支持：顶部 Segmented 一键切换 Ant Design Dark 暗黑算法 (#141414 + #1f1f1f)
@@ -1361,6 +1361,57 @@ html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plans-panel {
 
 html[data-report-theme="mainline"] .atg-embedded-tactics .atg-plan-card {
   background: var(--ant-color-bg-container) !important;
+}
+
+/* Collapsible Drawer Strip (.qt-collapse-box) — Ant Design 5.x Light/Dark */
+html[data-report-theme="mainline"] .qt-collapse-box {
+  background: var(--ant-color-fill-alter);
+  border: 1px solid var(--ant-color-border-secondary);
+  border-radius: 6px;
+  padding: 9px 14px;
+  transition: border-color 0.15s ease;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-box:hover,
+html[data-report-theme="mainline"] .qt-collapse-box[open] {
+  border-color: var(--ant-color-primary-border);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ant-color-primary-text);
+  list-style: none;
+  user-select: none;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-summary::-webkit-details-marker {
+  display: none;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+html[data-report-theme="mainline"] .qt-collapse-box[open] .qt-collapse-arrow {
+  transform: rotate(90deg);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-hint {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ant-color-text-tertiary);
+}
+
+html[data-report-theme="mainline"] .qt-collapse-body {
+  margin-top: 10px;
 }
 
 /* Mobile Responsive Layout */

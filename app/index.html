@@ -2730,6 +2730,595 @@
       padding: 11px 13px;
     }
 
+    /* 条件执行计划与锚定标的 + 四大战法自适应推演 */
+    .cond-pos-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(245, 158, 11, 0.14);
+      color: var(--accent-gold);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .cond-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cond-item {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cond-item.is-risk {
+      background: rgba(248, 81, 73, 0.06);
+      border-color: rgba(248, 81, 73, 0.28);
+    }
+
+    .cond-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cond-item-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cond-item-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .cond-item-name.is-risk {
+      color: var(--accent-red);
+    }
+
+    .cond-item-code {
+      font-size: 12px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cond-badges-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .cond-role-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .cond-role-pill.role-attack {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--sky);
+    }
+
+    .cond-role-pill.role-confirm {
+      background: rgba(63, 185, 80, 0.14);
+      color: var(--accent-green);
+    }
+
+    .cond-role-pill.role-risk {
+      background: rgba(248, 81, 73, 0.16);
+      color: var(--accent-red);
+    }
+
+    .cond-sec-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--surface-well);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .cond-meta-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cond-quote-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .cond-quote-pill.is-up {
+      background: rgba(248, 81, 73, 0.14);
+      color: var(--accent-red);
+    }
+
+    .cond-quote-pill.is-dn {
+      background: rgba(63, 185, 80, 0.14);
+      color: var(--accent-green);
+    }
+
+    .cond-quote-pill.is-flat {
+      background: var(--surface-well);
+      color: var(--muted);
+    }
+
+    .cond-detail-well {
+      background: var(--surface-well);
+      border: none;
+      border-radius: 9px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .tag-cond-act {
+      background: rgba(210, 153, 34, 0.16);
+      color: var(--accent-gold);
+      border: none;
+    }
+
+    .tag-cond-trig {
+      background: rgba(63, 185, 80, 0.16);
+      color: var(--accent-green);
+      border: none;
+    }
+
+    .cond-note {
+      margin-top: 9px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .tactic-head-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-well);
+      padding: 2px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .tactic-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .tactic-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .tactic-card {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tactic-card.tone-cyan {
+      border-color: rgba(56, 189, 248, 0.28);
+    }
+
+    .tactic-card.tone-red {
+      border-color: rgba(248, 81, 73, 0.28);
+    }
+
+    .tactic-card.tone-gold {
+      border-color: rgba(245, 158, 11, 0.28);
+    }
+
+    .tactic-card.tone-purple {
+      border-color: rgba(63, 185, 80, 0.30);
+    }
+
+    .tactic-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tactic-card-name {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tactic-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .tactic-badge.t-neutral {
+      background: var(--surface-well);
+      color: var(--text-secondary);
+    }
+
+    .tactic-badge.t-cyan {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--sky);
+    }
+
+    .tactic-badge.t-red {
+      background: rgba(248, 81, 73, 0.15);
+      color: var(--accent-red);
+    }
+
+    .tactic-badge.t-gold {
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent-gold);
+    }
+
+    .tactic-badge.t-purple {
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--accent-green);
+    }
+
+    .tactic-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .tactic-bullet-lbl {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .tactic-check-header {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--strat-line);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tactic-check-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tactic-check-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tactic-check-row {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .tactic-check-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tactic-check-left {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tactic-check-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .tactic-check-tag.tone-cyan {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--sky);
+    }
+
+    .tactic-check-tag.tone-red {
+      background: rgba(248, 81, 73, 0.15);
+      color: var(--accent-red);
+    }
+
+    .tactic-check-tag.tone-purple {
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--accent-green);
+    }
+
+    .tactic-check-tag.tone-blue {
+      background: rgba(88, 166, 255, 0.14);
+      color: var(--accent-blue);
+    }
+
+    .tactic-check-target {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tactic-check-state {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--surface-well);
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .tactic-check-detail {
+      background: var(--surface-well);
+      border: none;
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    /* 四大战法重点个股深度分析 + 抱团方向高标中军分级风控 */
+    .tactic-stk-list,
+    .cm-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .tactic-stk-card,
+    .cm-item {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .tactic-stk-card.is-danger,
+    .cm-item.is-danger {
+      background: rgba(248, 81, 73, 0.06);
+      border-color: rgba(248, 81, 73, 0.28);
+    }
+
+    .tactic-stk-attrs {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--text-secondary);
+      padding: 6px 0 2px;
+      border-top: 1px solid var(--divider);
+    }
+
+    .tactic-attr-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px 12px;
+      flex-wrap: wrap;
+    }
+
+    .tactic-attr-pair {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .tactic-attr-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .tactic-tier-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--sky);
+    }
+
+    .tactic-tier-pill.is-danger {
+      background: rgba(248, 81, 73, 0.16);
+      color: var(--accent-red);
+    }
+
+    .tactic-tier-pill.is-warn {
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent-gold);
+    }
+
+    .tactic-tier-pill.is-safe {
+      background: rgba(63, 185, 80, 0.14);
+      color: var(--accent-green);
+    }
+
+    .cm-stance-box {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.24);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+
+    .cm-stance-head {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-gold);
+      line-height: 1.45;
+    }
+
+    .cm-stance-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .cm-facts-row,
+    .cm-sec-rank-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .cm-sec-chip {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 9px;
+      padding: 7px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      flex: 1 1 160px;
+    }
+
+    .cm-sec-chip-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent-blue);
+    }
+
+    .cm-sec-chip-sub {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .cm-tab-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--strat-line);
+    }
+
+    .cm-tab-btn {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-well);
+      color: var(--text-secondary);
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .cm-tab-btn.active {
+      background: var(--primary-btn-bg);
+      color: var(--primary-btn-fg);
+      border-color: var(--primary-btn-bg);
+      font-weight: 700;
+    }
+
+    .cm-more-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-well);
+      color: var(--accent-blue);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .cm-branch-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .cm-branch-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .cm-branch-card {
+      background: var(--strat-sub);
+      border: 1px solid var(--strat-border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
     /* 决战时刻表格 (1:1 复刻截图中的 #1c2128 + #f85149 表头) */
     .strat-table {
       width: 100%;
@@ -3123,9 +3712,154 @@
       color: #B45309;
     }
 
-    html[data-theme="light"] .strat-stock-action-box {
+    html[data-theme="light"] .strat-stock-action-box,
+    html[data-theme="light"] .cond-detail-well,
+    html[data-theme="light"] .tactic-check-detail {
       background: #F1F5F9;
       border: none;
+    }
+
+    html[data-theme="light"] .cond-pos-pill {
+      background: #FEF3C7;
+      color: #92400E;
+      border-color: #FCD34D;
+    }
+
+    html[data-theme="light"] .cond-item,
+    html[data-theme="light"] .tactic-card,
+    html[data-theme="light"] .tactic-check-row {
+      background: #F8FAFC;
+      border-color: #E2E8F0;
+    }
+
+    html[data-theme="light"] .cond-item.is-risk {
+      background: #FFF1F2;
+      border-color: #FECDD3;
+    }
+
+    html[data-theme="light"] .cond-role-pill.role-attack,
+    html[data-theme="light"] .tactic-badge.t-cyan,
+    html[data-theme="light"] .tactic-check-tag.tone-cyan {
+      background: #E0F2FE;
+      color: #0369A1;
+    }
+
+    html[data-theme="light"] .cond-role-pill.role-confirm,
+    html[data-theme="light"] .tag-cond-trig,
+    html[data-theme="light"] .cond-quote-pill.is-dn {
+      background: #DCFCE7;
+      color: #15803D;
+    }
+
+    html[data-theme="light"] .cond-role-pill.role-risk,
+    html[data-theme="light"] .tactic-badge.t-red,
+    html[data-theme="light"] .tactic-check-tag.tone-red,
+    html[data-theme="light"] .cond-quote-pill.is-up {
+      background: #FEE2E2;
+      color: #B91C1C;
+    }
+
+    html[data-theme="light"] .tag-cond-act,
+    html[data-theme="light"] .tactic-badge.t-gold {
+      background: #FEF3C7;
+      color: #92400E;
+    }
+
+    html[data-theme="light"] .tactic-badge.t-purple,
+    html[data-theme="light"] .tactic-check-tag.tone-purple {
+      background: #DCFCE7;
+      color: #15803D;
+    }
+
+    html[data-theme="light"] .tactic-check-tag.tone-blue {
+      background: #DBEAFE;
+      color: #0958D9;
+    }
+
+    html[data-theme="light"] .cond-sec-pill,
+    html[data-theme="light"] .tactic-head-sub,
+    html[data-theme="light"] .tactic-badge.t-neutral,
+    html[data-theme="light"] .tactic-check-state,
+    html[data-theme="light"] .cond-quote-pill.is-flat {
+      background: #E2E8F0;
+      color: #334155;
+    }
+
+    html[data-theme="light"] .tactic-card.tone-cyan {
+      border-color: #BAE6FD;
+    }
+
+    html[data-theme="light"] .tactic-card.tone-red {
+      border-color: #FECACA;
+    }
+
+    html[data-theme="light"] .tactic-card.tone-gold {
+      border-color: #FDE68A;
+    }
+
+    html[data-theme="light"] .tactic-card.tone-purple {
+      border-color: #BBF7D0;
+    }
+
+    html[data-theme="light"] .tactic-stk-card,
+    html[data-theme="light"] .cm-item,
+    html[data-theme="light"] .cm-sec-chip,
+    html[data-theme="light"] .cm-branch-card {
+      background: #F8FAFC;
+      border-color: #E2E8F0;
+    }
+
+    html[data-theme="light"] .tactic-stk-card.is-danger,
+    html[data-theme="light"] .cm-item.is-danger {
+      background: #FFF1F2;
+      border-color: #FECDD3;
+    }
+
+    html[data-theme="light"] .tactic-tier-pill {
+      background: #E0F2FE;
+      color: #0369A1;
+    }
+
+    html[data-theme="light"] .tactic-tier-pill.is-danger {
+      background: #FEE2E2;
+      color: #B91C1C;
+    }
+
+    html[data-theme="light"] .tactic-tier-pill.is-warn {
+      background: #FEF3C7;
+      color: #92400E;
+    }
+
+    html[data-theme="light"] .tactic-tier-pill.is-safe {
+      background: #DCFCE7;
+      color: #15803D;
+    }
+
+    html[data-theme="light"] .cm-stance-box {
+      background: #FFFBEB;
+      border-color: #FDE68A;
+    }
+
+    html[data-theme="light"] .cm-stance-head {
+      color: #92400E;
+    }
+
+    html[data-theme="light"] .cm-tab-btn {
+      background: #F1F5F9;
+      border-color: #CBD5E1;
+      color: #334155;
+    }
+
+    html[data-theme="light"] .cm-tab-btn.active {
+      background: var(--primary-btn-bg);
+      color: var(--primary-btn-fg);
+      border-color: var(--primary-btn-bg);
+    }
+
+    html[data-theme="light"] .cm-more-btn {
+      background: #F1F5F9;
+      border-color: #CBD5E1;
+      color: #0958D9;
     }
 
     html[data-theme="light"] .strat-table thead tr {
@@ -3780,6 +4514,15 @@
       <!-- 1. 防守熔断/分歧预警横幅 (默认隐藏) -->
       <div id="plan-melt-box" class="strat-melt-callout"></div>
 
+      <!-- 1.5 明日条件执行计划与锚定标的 (来自主线强度追踪报告) -->
+      <div id="plan-cond-exec-card" class="strat-card" style="display:none;"></div>
+
+      <!-- 1.6 四大战法自适应推演与操盘预案 (来自主线强度追踪报告) -->
+      <div id="plan-adaptive-tactics-card" class="strat-card" style="display:none;"></div>
+
+      <!-- 1.7 抱团方向、高标/中军分级与异动风控明日预案 -->
+      <div id="plan-crowding-monitor-card" class="strat-card" style="display:none;"></div>
+
       <!-- 2. 实战推演与交易预案核心总指挥 -->
       <div class="strat-card">
         <div class="strat-header-row">
@@ -4221,6 +4964,9 @@
         Array.isArray(b.tab_strategy.baotuan_stock_targets) &&
         b.tab_strategy.baotuan_stock_targets[0] &&
         Array.isArray(b.tab_strategy.baotuan_stock_targets[0].stock_details) &&
+        (!window.__INITIAL_BUNDLE__ || !window.__INITIAL_BUNDLE__.tab_strategy || !window.__INITIAL_BUNDLE__.tab_strategy.conditional_execution_plan || b.tab_strategy.conditional_execution_plan) &&
+        (!window.__INITIAL_BUNDLE__ || !window.__INITIAL_BUNDLE__.tab_strategy || !window.__INITIAL_BUNDLE__.tab_strategy.crowding_monitor_plan || b.tab_strategy.crowding_monitor_plan) &&
+        (!window.__INITIAL_BUNDLE__ || !window.__INITIAL_BUNDLE__.tab_strategy || !((window.__INITIAL_BUNDLE__.tab_strategy.adaptive_tactics_plan || {}).stock_analyses || []).length || ((b.tab_strategy.adaptive_tactics_plan || {}).stock_analyses || []).length > 0) &&
         (!window.__INITIAL_BUNDLE__ || !window.__INITIAL_BUNDLE__.tab_dingpan || !window.__INITIAL_BUNDLE__.tab_dingpan.abnormal || (b.tab_dingpan && b.tab_dingpan.abnormal))
       );
 
@@ -4283,10 +5029,26 @@
               // 若远端包缺少新版逐股战法、异动雷达、重点电报或美股映射，用内置最新包补齐，防止降级覆盖
               if (initBundle && initBundle.tab_strategy) {
                 const initStrat = initBundle.tab_strategy;
+                const sameDateAsInit = !initBundle.meta || !initBundle.meta.date || !fresh.meta.date || fresh.meta.date === initBundle.meta.date;
                 if (!fresh.tab_strategy || !(fresh.tab_strategy.baotuan_stock_targets && fresh.tab_strategy.baotuan_stock_targets[0] && Array.isArray(fresh.tab_strategy.baotuan_stock_targets[0].stock_details))) {
                   fresh.tab_strategy = JSON.parse(JSON.stringify(initStrat));
-                } else if (!Array.isArray(fresh.tab_strategy.abnormal_radar) || (!fresh.tab_strategy.abnormal_radar.length && Array.isArray(initStrat.abnormal_radar) && initStrat.abnormal_radar.length)) {
-                  fresh.tab_strategy.abnormal_radar = initStrat.abnormal_radar;
+                } else {
+                  if (!Array.isArray(fresh.tab_strategy.abnormal_radar) || (!fresh.tab_strategy.abnormal_radar.length && Array.isArray(initStrat.abnormal_radar) && initStrat.abnormal_radar.length)) {
+                    fresh.tab_strategy.abnormal_radar = initStrat.abnormal_radar;
+                  }
+                  if (sameDateAsInit && !fresh.tab_strategy.conditional_execution_plan && initStrat.conditional_execution_plan) {
+                    fresh.tab_strategy.conditional_execution_plan = JSON.parse(JSON.stringify(initStrat.conditional_execution_plan));
+                  }
+                  if (sameDateAsInit && initStrat.adaptive_tactics_plan) {
+                    if (!fresh.tab_strategy.adaptive_tactics_plan) {
+                      fresh.tab_strategy.adaptive_tactics_plan = JSON.parse(JSON.stringify(initStrat.adaptive_tactics_plan));
+                    } else if (!((fresh.tab_strategy.adaptive_tactics_plan.stock_analyses || []).length) && (initStrat.adaptive_tactics_plan.stock_analyses || []).length) {
+                      fresh.tab_strategy.adaptive_tactics_plan.stock_analyses = JSON.parse(JSON.stringify(initStrat.adaptive_tactics_plan.stock_analyses));
+                    }
+                  }
+                  if (sameDateAsInit && !fresh.tab_strategy.crowding_monitor_plan && initStrat.crowding_monitor_plan) {
+                    fresh.tab_strategy.crowding_monitor_plan = JSON.parse(JSON.stringify(initStrat.crowding_monitor_plan));
+                  }
                 }
               }
               if (initBundle && initBundle.tab_dingpan && fresh.tab_dingpan) {
@@ -4697,6 +5459,12 @@
             pushSym(c.bond_code);
             pushSym(c.stock_code);
           });
+          ((appData.tab_strategy && appData.tab_strategy.conditional_execution_plan && appData.tab_strategy.conditional_execution_plan.rows) || []).forEach(r => pushSym(r.code));
+          ((appData.tab_strategy && appData.tab_strategy.adaptive_tactics_plan && appData.tab_strategy.adaptive_tactics_plan.stock_analyses) || []).forEach(s => pushSym(s.code));
+          if (appData.tab_strategy && appData.tab_strategy.crowding_monitor_plan) {
+            const cmp = appData.tab_strategy.crowding_monitor_plan;
+            ['stock_rows', 'space_dragons', 'trend_cores', 'broken_recovery'].forEach(k => (cmp[k] || []).forEach(r => pushSym(r.code)));
+          }
           ((appData.tab_mood && appData.tab_mood.tianti_stocks) || []).slice(0, 15).forEach(s => pushSym(s.code || s.symbol));
           const codes = [...new Set(rawCodes)];
 
@@ -4837,8 +5605,21 @@
           const initStrat = window.__INITIAL_BUNDLE__.tab_strategy;
           if (!appData.tab_strategy || !(appData.tab_strategy.baotuan_stock_targets && appData.tab_strategy.baotuan_stock_targets[0] && appData.tab_strategy.baotuan_stock_targets[0].name)) {
             appData.tab_strategy = JSON.parse(JSON.stringify(initStrat));
-          } else if (!Array.isArray(appData.tab_strategy.abnormal_radar) || (!appData.tab_strategy.abnormal_radar.length && Array.isArray(initStrat.abnormal_radar) && initStrat.abnormal_radar.length)) {
-            appData.tab_strategy.abnormal_radar = initStrat.abnormal_radar;
+          } else {
+            if (!Array.isArray(appData.tab_strategy.abnormal_radar) || (!appData.tab_strategy.abnormal_radar.length && Array.isArray(initStrat.abnormal_radar) && initStrat.abnormal_radar.length)) {
+              appData.tab_strategy.abnormal_radar = initStrat.abnormal_radar;
+            }
+            if (!appData.tab_strategy.conditional_execution_plan && initStrat.conditional_execution_plan) {
+              appData.tab_strategy.conditional_execution_plan = initStrat.conditional_execution_plan;
+            }
+            if (!appData.tab_strategy.adaptive_tactics_plan && initStrat.adaptive_tactics_plan) {
+              appData.tab_strategy.adaptive_tactics_plan = initStrat.adaptive_tactics_plan;
+            } else if (appData.tab_strategy.adaptive_tactics_plan && !((appData.tab_strategy.adaptive_tactics_plan.stock_analyses || []).length) && initStrat.adaptive_tactics_plan && (initStrat.adaptive_tactics_plan.stock_analyses || []).length) {
+              appData.tab_strategy.adaptive_tactics_plan.stock_analyses = initStrat.adaptive_tactics_plan.stock_analyses;
+            }
+            if (!appData.tab_strategy.crowding_monitor_plan && initStrat.crowding_monitor_plan) {
+              appData.tab_strategy.crowding_monitor_plan = initStrat.crowding_monitor_plan;
+            }
           }
         }
         latestDataDate = todayDateStr;
@@ -6070,9 +6851,415 @@
       };
     }
 
+    function renderConditionalExecutionPlan(cond) {
+      const box = document.getElementById('plan-cond-exec-card');
+      if (!box) return;
+      const rows = (cond && Array.isArray(cond.rows)) ? cond.rows : [];
+      if (!rows.length) {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      box.style.display = 'block';
+      const title = dpEsc(cond.title || '明日条件执行计划与锚定标的');
+      const posSummary = dpEsc(cond.position_summary || '');
+      const note = dpEsc(cond.note || '');
+      const rowsHtml = rows.map(r => {
+        const tone = r.role_tone === 'risk' ? 'risk' : (r.role_tone === 'attack' ? 'attack' : 'confirm');
+        const isRisk = tone === 'risk';
+        const roleCls = isRisk ? 'role-risk' : (tone === 'attack' ? 'role-attack' : 'role-confirm');
+        const nameCls = isRisk ? 'cond-item-name is-risk' : 'cond-item-name';
+        const code6 = stripCodeDigits(r.code || '');
+        const liveQ = code6 ? ((window.__LIVE_QUOTES__ || {})[code6] || null) : null;
+        let quoteHtml = '';
+        if (liveQ && Number.isFinite(liveQ.px_num) && liveQ.px_num > 0) {
+          const qCls = (liveQ.chg_pct || 0) > 0 ? 'is-up' : ((liveQ.chg_pct || 0) < 0 ? 'is-dn' : 'is-flat');
+          quoteHtml = `<span class="cond-quote-pill ${qCls}">实时 ${dpEsc(String(liveQ.price))} (${dpEsc(String(liveQ.chg_str || ''))})</span>`;
+        }
+        const wlBtn = code6 ? watchBtnHtml(r.name, r.code, r.sector || '') : '';
+        return `
+          <div class="cond-item${isRisk ? ' is-risk' : ''}">
+            <div class="cond-item-top">
+              <div class="cond-item-left">
+                <span class="${nameCls}">${dpEsc(r.name || '--')}</span>
+                ${r.code ? `<span class="cond-item-code">(${dpEsc(r.code)})</span>` : ''}
+                ${wlBtn}
+              </div>
+              <div class="cond-badges-row">
+                ${r.marker ? `<span class="cond-role-pill ${roleCls}">${dpEsc(r.marker)}</span>` : ''}
+                ${r.sector ? `<span class="cond-sec-pill">${dpEsc(r.sector)}</span>` : ''}
+                ${r.meta ? `<span class="cond-meta-text">${dpEsc(r.meta)}</span>` : ''}
+                ${quoteHtml}
+              </div>
+            </div>
+            <div class="cond-detail-well">
+              <div class="strat-action-row">
+                <span class="strat-action-tag tag-cond-act">动作 / 仓位</span>
+                <span>${dpEsc(r.action || '--')}</span>
+              </div>
+              <div class="strat-action-row">
+                <span class="strat-action-tag tag-cond-trig">触发条件</span>
+                <span>${dpEsc(r.trigger || '--')}</span>
+              </div>
+              <div class="strat-action-row">
+                <span class="strat-action-tag tag-stop">失效底线</span>
+                <span>${dpEsc(r.invalid || '--')}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      box.innerHTML = `
+        <div class="strat-header-row">
+          <div class="strat-section-title">${title}</div>
+          ${posSummary ? `<span class="cond-pos-pill">${posSummary}</span>` : ''}
+        </div>
+        <div class="cond-list">${rowsHtml}</div>
+        ${note ? `<div class="cond-note">${note}</div>` : ''}
+      `;
+    }
+
+    function renderAdaptiveTacticsPlan(tactics) {
+      const box = document.getElementById('plan-adaptive-tactics-card');
+      if (!box) return;
+      const cards = (tactics && Array.isArray(tactics.cards)) ? tactics.cards : [];
+      const checkRows = (tactics && Array.isArray(tactics.checklist_rows)) ? tactics.checklist_rows : [];
+      if (!cards.length && !checkRows.length) {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      box.style.display = 'block';
+      const title = dpEsc(tactics.title || '当日实际连板标的 · 四大战法自适应推演与操盘预案');
+      const subtitle = dpEsc(tactics.subtitle || '算法实时结合当前连板梯队自动匹配');
+
+      const cardsHtml = cards.map(c => {
+        const tone = ['cyan', 'red', 'gold', 'purple'].includes(c.tone) ? c.tone : 'cyan';
+        const badgeTone = ['neutral', 'cyan', 'red', 'gold', 'purple'].includes(c.badge_tone) ? c.badge_tone : 'neutral';
+        const bulletsHtml = (c.bullets || []).map(b => {
+          const lbl = b.label ? `<span class="tactic-bullet-lbl">${dpEsc(b.label)}：</span>` : '';
+          return `<div class="tactic-bullet-row">${lbl}<span>${dpEsc(b.text || '')}</span></div>`;
+        }).join('');
+        return `
+          <div class="tactic-card tone-${tone}">
+            <div class="tactic-card-top">
+              <span class="tactic-card-name">${dpEsc(c.name || '--')}</span>
+              ${c.badge ? `<span class="tactic-badge t-${badgeTone}">${dpEsc(c.badge)}</span>` : ''}
+            </div>
+            <div class="tactic-bullets">${bulletsHtml}</div>
+          </div>
+        `;
+      }).join('');
+
+      const checkHtml = checkRows.map(r => {
+        const tone = ['cyan', 'red', 'purple', 'blue'].includes(r.tone) ? r.tone : 'blue';
+        return `
+          <div class="tactic-check-row">
+            <div class="tactic-check-top">
+              <div class="tactic-check-left">
+                <span class="tactic-check-tag tone-${tone}">${dpEsc(r.tactic || '--')}</span>
+                <span class="tactic-check-target">${dpEsc(r.targets || '--')}</span>
+              </div>
+              ${r.state ? `<span class="tactic-check-state">${dpEsc(r.state)}</span>` : ''}
+            </div>
+            <div class="tactic-check-detail">
+              <div class="strat-action-row">
+                <span class="strat-action-tag tag-buy">临盘买点</span>
+                <span>${dpEsc(r.action || '--')}</span>
+              </div>
+              <div class="strat-action-row">
+                <span class="strat-action-tag tag-stop">止损底线</span>
+                <span>${dpEsc(r.stop || '--')}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const boltSvg = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent-gold);flex-shrink:0;" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`;
+
+      const stockAnalyses = Array.isArray(tactics.stock_analyses) ? tactics.stock_analyses : [];
+      const catRenderer = typeof renderStockCatalystBlock === 'function' ? renderStockCatalystBlock : (() => '');
+      const stockAnalysesHtml = stockAnalyses.map(s => {
+        const isDanger = s.risk_level === 'danger';
+        const tierCls = isDanger ? 'is-danger' : (s.risk_level === 'warning' ? 'is-warn' : 'is-safe');
+        const code6 = stripCodeDigits(s.code || '');
+        const liveQ = code6 ? ((window.__LIVE_QUOTES__ || {})[code6] || null) : null;
+        const pxText = (liveQ && Number.isFinite(liveQ.px_num) && liveQ.px_num > 0) ? `${liveQ.price}元` : (s.latest_close || '');
+        const chgText = (liveQ && Number.isFinite(liveQ.px_num) && liveQ.px_num > 0) ? (liveQ.chg_str || '') : (s.r1_pct || '');
+        const chgNeg = String(chgText).startsWith('-');
+        const chgColor = isDanger ? 'var(--accent-green)' : (chgNeg ? 'var(--accent-green)' : 'var(--accent-red)');
+        const wlBtn = code6 ? watchBtnHtml(s.name, s.code, s.sector || '', isDanger ? '风控观察' : '战法核心') : '';
+        return `
+          <div class="tactic-stk-card${isDanger ? ' is-danger' : ''}">
+            <div class="strat-stock-header">
+              <div style="min-width:0; flex:1;">
+                <div class="strat-stock-title-line">
+                  <span class="cond-item-name${isDanger ? ' is-risk' : ''}">${dpEsc(s.name || '--')}</span>
+                  ${s.code ? `<span class="cond-item-code">(${dpEsc(s.code)})</span>` : ''}
+                  ${wlBtn}
+                </div>
+                <div class="strat-stock-sub-line">
+                  ${s.tier_classification ? `<span class="tactic-tier-pill ${tierCls}">${dpEsc(s.tier_classification)}</span>` : ''}
+                  ${s.tactic_role ? `<span class="cond-sec-pill">${dpEsc(s.tactic_role)}</span>` : ''}
+                </div>
+              </div>
+              <div style="text-align:right; flex-shrink:0; font-variant-numeric:tabular-nums;">
+                ${pxText ? `<div style="font-size:15px; font-weight:700; color:var(--text); line-height:1.2;">${dpEsc(pxText)}</div>` : ''}
+                ${chgText ? `<div style="font-size:12px; font-weight:700; color:${chgColor}; margin-top:2px;">${dpEsc(chgText)}</div>` : ''}
+              </div>
+            </div>
+
+            <div class="tactic-stk-attrs">
+              <div class="tactic-attr-row">
+                <span class="tactic-attr-pair"><span class="tactic-attr-lbl">所属板块</span><span style="color:var(--text); font-weight:600;">${dpEsc(s.sector || '--')}</span></span>
+                <span class="tactic-attr-pair"><span class="tactic-attr-lbl">主线归属</span><span style="color:var(--accent-blue); font-weight:600;">${dpEsc(s.mainline || '--')}</span></span>
+              </div>
+              <div class="tactic-attr-row">
+                <span class="tactic-attr-pair"><span class="tactic-attr-lbl">板块地位</span><span>${dpEsc(s.sector_status || '--')}</span></span>
+              </div>
+            </div>
+
+            ${catRenderer(s, { compact: false })}
+
+            <div class="cond-detail-well">
+              ${s.buy_trigger ? `<div class="strat-action-row"><span class="strat-action-tag ${isDanger ? 'tag-forbid' : 'tag-buy'}">${isDanger ? '风控边界' : '买点 / 策略'}</span><span>${dpEsc(s.buy_trigger)}</span></div>` : ''}
+              ${s.sliding_release ? `<div class="strat-action-row"><span class="strat-action-tag tag-cond-act">异动滑窗</span><span>${dpEsc(s.sliding_release)}</span></div>` : ''}
+              ${s.stop_loss ? `<div class="strat-action-row"><span class="strat-action-tag tag-stop">止损底线</span><span>${dpEsc(s.stop_loss)}</span></div>` : ''}
+            </div>
+
+            ${(s.ma5_px || s.boards_left_str) ? `
+              <div class="strat-stock-meta">
+                <div>
+                  ${s.ma5_px ? `<span>MA5: <span style="color:var(--text);">${dpEsc(s.ma5_px)}</span></span>` : ''}
+                  ${s.boards_left_str ? `<span style="margin-left:10px;">安全垫: <span style="color:var(--accent-blue); font-weight:600;">余 ${dpEsc(s.boards_left_str)}${s.safety_pct ? ` (${dpEsc(s.safety_pct)})` : ''}</span></span>` : ''}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      box.innerHTML = `
+        <div class="strat-header-row">
+          <div class="strat-section-title">${boltSvg}<span>${title}</span></div>
+          ${subtitle ? `<span class="tactic-head-sub">${subtitle}</span>` : ''}
+        </div>
+        ${cardsHtml ? `<div class="tactic-cards-grid">${cardsHtml}</div>` : ''}
+        ${checkHtml ? `
+          <div class="tactic-check-header">
+            <span class="tactic-check-title">四大战法盘中执行与止损对照</span>
+          </div>
+          <div class="tactic-check-list">${checkHtml}</div>
+        ` : ''}
+        ${stockAnalysesHtml ? `
+          <div class="tactic-check-header">
+            <span class="tactic-check-title">四大战法重点个股深度分析（板块 · 主线 · 涨停原因 · 地位风控）</span>
+            <span class="tactic-head-sub">共 ${stockAnalyses.length} 只</span>
+          </div>
+          <div class="tactic-stk-list">${stockAnalysesHtml}</div>
+        ` : ''}
+      `;
+    }
+
+    window.__CM_ACTIVE_TAB__ = window.__CM_ACTIVE_TAB__ || 'overview';
+    window.__CM_SHOW_ALL_EXCL__ = window.__CM_SHOW_ALL_EXCL__ || false;
+
+    function setCrowdingMonitorTab(tabKey) {
+      window.__CM_ACTIVE_TAB__ = tabKey || 'overview';
+      const curData = typeof appData !== 'undefined' ? appData : window.appData;
+      const strat = curData && curData.tab_strategy;
+      if (strat && strat.crowding_monitor_plan) renderCrowdingMonitorPlan(strat.crowding_monitor_plan);
+    }
+
+    function toggleCrowdingExcludedAll() {
+      window.__CM_SHOW_ALL_EXCL__ = !window.__CM_SHOW_ALL_EXCL__;
+      const curData = typeof appData !== 'undefined' ? appData : window.appData;
+      const strat = curData && curData.tab_strategy;
+      if (strat && strat.crowding_monitor_plan) renderCrowdingMonitorPlan(strat.crowding_monitor_plan);
+    }
+
+    function _renderCmStockCard(r, mode) {
+      const isDanger = mode === 'broken' || mode === 'excluded';
+      const code6 = stripCodeDigits(r.code || '');
+      const liveQ = code6 ? ((window.__LIVE_QUOTES__ || {})[code6] || null) : null;
+      const hasLive = liveQ && Number.isFinite(liveQ.px_num) && liveQ.px_num > 0;
+      const fmtR = (val) => (typeof val === 'number' && Number.isFinite(val)) ? `${val >= 0 ? '+' : ''}${val.toFixed(2)}%` : '';
+      const r1Str = hasLive ? `${liveQ.price}元 ${liveQ.chg_str || ''}` : fmtR(r.r1);
+      const wlBtn = code6 ? watchBtnHtml(r.name, r.code, r.sector || '', isDanger ? '风控观察' : '抱团跟踪') : '';
+      const catRenderer = typeof renderStockCatalystBlock === 'function' ? renderStockCatalystBlock : (() => '');
+
+      let subMetrics = '';
+      if (mode === 'space') {
+        const p5 = fmtR(r.r5);
+        subMetrics = `${r.limit_streak ? `${r.limit_streak}板` : ''}${r.shape ? ` · ${r.shape}` : ''}${p5 ? ` · 5日 ${p5}` : ''}`;
+      } else if (mode === 'trend') {
+        const ex20 = fmtR(r.excess20);
+        subMetrics = `${r.amount_yi ? `成交 ${r.amount_yi}亿` : ''}${ex20 ? ` · 20日超额 ${ex20}` : ''}`;
+      } else if (mode === 'broken') {
+        subMetrics = `${r.board_status || '断板观察'}${r.amount_yi ? ` · 成交 ${r.amount_yi}亿` : ''}`;
+      } else if (mode === 'signal') {
+        subMetrics = r.role || '信号观察';
+      }
+
+      const bodyAct = mode === 'signal' ? r.trigger : (mode === 'excluded' ? r.action : r.tactics);
+      const bodyStop = mode === 'signal' ? r.failure : r.invalidation;
+      const actTag = mode === 'signal' ? '明日触发' : (mode === 'trend' ? '低吸条件' : (mode === 'broken' ? '止跌观察' : (mode === 'excluded' ? '处置边界' : '明日策略')));
+
+      return `
+        <div class="cm-item${isDanger ? ' is-danger' : ''}">
+          <div class="cond-item-top">
+            <div class="cond-item-left">
+              <span class="cond-item-name${isDanger ? ' is-risk' : ''}">${dpEsc(r.name || '--')}</span>
+              ${r.code ? `<span class="cond-item-code">(${dpEsc(r.code)})</span>` : ''}
+              ${wlBtn}
+            </div>
+            <div class="cond-badges-row">
+              ${mode === 'excluded' && r.why ? `<span class="cond-role-pill role-risk">${dpEsc(r.why)}</span>` : ''}
+              ${r.sector ? `<span class="cond-sec-pill">${dpEsc(r.sector)}</span>` : ''}
+              ${subMetrics ? `<span class="cond-meta-text">${dpEsc(subMetrics)}</span>` : ''}
+              ${r1Str ? `<span class="cond-quote-pill ${hasLive && (liveQ.chg_pct || 0) < 0 ? 'is-dn' : (String(r1Str).startsWith('-') ? 'is-dn' : 'is-up')}">${dpEsc(r1Str)}</span>` : ''}
+            </div>
+          </div>
+
+          ${(r.mainline || r.board_status) ? `
+            <div class="tactic-stk-attrs">
+              <div class="tactic-attr-row">
+                ${r.mainline ? `<span class="tactic-attr-pair"><span class="tactic-attr-lbl">主线归属</span><span style="color:var(--accent-blue); font-weight:600;">${dpEsc(r.mainline)}</span></span>` : ''}
+                ${r.board_status ? `<span class="tactic-attr-pair"><span class="tactic-attr-lbl">板块地位</span><span>${dpEsc(r.board_status)}</span></span>` : ''}
+              </div>
+              ${r.verdict ? `<div class="tactic-attr-row"><span class="tactic-attr-pair"><span class="tactic-attr-lbl">当前研判</span><span>${dpEsc(r.verdict)}</span></span></div>` : ''}
+            </div>
+          ` : ''}
+
+          ${catRenderer(r, { compact: true })}
+
+          ${(r.limit_reason && !r.catalyst_news && !r.concept_tags) ? `<div style="font-size:12px; color:var(--text-secondary); line-height:1.5;"><span class="tactic-attr-lbl">逻辑 / 原因：</span>${dpEsc(r.limit_reason)}</div>` : ''}
+          ${(mode === 'excluded' && r.concept_reason) ? `<div style="font-size:12px; color:var(--text-secondary); line-height:1.5;"><span class="tactic-attr-lbl">基本面：</span>${dpEsc(r.concept_reason)}</div>` : ''}
+
+          ${(bodyAct || bodyStop || r.sliding_release_summary) ? `
+            <div class="cond-detail-well">
+              ${r.sliding_release_summary ? `<div class="strat-action-row"><span class="strat-action-tag tag-cond-act">异动滑窗</span><span>${dpEsc(r.sliding_release_summary)}</span></div>` : ''}
+              ${bodyAct ? `<div class="strat-action-row"><span class="strat-action-tag ${isDanger ? 'tag-forbid' : 'tag-buy'}">${actTag}</span><span>${dpEsc(bodyAct)}</span></div>` : ''}
+              ${bodyStop ? `<div class="strat-action-row"><span class="strat-action-tag tag-stop">失效底线</span><span>${dpEsc(bodyStop)}</span></div>` : ''}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function renderCrowdingMonitorPlan(cm) {
+      const box = document.getElementById('plan-crowding-monitor-card');
+      if (!box) return;
+      if (!cm || typeof cm !== 'object') {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      const secRanks = Array.isArray(cm.sectors_ranked) ? cm.sectors_ranked : [];
+      const sigRows = Array.isArray(cm.stock_rows) ? cm.stock_rows : [];
+      const spaceRows = Array.isArray(cm.space_dragons) ? cm.space_dragons : [];
+      const trendRows = Array.isArray(cm.trend_cores) ? cm.trend_cores : [];
+      const brokenRows = Array.isArray(cm.broken_recovery) ? cm.broken_recovery : [];
+      const branches = Array.isArray(cm.opp_scenarios) ? cm.opp_scenarios : [];
+      const excluded = Array.isArray(cm.excluded) ? cm.excluded : [];
+
+      if (!secRanks.length && !sigRows.length && !spaceRows.length && !trendRows.length && !brokenRows.length && !excluded.length) {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      box.style.display = 'block';
+
+      const radarSvg = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent-blue);flex-shrink:0;" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>`;
+      const activeTab = window.__CM_ACTIVE_TAB__ || 'overview';
+      const factsHtml = (cm.facts || []).map(f => `<span class="strat-micro-pill">${dpEsc(f)}</span>`).join('');
+      const secRankHtml = secRanks.slice(0, 3).map(s => `
+        <div class="cm-sec-chip">
+          <div class="cm-sec-chip-top">
+            <span>#${dpEsc(String(s.rank || ''))} ${dpEsc(s.name || '--')}</span>
+            ${s.max_height ? `<span class="cond-sec-pill">${dpEsc(String(s.max_height))}板</span>` : ''}
+          </div>
+          ${s.anchors ? `<div class="cm-sec-chip-sub">锚定：<b>${dpEsc(s.anchors)}</b></div>` : ''}
+          ${s.verdict ? `<div class="cm-sec-chip-sub" style="color:var(--muted);">${dpEsc(s.verdict)}</div>` : ''}
+        </div>
+      `).join('');
+
+      const tabs = [
+        { k: 'overview', label: `概览预案` },
+        { k: 'space', label: `空间高标 (${spaceRows.length})` },
+        { k: 'trend', label: `趋势中军 (${trendRows.length})` },
+        { k: 'broken', label: `断板观察 (${brokenRows.length})` },
+        { k: 'excluded', label: `异动风控 (${excluded.length})` },
+      ];
+      const tabBarHtml = tabs.map(t => `
+        <button type="button" class="cm-tab-btn${activeTab === t.k ? ' active' : ''}" onclick="setCrowdingMonitorTab('${t.k}')">${dpEsc(t.label)}</button>
+      `).join('');
+
+      let bodyHtml = '';
+      if (activeTab === 'space') {
+        bodyHtml = spaceRows.length ? `<div class="cm-list">${spaceRows.map(r => _renderCmStockCard(r, 'space')).join('')}</div>` : '<div style="font-size:12px;color:var(--muted);">今日暂无空间高标分级样本</div>';
+      } else if (activeTab === 'trend') {
+        bodyHtml = trendRows.length ? `<div class="cm-list">${trendRows.map(r => _renderCmStockCard(r, 'trend')).join('')}</div>` : '<div style="font-size:12px;color:var(--muted);">今日暂无容量趋势中军样本</div>';
+      } else if (activeTab === 'broken') {
+        bodyHtml = brokenRows.length ? `<div class="cm-list">${brokenRows.map(r => _renderCmStockCard(r, 'broken')).join('')}</div>` : '<div style="font-size:12px;color:var(--muted);">今日暂无高位断板止跌观察标的</div>';
+      } else if (activeTab === 'excluded') {
+        const showAll = Boolean(window.__CM_SHOW_ALL_EXCL__);
+        const sliceEx = showAll ? excluded : excluded.slice(0, 6);
+        const toggleBtn = excluded.length > 6
+          ? `<button type="button" class="cm-more-btn" onclick="toggleCrowdingExcludedAll()">${showAll ? '收起异动风控列表' : `展开其余 ${excluded.length - 6} 只异动回避标的`}</button>`
+          : '';
+        bodyHtml = excluded.length ? `<div class="cm-list">${sliceEx.map(r => _renderCmStockCard(r, 'excluded')).join('')}</div>${toggleBtn}` : '<div style="font-size:12px;color:var(--muted);">暂无严重异动暂不做标的</div>';
+      } else {
+        const blocks = [];
+        if (sigRows.length) {
+          blocks.push(`<div class="tactic-check-header" style="margin-top:0;border-top:none;padding-top:0;"><span class="tactic-check-title">主信号与已有仓观察 (${sigRows.length})</span></div><div class="cm-list">${sigRows.slice(0, 4).map(r => _renderCmStockCard(r, 'signal')).join('')}</div>`);
+        }
+        if (spaceRows.length) {
+          blocks.push(`<div class="tactic-check-header"><span class="tactic-check-title">空间高标前排精选 (共 ${spaceRows.length} 只)</span></div><div class="cm-list">${spaceRows.slice(0, 2).map(r => _renderCmStockCard(r, 'space')).join('')}</div>`);
+        }
+        if (trendRows.length) {
+          blocks.push(`<div class="tactic-check-header"><span class="tactic-check-title">容量趋势中军精选 (共 ${trendRows.length} 只)</span></div><div class="cm-list">${trendRows.slice(0, 2).map(r => _renderCmStockCard(r, 'trend')).join('')}</div>`);
+        }
+        if (branches.length) {
+          const bCards = branches.slice(0, 4).map(sc => `
+            <div class="cm-branch-card">
+              <div style="font-weight:700; color:var(--text);">${dpEsc(sc.title || '--')}</div>
+              <div style="color:var(--text-secondary);"><span class="tactic-attr-lbl">触发：</span>${dpEsc(sc.trigger || '--')}</div>
+              <div style="color:var(--accent-blue); font-weight:600;"><span class="tactic-attr-lbl">操作：</span>${dpEsc(sc.action || '--')}</div>
+              <div style="color:var(--accent-red);"><span class="tactic-attr-lbl">失效：</span>${dpEsc(sc.invalid || '--')}</div>
+            </div>
+          `).join('');
+          blocks.push(`<div class="tactic-check-header"><span class="tactic-check-title">抱团环境四大应对分支</span></div><div class="cm-branch-grid">${bCards}</div>`);
+        }
+        bodyHtml = blocks.join('');
+      }
+
+      box.innerHTML = `
+        <div class="strat-header-row">
+          <div class="strat-section-title">${radarSvg}<span>${dpEsc(cm.title || '抱团方向、高标/中军分级与异动风控明日预案')}</span></div>
+          ${cm.primary_sector ? `<span class="cond-pos-pill">优先 ${dpEsc(cm.primary_sector)}</span>` : ''}
+        </div>
+        ${(cm.headline || cm.stance) ? `
+          <div class="cm-stance-box">
+            ${cm.headline ? `<div class="cm-stance-head">${dpEsc(cm.headline)}</div>` : ''}
+            ${cm.stance ? `<div class="cm-stance-desc">${dpEsc(cm.stance)}</div>` : ''}
+          </div>
+        ` : ''}
+        ${factsHtml ? `<div class="cm-facts-row">${factsHtml}</div>` : ''}
+        ${secRankHtml ? `<div class="cm-sec-rank-list">${secRankHtml}</div>` : ''}
+        <div class="cm-tab-bar">${tabBarHtml}</div>
+        ${bodyHtml}
+      `;
+    }
+
     function renderStrategy(strategy) {
       if (!strategy) return;
       window.__CURRENT_MORNING_CARD__ = strategy.morning_card || '';
+      renderConditionalExecutionPlan(strategy.conditional_execution_plan);
+      renderAdaptiveTacticsPlan(strategy.adaptive_tactics_plan);
+      renderCrowdingMonitorPlan(strategy.crowding_monitor_plan);
 
       // 1. 标题与建议仓位
       const titleEl = document.getElementById('plan-title');
@@ -7695,8 +8882,8 @@
     }
 
     // ================= 后台静默 OTA 热更新 + 原生 APK 版本检测引擎 =================
-    const APP_UI_BUILD = '1.2.7a5f155967';
-    const APP_UI_UPDATED_AT = '2026-12-08 18:12:50';
+    const APP_UI_BUILD = '1.2.5be51fe4a0';
+    const APP_UI_UPDATED_AT = '2026-12-08 20:26:05';
     const APP_BOOT_MS = Date.now();
     let _otaChecking = false;
     let _pendingUiUpdate = null;
