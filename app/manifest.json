@@ -4,8 +4,8 @@
   "description": "基于情绪周期与主线量化模型的专业投研终端",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0B0E14",
-  "theme_color": "#0B0E14",
+  "background_color": "#F4F3F7",
+  "theme_color": "#D72C3C",
   "icons": [
     {
       "src": "./icon-192.png",

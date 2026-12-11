@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport"
-    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" id="meta-theme-color" content="#0B0E14">
+  <meta name="theme-color" id="meta-theme-color" content="#D72C3C">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="icon-192.png">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -15,10 +15,10 @@
   <script>
     (function () {
       try {
-        var savedTheme = localStorage.getItem('quant_ui_theme_v1') || 'dark';
-        document.documentElement.setAttribute('data-theme', savedTheme);
-        var metaTheme = document.getElementById('meta-theme-color');
-        if (metaTheme) metaTheme.setAttribute('content', savedTheme === 'light' ? '#F3F5F9' : '#0B0E14');
+        if (localStorage.getItem('quant_ui_theme_v1') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.getElementById('meta-theme-color').setAttribute('content', '#201C23');
+        }
       } catch (e) { }
     })();
   </script>
@@ -52,7 +52,13 @@
       --strat-border: rgba(255, 255, 255, 0.09);
       --strat-line: rgba(255, 255, 255, 0.07);
       --card-shadow: none;
-      --primary-btn-bg: #38BDF8;
+      --brand: #FF8491;
+      --brand-soft: #34232D;
+      --masthead: #201C23;
+      --ink-accent: #FF7C8B;
+      --chrome-muted: #A5A1AD;
+      --primary-btn-bg: var(--brand);
+      color-scheme: dark;
       --primary-btn-fg: #0B0E14;
     }
 
@@ -708,71 +714,6 @@
 
     .dp-root * {
       color: inherit;
-    }
-
-    /* --- 顶部 AppBar: logo + 搜索 + 菜单 --- */
-    .dp-appbar {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 14px;
-      background: #FFF;
-    }
-
-    .dp-logo {
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      background: #E60012;
-      flex: 0 0 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .dp-logo::after {
-      content: "";
-      width: 14px;
-      height: 14px;
-      border-radius: 50%;
-      border: 3px solid #FFF;
-      border-right-color: transparent;
-      transform: rotate(-35deg);
-    }
-
-    .dp-search {
-      flex: 1;
-      height: 32px;
-      border-radius: 16px;
-      background: var(--dp-bg-sub);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 0 12px;
-      color: var(--dp-sub);
-      font-size: 12.5px;
-    }
-
-    .dp-search svg {
-      width: 14px;
-      height: 14px;
-      stroke: var(--dp-sub);
-      fill: none;
-      stroke-width: 2.2;
-    }
-
-    .dp-menu {
-      width: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .dp-menu span {
-      height: 1.8px;
-      background: #16181C;
-      border-radius: 2px;
-      display: block;
     }
 
     /* --- 顶部 Tab 栏 --- */
@@ -3357,28 +3298,15 @@
       padding: 2px 7px;
       border-radius: 5px;
       cursor: pointer;
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      background: rgba(56, 189, 248, 0.1);
-      color: #38BDF8;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--brand);
       vertical-align: middle;
     }
 
     .wl-btn.on {
-      border-color: rgba(245, 158, 11, 0.55);
-      background: rgba(245, 158, 11, 0.18);
-      color: #FCD34D;
-    }
-
-    .wl-btn.light {
-      border-color: rgba(30, 108, 232, 0.28);
-      background: rgba(30, 108, 232, 0.08);
-      color: #1E6CE8;
-    }
-
-    .wl-btn.light.on {
-      border-color: rgba(217, 119, 6, 0.45);
-      background: rgba(254, 243, 199, 0.9);
-      color: #B45309;
+      border-color: var(--brand);
+      background: var(--brand-soft);
     }
 
     .dp-li.is-wl {
@@ -3444,60 +3372,46 @@
       color: var(--muted);
     }
 
-    /* ================= 白天浅色模式 (Ant Design 5.x · 拂晓蓝规范) ================= */
+    /* 移动端日间色板：朱红导航，红涨绿跌，蓝/金保留给分类与提示。 */
     html[data-theme="light"] {
-      --bg: #F5F7FA;
+      --bg: #F4F3F7;
       --card: #FFFFFF;
-      --card-sub: #F8FAFC;
-      --border: #E5EAF0;
-      --divider: #EEF2F6;
-      --text: #0F172A;
-      --text-secondary: #334155;
-      --muted: #64748B;
-      --rose: #CF1322;
-      --emerald: #237804;
+      --card-sub: #F9F8FA;
+      --border: #E8E6EB;
+      --divider: #EEECEF;
+      --text: #211F26;
+      --text-secondary: #49464F;
+      --muted: #716D78;
+      --rose: #C92D3C;
+      --emerald: #087952;
       --amber: #AD6800;
-      --sky: #1677FF;
-      --accent-blue: #0958D9;
+      --sky: #48607B;
+      --accent-blue: #435B79;
       --accent-gold: #AD6800;
-      --accent-red: #CF1322;
-      --accent-green: #237804;
-      --surface-well: #F1F5F9;
-      --surface-well-border: #DDE5EE;
-      --surface-deep: #F1F5F9;
+      --accent-red: #C92D3C;
+      --accent-green: #087952;
+      --surface-well: #F4F3F6;
+      --surface-well-border: #E5E2E8;
+      --surface-deep: #F4F3F6;
       --strat-card: #FFFFFF;
-      --strat-sub: #F8FAFC;
+      --strat-sub: #F9F8FA;
       --strat-deep: #FFFFFF;
-      --strat-border: #E5EAF0;
-      --strat-line: #EEF2F6;
+      --strat-border: #E8E6EB;
+      --strat-line: #EEECEF;
       --header-bg: #FFFFFF;
-      --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-      --primary-btn-bg: #0958D9;
+      --card-shadow: 0 1px 2px rgba(32, 22, 38, 0.035);
+      --primary-btn-bg: var(--brand);
       --primary-btn-fg: #FFFFFF;
+      --brand: #C92839;
+      --brand-soft: #FFF0F1;
+      --masthead: #D72C3C;
+      --ink-accent: #E73846;
+      --chrome-muted: #77737E;
+      color-scheme: light;
     }
 
     html[data-theme="light"] .tabbar {
       background: rgba(255, 255, 255, 0.96);
-    }
-
-    html[data-theme="light"] .tab-item {
-      color: #64748B;
-    }
-
-    html[data-theme="light"] .tab-item.active {
-      color: #1677FF;
-    }
-
-    html[data-theme="light"] .btn-refresh {
-      background: #F8FAFC;
-      color: #0F172A;
-      border-color: #DCE3EC;
-    }
-
-    html[data-theme="light"] .date-selector-pill {
-      background: #F1F5F9;
-      color: #0F172A;
-      border-color: #DCE3EC;
     }
 
     html[data-theme="light"] .badge-rose {
@@ -3700,22 +3614,10 @@
       border-color: rgba(3, 105, 161, 0.30);
     }
 
-    html[data-theme="light"] .wl-btn {
-      border-color: rgba(2, 132, 199, 0.35);
-      background: rgba(2, 132, 199, 0.08);
-      color: #0369A1;
-    }
-
-    html[data-theme="light"] .wl-btn.on {
-      border-color: rgba(180, 83, 9, 0.45);
-      background: rgba(254, 243, 199, 0.9);
-      color: #B45309;
-    }
-
     html[data-theme="light"] .strat-stock-action-box,
     html[data-theme="light"] .cond-detail-well,
     html[data-theme="light"] .tactic-check-detail {
-      background: #F1F5F9;
+      background: var(--surface-well);
       border: none;
     }
 
@@ -3728,8 +3630,8 @@
     html[data-theme="light"] .cond-item,
     html[data-theme="light"] .tactic-card,
     html[data-theme="light"] .tactic-check-row {
-      background: #F8FAFC;
-      border-color: #E2E8F0;
+      background: var(--card-sub);
+      border-color: var(--border);
     }
 
     html[data-theme="light"] .cond-item.is-risk {
@@ -3871,16 +3773,6 @@
       color: #DC2626;
     }
 
-    html[data-theme="light"] .btn-refresh[onclick*="openReportModal"] {
-      color: #B45309 !important;
-      background: #FEF3C7 !important;
-      border-color: #F59E0B !important;
-    }
-
-    html[data-theme="light"] .recap-subtab-btn.active {
-      color: var(--primary-btn-fg) !important;
-    }
-
     html[data-theme="light"] #pane-recap .card [style*="#222938"] {
       background: #E2E8F0 !important;
     }
@@ -3907,7 +3799,6 @@
       --dp-gold: #B45309;
     }
 
-    html:not([data-theme="light"]) .dp-appbar,
     html:not([data-theme="light"]) .dp-tabs,
     html:not([data-theme="light"]) .dp-sec,
     html:not([data-theme="light"]) .dp-card,
@@ -3936,8 +3827,7 @@
     html:not([data-theme="light"]) .dp-pan-p,
     html:not([data-theme="light"]) .dp-pan-rt,
     html:not([data-theme="light"]) .dp-ml-plate-n,
-    html:not([data-theme="light"]) .dp-ml-fname,
-    html:not([data-theme="light"]) #dp-search-input {
+    html:not([data-theme="light"]) .dp-ml-fname {
       color: #F0F6FC;
     }
 
@@ -3960,9 +3850,6 @@
       color: #94A3B8;
     }
 
-    html:not([data-theme="light"]) .dp-menu span {
-      background: #F0F6FC;
-    }
 
     html:not([data-theme="light"]) .dp-gauge-knob {
       background: #0B0E14;
@@ -4037,18 +3924,6 @@
 
     html:not([data-theme="light"]) .dp-note {
       background: rgba(245, 158, 11, 0.12);
-      color: #FCD34D;
-    }
-
-    html:not([data-theme="light"]) .wl-btn.light {
-      border-color: rgba(56, 189, 248, 0.35);
-      background: rgba(56, 189, 248, 0.12);
-      color: #38BDF8;
-    }
-
-    html:not([data-theme="light"]) .wl-btn.light.on {
-      border-color: rgba(245, 158, 11, 0.55);
-      background: rgba(245, 158, 11, 0.18);
       color: #FCD34D;
     }
 
@@ -4215,65 +4090,167 @@
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
+
+    /* 行情工作台：应用壳与四个主视图共用的导航、版心、卡面和选中态。 */
+    html { background: var(--bg); }
+    body { max-width: 840px; margin-inline: auto; padding-top: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    button, input, select { font-family: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible { outline-color: var(--brand); }
+    .header { background: var(--masthead); color: #fff; border: 0; padding: calc(8px + env(safe-area-inset-top, 0px)) 16px 5px; }
+    .header-brand { gap: 8px; }
+    .brand-mark { width: 33px; height: 33px; flex-shrink: 0; }
+    .brand-lockup { display: flex; flex-direction: column; white-space: nowrap; }
+    .brand-lockup strong { font-size: 18px; line-height: 1.25; font-weight: 750; letter-spacing: .06em; }
+    .brand-lockup small { font: 700 8px/1.4 Arial, sans-serif; letter-spacing: .12em; }
+    .header-title { font-size: 12px; font-weight: 500; color: #fff; padding-left: 9px; border-left: 1px solid #ffffff55; }
+    .header-actions { gap: 0; }
+    .mast-action { display: grid; place-items: center; width: 36px; height: 40px; border: 0; border-radius: 8px; background: transparent; color: #fff; cursor: pointer; }
+    .mast-action svg, .mast-tools svg, .wire-signal { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .mast-action:active { background: #ffffff28; }
+    .header :focus-visible { outline-color: #fff; }
+    .mast-tools { display: flex; align-items: stretch; gap: 8px; margin-top: 9px; }
+    .mast-search { display: flex; align-items: center; flex: 1; min-width: 0; gap: 8px; padding: 0 13px; height: 36px; background: #ffffffed; border-radius: 20px; color: #746770; }
+    .mast-search svg { width: 16px; height: 16px; flex: none; }
+    #dp-search-input { color-scheme: light; width: 100%; min-width: 0; height: 100%; font-size: 14px; border: 0; background: transparent; color: #29232B; }
+    #dp-search-input::placeholder { color: #756974; opacity: 1; }
+    #dp-search-input:focus { outline: none; }
+    .mast-search:focus-within { outline: 2px solid #fff; outline-offset: 2px; }
+    .mast-tools .date-selector-pill { color: white; background: #ffffff16; border: 1px solid #ffffff52; padding: 0 10px; gap: 5px; font-size: 12px; }
+    .mast-tools .date-selector-pill svg { width: 15px; height: 15px; }
+    .header-status-row { margin: 3px 0 0; min-height: 24px; gap: 5px; }
+    .header-status-left { gap: 5px; }
+    .header .status-pill, .header .autopoll-pill { background: transparent; color: #fff; border: 0; padding: 3px 0; line-height: 1.4; font-size: 10.5px; font-weight: 500; }
+    .header .autopoll-pill { display: flex; align-items: center; gap: 5px; }
+    .header .autopoll-pill::before { content: ''; width: 1px; height: 9px; background: #ffffff5c; }
+    .header-sub { flex: 0 1 auto; min-width: 0; color: #fff; font-size: 10.5px; overflow: hidden; text-overflow: ellipsis; }
+    .container { padding: 2px 10px 16px; background: linear-gradient(to bottom, var(--masthead) 18px, transparent 18px) no-repeat; }
+    .tab-pane.active { gap: 9px; min-width: 0; }
+    .desk-card, .desk-shortcuts, .card, .strat-card, .dp-sec { background-color: var(--card); border: 1px solid var(--divider); border-radius: 13px; box-shadow: var(--card-shadow); min-width: 0; }
+    .card-title, .strat-section-title, .dp-sec-t { color: var(--text); font-size: 15px; font-weight: 700; }
+    .dp-root { min-width: 0; margin: 0; background: transparent; }
+    html[data-theme="light"] .dp-root { --dp-bg: var(--bg); --dp-bg-sub: var(--card-sub); --dp-line: var(--divider); --dp-up: var(--rose); --dp-down: var(--emerald); --dp-blue: var(--accent-blue); }
+    .dp-tabs { border: 1px solid var(--divider); border-radius: 13px; margin-bottom: 9px; gap: 17px; }
+    .dp-tabs:empty { display: none; }
+    .dp-tab { padding-block: 12px; }
+    .dp-tabs .dp-tab.on { color: var(--brand); }
+    .dp-tab.on::after { background: var(--brand); bottom: 3px; }
+    .dp-sec, .strat-card { padding: 12px 14px; }
+    .focus-tools .desk-heading { margin-bottom: 7px; }
+    #focus-add-input { min-width: 0; }
+    #focus-group-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .focus-filter { min-height: 26px; padding: 3px 9px; border: 1px solid var(--border); border-radius: 99px; background: var(--card); color: var(--muted); font-size: 11.5px; font-weight: 600; cursor: pointer; }
+    .focus-filter[aria-pressed="true"] { border-color: var(--brand); background: var(--brand-soft); color: var(--brand); }
+    #recap-view-mood > .card + .card, #recap-view-crowd > .card + .card { margin-top: 9px; }
+    .tianti-row { border-bottom-color: var(--divider); }
+    .recap-subtab-wrap { display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--card); border: 1px solid var(--divider); }
+    .recap-subtab-btn { flex: 1; border: 0; border-radius: 8px; background: transparent; color: var(--text-secondary); padding: 10px 4px; font-size: 13px; font-weight: 650; cursor: pointer; }
+    .recap-subtab-btn.active { background: var(--brand-soft); color: var(--brand); }
+    [id^="recap-"], #dp-wire-list { scroll-margin-top: 8px; }
+    .tabbar { max-width: 840px; margin-inline: auto; background: var(--card); }
+    .tab-item { color: var(--chrome-muted); gap: 3px; }
+    .tab-item.active { color: var(--brand); }
+    .tab-item svg { width: 22px; height: 22px; stroke-linecap: round; stroke-linejoin: round; }
+    .tab-item.active svg { fill: var(--brand-soft); stroke-width: 2.2; }
+
+    /* 首页首屏：十个真实入口、交易快照、快讯与板块资金排名。 */
+    .desk-shortcuts { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); row-gap: 3px; padding: 10px 5px 8px; }
+    .desk-shortcuts button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 53px; color: var(--text); border: 0; border-radius: 9px; background: transparent; cursor: pointer; font-size: 12px; line-height: 1.3; white-space: nowrap; }
+    .desk-shortcuts button:active, .desk-more:active { background: var(--brand-soft); }
+    .desk-shortcuts svg { width: 27px; height: 27px; fill: none; stroke: currentColor; stroke-width: 2.15; stroke-linejoin: round; stroke-linecap: round; }
+    .desk-shortcuts .accent { stroke: var(--ink-accent); }
+    .desk-card, .desk-wire { padding: 11px 14px 12px; }
+    .desk-heading { display: flex; align-items: center; min-height: 27px; gap: 7px; }
+    .desk-heading h2 { font-size: 17px; line-height: 1.4; font-weight: 750; letter-spacing: -.03em; }
+    .desk-kicker { font: 700 9px/1.2 Arial, sans-serif; letter-spacing: .12em; color: var(--chrome-muted); }
+    .desk-more { display: flex; align-items: center; gap: 5px; margin-left: auto; padding: 5px 2px 5px 6px; border: 0; background: transparent; color: var(--muted); font-size: 11.5px; cursor: pointer; white-space: nowrap; }
+    .desk-more::after { content: ''; width: 5px; height: 5px; border-right: 1.5px solid; border-top: 1.5px solid; transform: rotate(45deg); }
+    .quote-strip { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin-top: 9px; }
+    .quote-cell { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+    .quote-cell + .quote-cell { padding-left: 13px; border-left: 1px solid var(--divider); }
+    .quote-name { font-size: 12px; color: var(--text-secondary); }
+    .quote-px, .quote-pct, .flow-table td, .breadth-label, .wire-lead time { font-variant-numeric: tabular-nums; }
+    .quote-px { font: 700 clamp(16px, 5.2vw, 23px)/1.25 Arial, sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.045em; margin-block: 2px; }
+    .quote-pct { font: 650 12px/1.4 Arial, sans-serif; }
+    .is-gain { color: var(--rose); }
+    .is-loss { color: var(--emerald); }
+    .is-flat { color: var(--muted); }
+    #desk-breadth:not([hidden]) { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--divider); margin-top: 10px; padding-top: 8px; }
+    .breadth-label { font-size: 11px; white-space: nowrap; }
+    .breadth-track { flex: 1; height: 4px; display: flex; gap: 2px; border-radius: 3px; overflow: hidden; }
+    .breadth-track i:first-child { background: var(--rose); }
+    .breadth-track i:last-child { background: var(--emerald); }
+    .desk-empty { grid-column: 1/-1; padding: 10px 0; font-size: 12px; color: var(--muted); }
+    .desk-wire { position: relative; isolation: isolate; overflow: hidden; border-radius: 13px; background: #27272E; color: #FFF; }
+    .desk-wire::before { content: ''; position: absolute; z-index: -1; pointer-events: none; right: -32px; bottom: -68px; width: 180px; height: 140px; transform: rotate(-20deg); border-radius: 50%; background: repeating-radial-gradient(ellipse at center, transparent 0 7px, #ff9b9d20 7.5px 8.5px, transparent 9px 12px); }
+    .wire-signal { width: 22px; height: 22px; color: #FF7883; stroke-width: 2.1; }
+    .desk-wire .desk-kicker { color: #B8B6C0; }
+    .desk-wire .desk-more { color: #DBD9DF; }
+    .desk-wire .desk-more:active { background: #ffffff1c; }
+    .wire-lead { margin: 7px 0 9px; font-size: 14px; line-height: 1.6; font-weight: 550; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .wire-lead time:not(:empty) { color: #FF8892; font: 700 14px/1.5 Consolas, monospace; margin-right: 6px; }
+    .wire-meta { color: #C2BFC8; font-size: 10.5px; }
+    .desk-flows { padding-bottom: 2px; }
+    .flow-table { margin-top: 5px; width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 13px; }
+    .flow-table th, .flow-table td { text-align: right; padding: 8px 0; }
+    .flow-table thead th { color: var(--muted); font-size: 11px; font-weight: 500; padding: 3px 0 6px; }
+    .flow-table th:first-child { width: 47%; text-align: left; }
+    .flow-table td:first-child { text-align: left; }
+    .flow-table tbody tr { border-top: 1px solid var(--divider); }
+    .flow-table tbody th { font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .flow-table tbody td { font-weight: 650; }
+    .flow-rank { display: inline-block; margin-right: 7px; font: italic 700 12px/1.5 Arial, sans-serif; font-variant-numeric: tabular-nums; color: var(--muted); }
+    .flow-table tbody tr:first-child .flow-rank { color: var(--brand); }
+    @media (max-width: 359px) {
+      .header { padding-inline: 11px; }
+      .mast-action { width: 30px; }
+      .header-brand { gap: 5px; }
+      .brand-lockup strong { font-size: 16px; }
+      .header-title { padding-left: 6px; font-size: 11px; }
+      .desk-card, .desk-wire { padding-inline: 11px; }
+      .desk-shortcuts button { font-size: 11.5px; }
+      .quote-cell + .quote-cell { padding-left: 8px; }
+    }
+    @media (min-width: 680px) {
+      .header { padding-inline: 22px; }
+      .container { padding-inline: 16px; }
+      #pane-recap.active { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+      #pane-recap > * { grid-column: 1/-1; }
+      #pane-recap > .desk-market { grid-column: 1; }
+      #pane-recap > .desk-wire { grid-column: 2; }
+      .desk-shortcuts { grid-template-columns: repeat(10,minmax(0,1fr)); }
+    }
   </style>
 </head>
 
 <body>
 
-  <!-- 顶部应用栏（单行紧凑操作 + 轻量状态条，随页面滚走不遮挡阅读区） -->
+  <!-- 四个主视图共用搜索、交易日和工具栏；不依赖网络图标。 -->
   <header class="header">
     <div class="header-top-row">
       <div class="header-brand">
-        <div class="header-title" id="page-heading">今日复盘</div>
-        <button type="button" class="date-selector-pill" onclick="openDateModal()" title="切换历史复盘交易日">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-            <line x1="16" y1="2" x2="16" y2="6" />
-            <line x1="8" y1="2" x2="8" y2="6" />
-            <line x1="3" y1="10" x2="21" y2="10" />
-          </svg>
-          <span id="current-date-label">最新</span>
-          <span style="font-size:9px; opacity:0.75;">▾</span>
-        </button>
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#fff"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 20a9 9 0 1 0-3.4 2.8M19 19l6.3 6.3" stroke="#D72C3C" stroke-width="3.2"/><path d="m9.5 16.5 4-4 2.8 2.3 4.1-4.6" stroke="#2B252B" stroke-width="2.1"/></g></svg>
+        <div class="brand-lockup"><strong>量化投研</strong><small lang="en">QUANT TERMINAL</small></div>
+        <h1 class="header-title" id="page-heading">今日复盘</h1>
       </div>
       <div class="header-actions">
-        <button type="button" class="btn-refresh" onclick="openReportModal()" title="阅读完整投研研报"
-          style="color:var(--accent-gold); border-color:rgba(245,158,11,0.35);">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-            <polyline points="14 2 14 8 20 8" />
-            <line x1="16" y1="13" x2="8" y2="13" />
-            <line x1="16" y1="17" x2="8" y2="17" />
-          </svg>
-          <span>研报</span>
-        </button>
-        <button type="button" class="btn-refresh icon-only" id="btn-refresh-data" onclick="manualRefresh()" title="刷新行情">
-          <svg id="refresh-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18.8-4.3M22 12.5a10 10 0 0 1-18.8 4.3" />
-          </svg>
-        </button>
-        <button type="button" class="btn-refresh icon-only" id="btn-theme-toggle" onclick="toggleTheme()" title="切换白天 / 夜间主题">
-          <svg id="theme-icon-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#F59E0B"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
-          </svg>
-        </button>
-        <button type="button" class="btn-refresh icon-only" onclick="openSettingsModal()" title="数据源与版本设置">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="3" />
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
-          </svg>
-        </button>
+        <button type="button" class="mast-action" onclick="openReportModal()" aria-label="阅读研报" title="阅读研报"><svg viewBox="0 0 24 24"><path d="M3 5.5c3-1 6-.8 9 1 3-1.8 6-2 9-1v13c-3-1-6-.8-9 1-3-1.8-6-2-9-1zM12 7v12"/></svg></button>
+        <button type="button" class="mast-action" id="btn-refresh-data" onclick="manualRefresh()" aria-label="刷新行情" title="刷新行情"><svg id="refresh-icon" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></svg></button>
+        <button type="button" class="mast-action" id="btn-theme-toggle" onclick="toggleTheme()" aria-label="切换夜间模式" title="切换主题"><svg id="theme-icon-svg" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 0 1 11.2 3 7 7 0 1 0 21 12.8z"/></svg></button>
+        <button type="button" class="mast-action" onclick="openSettingsModal()" aria-label="设置" title="数据源与版本设置"><svg viewBox="0 0 24 24"><path d="M3 7h7m5 0h6M3 17h3m5 0h10"/><circle cx="12.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></svg></button>
       </div>
+    </div>
+    <div class="mast-tools">
+      <label class="mast-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="dp-search-input" placeholder="搜索快讯、题材或关联股票" aria-label="搜索快讯、题材或关联股票" enterkeyhint="search" autocomplete="off" oninput="dpSetSearchQuery(this.value)" />
+      </label>
+      <button type="button" class="date-selector-pill" onclick="openDateModal()" title="切换复盘交易日"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/></svg><span id="current-date-label">最新</span><span aria-hidden="true">⌄</span></button>
     </div>
     <div class="header-status-row">
       <div class="header-status-left">
-        <span class="status-pill status-online" id="sync-status-pill" onclick="openSettingsModal()">● 云端已同步</span>
-        <button type="button" class="autopoll-pill" id="autopoll-pill" onclick="cycleAutoPollMode()"
-          title="点击切换盘中 60s 自动轮询策略">休市待机</button>
+        <button type="button" class="status-pill" id="sync-status-pill" onclick="openSettingsModal()">等候数据</button>
+        <button type="button" class="autopoll-pill" id="autopoll-pill" onclick="cycleAutoPollMode()" title="切换自动轮询策略">轮询策略</button>
       </div>
-      <div class="header-sub" id="data-meta">同步中...</div>
+      <div class="header-sub" id="data-meta">读取交易快照…</div>
     </div>
   </header>
 
@@ -4303,17 +4280,39 @@
     <!-- ================= TAB 1: 情绪周期 ================= -->
     <!-- ================= TAB 1: 今日复盘 (大盘情绪 + 主线抱团) ================= -->
     <section id="pane-recap" class="tab-pane active">
-      <!-- 复盘二级分段器 -->
-      <div class="recap-subtab-wrap"
-        style="display:flex; background:var(--surface-well); padding:3px; border-radius:10px; margin-bottom:12px; gap:4px; border:1px solid var(--border);">
-        <button id="recap-subtab-mood" class="recap-subtab-btn active" onclick="switchRecapSub('mood')"
-          style="flex:1; padding:8px 0; border:none; border-radius:7px; background:var(--primary-btn-bg); color:var(--primary-btn-fg); font-size:12px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; transition:all 0.2s;">
-          <span>📈 大盘与情绪周期</span>
-        </button>
-        <button id="recap-subtab-crowd" class="recap-subtab-btn" onclick="switchRecapSub('crowd')"
-          style="flex:1; padding:8px 0; border:none; border-radius:7px; background:transparent; color:var(--text-secondary); font-size:12px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px; transition:all 0.2s;">
-          <span>🌊 题材与主线抱团</span>
-        </button>
+      <nav class="desk-shortcuts" aria-label="快捷功能">
+        <button type="button" onclick="openDeskSub('market')"><svg viewBox="0 0 28 28"><path d="M4 22h20M7 18v-6h3v6m3 0V8h3v10"/><path class="accent" d="M19 18V4h3v14"/></svg>市场行情</button>
+        <button type="button" onclick="openRecapSection('mood')"><svg viewBox="0 0 28 28"><path d="M12 6a3 3 0 0 1 6 0v9a6 6 0 1 1-6 0zM5 6h3M5 10h3"/><path class="accent" d="M15 11v8"/><circle class="accent" cx="15" cy="20" r="2"/></svg>情绪周期</button>
+        <button type="button" onclick="openRecapSection('mood','recap-ladder')"><svg viewBox="0 0 28 28"><path d="M3.5 23v-5.5H10v-6h6.5V5h7.5v18z"/><path class="accent" d="m4 12 6-6m-4.5 0H10v4.5"/></svg>连板天梯</button>
+        <button type="button" onclick="openRecapSection('crowd')"><svg viewBox="0 0 28 28"><rect x="4.5" y="4" width="19" height="20" rx="3"/><path d="M13 10h6m-6 5h6m-6 5h4"/><path class="accent" d="M8.5 10h.4m-.4 5h.4m-.4 5h.4" stroke-width="3"/></svg>题材主线</button>
+        <button type="button" onclick="openDeskSub('abnormal')"><svg viewBox="0 0 28 28"><path d="M5 20c2.5-2.5 2.5-4 2.5-8a6.5 6.5 0 0 1 13 0c0 4 0 5.5 2.5 8zM11.5 23a3 3 0 0 0 5 0M14 3v2"/><path class="accent" d="M14 9v4.5m0 3h.02"/></svg>异动提醒</button>
+        <button type="button" onclick="openDeskSub('live','dp-wire-list')"><svg viewBox="0 0 28 28"><path d="M4 7h20v13H11l-5 4v-4H4z"/><path class="accent" d="M7.5 13h3l2-3.5 2.5 7 2-3.5h3.5"/></svg>盘面快讯</button>
+        <button type="button" onclick="switchTab('strategy')"><svg viewBox="0 0 28 28"><path d="M16 5h7v19H5V5h7"/><rect x="10" y="3" width="8" height="4" rx="1.5"/><path class="accent" d="m9 15 3 3 6-7"/></svg>实战预案</button>
+        <button type="button" onclick="switchTab('focus')"><svg viewBox="0 0 28 28"><path d="M7 4h14v20l-7-4-7 4z"/><path class="accent" d="M14 8.5v7m-3.5-3.5h7"/></svg>核心自选</button>
+        <button type="button" onclick="openReportModal()"><svg viewBox="0 0 28 28"><path d="M5 4.5h12l5 5V24H5zM17 4.5V10h5M9 19h7"/><path class="accent" d="M9 14.5h9"/></svg>投研报告</button>
+        <button type="button" onclick="openDateModal()"><svg viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="18" rx="3"/><path d="M4 11h20M9 3.5v5M19 3.5v5"/><path class="accent" d="m10 17 2.5 2.5 5.5-5"/></svg>历史复盘</button>
+      </nav>
+
+      <section class="desk-card desk-market" aria-labelledby="market-snapshot-title">
+        <div class="desk-heading"><h2 id="market-snapshot-title">行情速览</h2><span class="desk-kicker" lang="en">MARKET</span><button class="desk-more" type="button" onclick="openDeskSub('market')">看大盘</button></div>
+        <div class="quote-strip" id="desk-quotes"><p class="desk-empty">暂无指数快照</p></div>
+        <div id="desk-breadth" hidden></div>
+      </section>
+
+      <section class="desk-wire" aria-labelledby="wire-title">
+        <div class="desk-heading"><svg class="wire-signal" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 13h4l3-7 4 13 3-9 2 3h4"/></svg><h2 id="wire-title">盘面快讯</h2><span class="desk-kicker" lang="en">NEWSWIRE</span><button class="desk-more" type="button" onclick="openDeskSub('live','dp-wire-list')">全部快讯</button></div>
+        <p class="wire-lead"><time id="desk-wire-time"></time><span id="desk-wire-title">该快照暂无快讯</span></p>
+        <p class="wire-meta" id="desk-wire-meta"></p>
+      </section>
+
+      <section class="desk-card desk-flows" aria-labelledby="flow-title">
+        <div class="desk-heading"><h2 id="flow-title">板块资金榜</h2><span class="desk-kicker" lang="en">SECTORS</span><button class="desk-more" type="button" onclick="openRecapSection('crowd','recap-fund')">完整榜单</button></div>
+        <table class="flow-table"><thead><tr><th scope="col">板块</th><th scope="col">涨跌幅</th><th scope="col">主力净流入</th></tr></thead><tbody id="desk-flows"><tr><td colspan="3" class="desk-empty">暂无板块资金数据</td></tr></tbody></table>
+      </section>
+
+      <div class="recap-subtab-wrap" id="recap-details" role="group" aria-label="复盘明细">
+        <button type="button" id="recap-subtab-mood" class="recap-subtab-btn active" aria-pressed="true" aria-controls="recap-view-mood" onclick="switchRecapSub('mood')">大盘与情绪周期</button>
+        <button type="button" id="recap-subtab-crowd" class="recap-subtab-btn" aria-pressed="false" aria-controls="recap-view-crowd" onclick="switchRecapSub('crowd')">题材与主线抱团</button>
       </div>
 
       <!-- 子视图 A: 大盘与情绪周期 -->
@@ -4322,7 +4321,7 @@
         <div class="card">
           <div class="card-title">
             <span>情绪周期历史演进 (近15日走势)</span>
-            <span style="font-size:11px; color:var(--sky); cursor:pointer;" onclick="openDateModal()">完整 31 日归档 ›</span>
+            <button type="button" class="desk-more" onclick="openDateModal()">历史归档</button>
           </div>
           <div id="mood-history-chart" style="width:100%; min-height:85px; overflow-x:auto;">
             <!-- SVG 动态绘制历史周期波峰波谷曲线 -->
@@ -4418,9 +4417,9 @@
         </div>
 
         <!-- 连板天梯 -->
-        <div class="card">
+        <div class="card" id="recap-ladder">
           <div class="card-title">
-            <span>连板天梯梯队 (开盘啦实时)</span>
+            <span>连板天梯 · 开盘啦</span>
             <span id="tianti-max" style="font-size: 11px; color: var(--rose);">最高 --</span>
           </div>
           <div id="tianti-list">
@@ -4431,7 +4430,7 @@
         <!-- 盘面梳理异动流 -->
         <div class="card">
           <div class="card-title">
-            <span>盘面异动梳理 (实时事件)</span>
+            <span>盘面异动梳理</span>
             <span class="badge badge-blue">时间线</span>
           </div>
           <div id="panmian-list" style="display: flex; flex-direction: column; gap: 8px;"></div>
@@ -4471,7 +4470,7 @@
         </div>
 
         <!-- 主力资金净流入 -->
-        <div class="card">
+        <div class="card" id="recap-fund">
           <div class="card-title">
             <span>主力资金热力排行</span>
             <span style="font-size: 11px; color: var(--muted);">主力净流入</span>
@@ -4483,15 +4482,15 @@
 
     <!-- ================= TAB 3: 核心自选池 (Focus Pool) ================= -->
     <section id="pane-focus" class="tab-pane">
-      <div class="card"
-        style="padding: 10px 14px; background: rgba(56, 189, 248, 0.08); border-color: rgba(56, 189, 248, 0.28);">
+      <div class="card focus-tools">
+        <div class="desk-heading"><h2>自选管理</h2><span class="desk-kicker" lang="en">WATCHLIST</span></div>
         <div style="font-size: 12px; color: var(--sky); font-weight: 500;">
-          💡 支持在「复盘天梯 / 预案标的 / 盯盘电报」一键 <b style="color:var(--accent-gold);">+ 自选</b> 联动关注，并在盯盘直播流自动高亮自选股异动。
+          在复盘天梯、预案或盯盘电报中添加自选，关联异动会在电报中高亮。
         </div>
         <div style="display:flex; gap:6px; margin-top:8px;">
-          <input id="focus-add-input" type="text" placeholder="输入6位代码(如 603030 / 123210) 添加自选"
+          <input id="focus-add-input" type="text" placeholder="输入 6 位证券代码" aria-label="证券代码" inputmode="numeric"
             style="flex:1; background:var(--card-sub); border:1px solid var(--border); border-radius:7px; padding:6px 10px; color:var(--text); font-size:12px;" />
-          <select id="focus-add-group"
+          <select id="focus-add-group" aria-label="自选分组"
             style="background:var(--card-sub); border:1px solid var(--border); border-radius:7px; padding:6px 8px; color:var(--text-secondary); font-size:11.5px;">
             <option value="个人自选">个人自选</option>
             <option value="主线龙头">主线龙头</option>
@@ -4502,7 +4501,7 @@
             style="background:var(--primary-btn-bg); color:var(--primary-btn-fg); border:none; border-radius:7px; padding:0 12px; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap;">+
             加自选</button>
         </div>
-        <div id="focus-group-tabs" style="display:flex; gap:6px; flex-wrap:wrap; margin-top:8px;"></div>
+        <div id="focus-group-tabs" role="group" aria-label="筛选自选分组"></div>
       </div>
 
       <div id="focus-list" style="display: flex; flex-direction: column; gap: 10px;"></div>
@@ -4647,21 +4646,6 @@
     <section id="pane-dingpan" class="tab-pane">
       <div class="dp-root">
 
-        <!-- 顶部 AppBar: logo + 搜索框 + 菜单 -->
-        <div class="dp-appbar">
-          <div class="dp-logo"></div>
-          <div class="dp-search">
-            <svg viewBox="0 0 24 24">
-              <circle cx="11" cy="11" r="7" />
-              <path d="M20 20l-3.5-3.5" />
-            </svg>
-            <input id="dp-search-input" type="search" placeholder="搜索电报 / 题材 / 个股"
-              oninput="dpSetSearchQuery(this.value)"
-              style="border:none;background:transparent;outline:none;width:100%;font-size:13px;color:var(--dp-text);" />
-          </div>
-          <div class="dp-menu"><span></span><span></span><span></span></div>
-        </div>
-
         <!-- 顶部 Tab 栏 -->
         <div class="dp-tabs" id="dp-tabs"></div>
 
@@ -4697,8 +4681,8 @@
 
   <!-- 底部导航栏 -->
   <!-- 底部导航栏 (4 栏专业交易流架构：复盘/预案/盯盘/自选) -->
-  <nav class="tabbar">
-    <button data-key="recap" class="tab-item active" onclick="switchTab('recap', '今日复盘')">
+  <nav class="tabbar" aria-label="主导航">
+    <button data-key="recap" aria-current="page" class="tab-item active" onclick="switchTab('recap', '今日复盘')">
       <svg viewBox="0 0 24 24">
         <path
           d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
@@ -4762,13 +4746,17 @@
       if (moodBtn && crowdBtn && moodView && crowdView) {
         moodBtn.classList.toggle('active', isMood);
         crowdBtn.classList.toggle('active', !isMood);
-        moodBtn.style.background = isMood ? 'var(--primary-btn-bg)' : 'transparent';
-        moodBtn.style.color = isMood ? 'var(--primary-btn-fg)' : 'var(--text-secondary)';
-        crowdBtn.style.background = !isMood ? 'var(--primary-btn-bg)' : 'transparent';
-        crowdBtn.style.color = !isMood ? 'var(--primary-btn-fg)' : 'var(--text-secondary)';
+        moodBtn.setAttribute('aria-pressed', String(isMood));
+        crowdBtn.setAttribute('aria-pressed', String(!isMood));
         moodView.style.display = isMood ? 'block' : 'none';
         crowdView.style.display = !isMood ? 'block' : 'none';
       }
+    }
+
+    function openRecapSection(sub, id = 'recap-details') {
+      switchTab('recap');
+      switchRecapSub(sub);
+      document.getElementById(id)?.scrollIntoView({ block: 'start' });
     }
 
     const TAB_DEFAULT_TITLES = {
@@ -4793,9 +4781,17 @@
         p.classList.toggle('active', p.id === 'pane-' + key);
       });
       document.querySelectorAll('.tab-item').forEach(t => {
-        t.classList.toggle('active', t.getAttribute('data-key') === key);
+        const selected = t.dataset.key === key;
+        t.classList.toggle('active', selected);
+        if (selected) t.setAttribute('aria-current', 'page');
+        else t.removeAttribute('aria-current');
       });
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (key !== 'dingpan' && document.getElementById('dp-search-input').value) {
+        dpClearSearch();
+        dpRenderBody();
+      }
+      dpUpdateSearchHint();
+      window.scrollTo(0, 0);
     }
 
     // ================= 历史索引加载与渲染 =================
@@ -4895,7 +4891,14 @@
     }
 
     // ================= 多通道数据拉取引擎 =================
+    let snapshotRequest = 0;
+    function cacheSnapshot(key, data) {
+      // 大快照可能超过 WebView 的存储配额；缓存失败不能阻断日期切换和渲染。
+      try { localStorage.setItem(key, JSON.stringify(data)); } catch (e) { }
+    }
+
     async function loadData(forceRemote = false, targetDate = null) {
+      const request = ++snapshotRequest;
       const icon = document.getElementById('refresh-icon');
       if (icon) icon.classList.add('spin');
 
@@ -4903,25 +4906,25 @@
 
       // 1. 若请求的是历史交易日
       if (targetDate) {
-        currentDate = targetDate;
-        updateDateHeaders(targetDate, false);
-
-        // 尝试从内存或 localStorage 恢复该日（校验 1.3.0 逐股深度战法字段完整性）
+        // 只在拿到目标日期的快照后切换页头，避免把留在屏幕上的行情误标为历史。
         const cacheKey = 'quant_bundle_v13_' + targetDate;
-        const localCached = localStorage.getItem(cacheKey);
-        if (localCached) {
-          try {
-            const parsedHist = JSON.parse(localCached);
-            if (parsedHist && parsedHist.tab_strategy && parsedHist.tab_strategy.baotuan_stock_targets && parsedHist.tab_strategy.baotuan_stock_targets[0] && Array.isArray(parsedHist.tab_strategy.baotuan_stock_targets[0].stock_details)) {
-              appData = parsedHist;
-              renderAll(appData);
-              if (statusPill) {
-                statusPill.textContent = '● 历史本地';
-                statusPill.className = 'status-pill status-cached';
-              }
-            }
-          } catch (e) { }
-        }
+        let shown = false;
+        const showArchive = (snapshot, cached) => {
+          if (snapshot?.meta?.date !== targetDate || !snapshot.tab_mood) return false;
+          currentDate = targetDate;
+          appData = snapshot;
+          renderAll(snapshot);
+          shown = true;
+          if (statusPill) {
+            statusPill.textContent = cached ? '● 历史本地' : '● 历史归档';
+            statusPill.className = 'status-pill ' + (cached ? 'status-cached' : 'status-online');
+          }
+          return true;
+        };
+        try {
+          const saved = JSON.parse(localStorage.getItem(cacheKey));
+          if (Array.isArray(saved?.tab_strategy?.baotuan_stock_targets?.[0]?.stock_details)) showArchive(saved, true);
+        } catch (e) { }
 
         // 候选历史端点（APK file:// 模式下云端优先，离线兜底）
         const isFileHist = (window.location.protocol === 'file:');
@@ -4933,23 +4936,22 @@
         ].filter(Boolean);
 
         for (const url of histCandidates) {
+          if (request !== snapshotRequest) return false;
           try {
             const res = await fetch(url + '?t=' + Date.now(), { cache: 'no-cache' });
-            if (res.ok) {
-              appData = await res.json();
-              localStorage.setItem(cacheKey, JSON.stringify(appData));
-              renderAll(appData);
-              if (statusPill) {
-                statusPill.textContent = '● 历史归档';
-                statusPill.className = 'status-pill status-online';
-              }
+            if (!res.ok) continue;
+            const snapshot = await res.json();
+            if (request !== snapshotRequest) return false;
+            if (showArchive(snapshot, false)) {
+              cacheSnapshot(cacheKey, snapshot);
               break;
             }
           } catch (e) { }
         }
-
+        if (request !== snapshotRequest) return false;
+        if (!shown) showToast('未能读取所选日期的归档，已保留原交易日');
         if (icon) setTimeout(() => icon.classList.remove('spin'), 400);
-        return;
+        return shown;
       }
 
       // 2. 加载今日/最新数据
@@ -5007,6 +5009,7 @@
 
       let fetched = false;
       for (const url of candidates) {
+        if (request !== snapshotRequest) return false;
         try {
           const controller = new AbortController();
           const timeoutId = setTimeout(() => controller.abort(), 4000);
@@ -5018,6 +5021,7 @@
 
           if (res.ok) {
             const fresh = await res.json();
+            if (request !== snapshotRequest) return false;
             if (fresh && fresh.meta) {
               const initBundle = window.__INITIAL_BUNDLE__;
               const initUpdatedAt = (initBundle && initBundle.meta && initBundle.meta.updated_at) ? String(initBundle.meta.updated_at) : '';
@@ -5068,7 +5072,7 @@
               fresh.meta.version = BUNDLE_SCHEMA_VERSION;
               appData = fresh;
               latestDataDate = fresh.meta.date;
-              localStorage.setItem('quant_bundle_latest', JSON.stringify(fresh));
+              cacheSnapshot('quant_bundle_latest', fresh);
               renderAll(appData);
               fetched = true;
 
@@ -5091,6 +5095,7 @@
       }
 
       // 若所有 bundle 端点均无法访问，尝试直连财联社实时接口降级补全
+      if (request !== snapshotRequest) return false;
       if (!fetched && (!appData || forceRemote)) {
         await syncDirectLive(true);
       }
@@ -5126,15 +5131,16 @@
 
       // 若当前处于历史某日复盘，刷新该日归档数据
       if (currentDate) {
-        await loadData(true, currentDate);
-        if (icon) setTimeout(() => icon.classList.remove('spin'), 400);
-        showToast(`✔ 历史归档重载完成 (${currentDate})`);
+        const date = currentDate;
+        if (await loadData(true, date)) showToast(`已显示 ${date} 的历史归档`);
         return;
       }
 
       // 若查看今日最新，优先且强制直连实时行情协议（财联社宏观情绪 + 腾讯分时股价）
       showToast('⚡ 正在直连金融行情终端同步今日最新数据...');
+      const request = snapshotRequest;
       const ok = await syncDirectLive(false);
+      if (request !== snapshotRequest) return;
       if (!ok) {
         // 接口异常时尝试拉取本地或云端
         await loadData(true, null);
@@ -5229,7 +5235,7 @@
       const cd = dpEsc(stripCodeDigits(code) || '');
       const sec = dpEsc(sector || '');
       const grp = dpEsc(group || '个人自选');
-      return `<button type="button" class="${cls}" onclick="event.stopPropagation(); toggleWatchlistStock('${nm}','${cd}','${sec}','${grp}')">${on ? '★ 已自选' : '+ 自选'}</button>`;
+      return `<button type="button" class="${cls}" aria-pressed="${on}" onclick="event.stopPropagation(); toggleWatchlistStock('${nm}','${cd}','${sec}','${grp}')">${on ? '★ 已自选' : '+ 自选'}</button>`;
     }
 
     function toggleWatchlistStock(name, code, sector = '', group = '个人自选') {
@@ -5388,6 +5394,9 @@
 
     // 直连财联社与腾讯实时金融行情源全量更新
     async function syncDirectLive(silent = false) {
+      const request = snapshotRequest;
+      const stillLatest = () => request === snapshotRequest && !currentDate;
+      if (!stillLatest()) return false;
       const logBox = document.getElementById('sync-log-box');
       const statusPill = document.getElementById('sync-status-pill');
       if (logBox) logBox.innerHTML = '正在直连财联社行情终端 (x-quote.cls.cn)...<br>';
@@ -5406,6 +5415,7 @@
         const res = await fetch(clsUrl, { cache: 'no-cache' });
         if (res.ok) {
           const json = await res.json();
+          if (!stillLatest()) return false;
           if (json.code === 200 && json.data) {
             const d = json.data;
             if (!appData) appData = { meta: {}, tab_mood: {}, tab_crowding: {}, tab_focus: [], tab_strategy: {} };
@@ -5444,6 +5454,7 @@
         if (logBox) logBox.innerHTML += `<span style="color:var(--rose);">✘ 财联社直连提示: ${err.message}</span><br>`;
       }
 
+      if (!stillLatest()) return false;
       // 2. 直连腾讯实时金融行情源刷新：自选池 + 预案逐股/转债 + 连板天梯 + 自定义自选
       if (appData) {
         try {
@@ -5473,6 +5484,7 @@
             const resQ = await fetch(tencentUrl, { cache: 'no-cache' });
             if (resQ.ok) {
               const textQ = await resQ.text();
+              if (!stillLatest()) return false;
               const quoteMap = {};
               textQ.split(';').forEach(line => {
                 const parts = line.split('~');
@@ -5567,12 +5579,14 @@
         }
       }
 
+      if (!stillLatest()) return false;
       // 3. 同步美股三大指数与核心科技风向标最新报价 (腾讯美股行情)
       try {
         const usSyms = 'us.IXIC,us.INX,us.DJI,usNVDA,usTSLA,usMU,usAMD,usAVGO,usTSM,usAAPL,usBABA';
         const resUS = await fetch('https://qt.gtimg.cn/q=' + usSyms, { cache: 'no-cache' });
         if (resUS.ok && appData && appData.tab_dingpan && appData.tab_dingpan.us_mapping) {
           const textUS = await resUS.text();
+          if (!stillLatest()) return false;
           const usMap = {};
           textUS.split(';').forEach(line => {
             const eq = line.indexOf('=');
@@ -5595,6 +5609,7 @@
         }
       } catch (errUS) { }
 
+      if (!stillLatest()) return false;
       if (emotionOk || quoteOk) {
         // 关键：动态更新时间戳与日期为此时此刻真实时间，并守护具象预案与异动雷达不被冲掉！
         if (!appData.meta) appData.meta = {};
@@ -5625,7 +5640,7 @@
         latestDataDate = todayDateStr;
 
         // 持久化到本地存储
-        localStorage.setItem('quant_bundle_latest', JSON.stringify(appData));
+        cacheSnapshot('quant_bundle_latest', appData);
 
         // 重新渲染主界面全部组件
         renderAll(appData);
@@ -6082,12 +6097,12 @@
 
     function switchToDate(dateStr) {
       closeDateModal();
-      loadData(false, dateStr);
+      if (dateStr === latestDataDate) return switchToToday();
+      return loadData(false, dateStr);
     }
 
     function switchToToday() {
-      currentDate = null;
-      loadData(false, null);
+      return loadData(false, null);
     }
 
     function onCalendarDatePicked(val) {
@@ -6223,9 +6238,47 @@
     }
 
 
+    // 首页只读当前选中的快照；旧归档缺项时清空，不借用最新交易日的数值。
+    function renderDeskSnapshot(data) {
+      const byId = id => document.getElementById(id);
+      const list = value => Array.isArray(value) ? value : [];
+      const number = value => value == null || String(value).trim() === '' ? NaN : Number(value);
+      const tone = value => value > 0 ? 'is-gain' : value < 0 ? 'is-loss' : 'is-flat';
+      const pct = (label, fraction) => label || (Number.isFinite(fraction) ? `${fraction > 0 ? '+' : ''}${(fraction * 100).toFixed(2)}%` : '—');
+      const dp = data.tab_dingpan;
+      const quotes = list(dp?.market?.index_quotes?.quotes).filter(q => q?.name).slice(0, 3);
+      byId('desk-quotes').innerHTML = quotes.map(q => {
+        const px = number(q.last_px), change = number(q.change), label = pct(q.change_str, change);
+        const color = tone(Number.isFinite(change) ? change : parseFloat(label));
+        return `<div class="quote-cell"><span class="quote-name">${dpEsc(q.name)}</span><strong class="quote-px ${color}">${Number.isFinite(px) ? px.toFixed(2) : '—'}</strong><span class="quote-pct ${color}">${dpEsc(label)}</span></div>`;
+      }).join('') || '<p class="desk-empty">暂无指数快照</p>';
+
+      const breadth = byId('desk-breadth');
+      const up = number(data.tab_mood?.up_count), down = number(data.tab_mood?.down_count);
+      breadth.hidden = !(Number.isFinite(up) && Number.isFinite(down) && up >= 0 && down >= 0 && up + down > 0);
+      breadth.innerHTML = breadth.hidden ? '' : `<span class="breadth-label is-gain">上涨 ${up}</span><span class="breadth-track" aria-hidden="true"><i style="flex:${up}"></i><i style="flex:${down}"></i></span><span class="breadth-label is-loss">下跌 ${down}</span>`;
+
+      const lead = list(dp?.live).find(item => item && (item.title || item.brief || item.content));
+      const [date, clock] = dpFmtTs(lead?.time).split(' ');
+      const timeEl = byId('desk-wire-time');
+      timeEl.textContent = clock || '';
+      if (clock) timeEl.dateTime = new Date(Number(lead.time) * 1000).toISOString();
+      else timeEl.removeAttribute('datetime');
+      byId('desk-wire-title').textContent = lead ? (lead.title || lead.brief || lead.content) : '该快照暂无快讯';
+      byId('desk-wire-meta').textContent = lead ? [date, dp?.sources?.live].filter(Boolean).join(' · ') : '';
+
+      const flows = list(data.tab_crowding?.fund_heat).filter(row => row?.plate_name).slice(0, 3);
+      byId('desk-flows').innerHTML = flows.map((row, i) => {
+        const label = pct(row.change, number(row.change_num)), flow = row.inflow_str ?? '—';
+        const change = number(row.change_num), inflow = number(row.inflow_num);
+        return `<tr><th scope="row"><span class="flow-rank">0${i + 1}</span>${dpEsc(row.plate_name)}</th><td class="${tone(Number.isFinite(change) ? change : parseFloat(label))}">${dpEsc(label)}</td><td class="${tone(Number.isFinite(inflow) ? inflow : parseFloat(flow))}">${dpEsc(flow)}</td></tr>`;
+      }).join('') || '<tr><td colspan="3" class="desk-empty">暂无板块资金数据</td></tr>';
+    }
+
     function renderAll(data) {
       if (!data || !data.meta) return;
-      updateDateHeaders(data.meta.date, !currentDate || currentDate === data.meta.date);
+      renderDeskSnapshot(data);
+      updateDateHeaders(data.meta.date, !currentDate);
       // 1. Meta 信息（周末或休市日清晰区分 A 股最近收盘日与今日电报/外盘更新时间）
       const updTime = ((data.meta.updated_at || '').split(' ')[1] || data.meta.updated_at || '').slice(0, 5);
       const rptDate = data.meta.report_date || '';
@@ -6598,7 +6651,7 @@
           const cnt = g === '全部'
             ? merged.length
             : merged.filter(x => (x.group || x.pool_type || '').includes(g) || (g === '个人自选' && x.is_user_added)).length;
-          return `<button type="button" onclick="pickFocusGroup('${g}')" style="padding:3px 10px; border-radius:99px; font-size:11px; font-weight:600; cursor:pointer; border:1px solid ${on ? 'var(--sky)' : 'var(--border)'}; background:${on ? 'rgba(56,189,248,0.18)' : 'transparent'}; color:${on ? 'var(--sky)' : 'var(--muted)'};">${g}${cnt ? ` (${cnt})` : ''}</button>`;
+          return `<button type="button" class="focus-filter" aria-pressed="${on}" onclick="pickFocusGroup('${g}')">${g}${cnt ? ` (${cnt})` : ''}</button>`;
         }).join('');
       }
 
@@ -7622,39 +7675,55 @@
       dpAbRecentFilter = mode;
       dpRenderBody();
     }
+    function dpClearSearch() {
+      dpSearchQuery = '';
+      document.getElementById('dp-search-input').value = '';
+    }
+
+    function dpUpdateSearchHint() {
+      const inAbnormal = document.getElementById('pane-dingpan').classList.contains('active') && window.__DP__?.sub === 'abnormal';
+      const input = document.getElementById('dp-search-input');
+      input.placeholder = inAbnormal ? '搜索异动股名称或代码' : '搜索快讯、题材或关联股票';
+      input.setAttribute('aria-label', input.placeholder);
+    }
+
     function dpSetSearchQuery(q) {
       dpSearchQuery = String(q || '').trim().toLowerCase();
-      dpRenderBody();
+      const inDesk = document.getElementById('pane-dingpan').classList.contains('active');
+      if (!inDesk && !dpSearchQuery) return;
+      if (!inDesk) switchTab('dingpan');
+      const target = inDesk && window.__DP__?.sub === 'abnormal' ? 'abnormal' : 'live';
+      if (window.__DP__?.sub !== target) dpSub(target, true);
+      else dpRenderBody();
+    }
+
+    function openDeskSub(key, anchorId) {
+      dpClearSearch();
+      if (key === 'live') dpTeleFilter = 'all';
+      switchTab('dingpan');
+      dpSub(key);
+      if (anchorId) document.getElementById(anchorId)?.scrollIntoView({ block: 'start' });
     }
 
     function renderDingpan(dp) {
       const tabsEl = document.getElementById('dp-tabs');
-      const bodyEl = document.getElementById('dp-body');
-      const searchEl = document.getElementById('dp-search-input');
       if (!dp) {
+        window.__DP__ = null;
         tabsEl.innerHTML = '';
-        bodyEl.innerHTML = '<div class="dp-empty">盯盘数据未加载</div>';
+        document.getElementById('dp-src').textContent = '';
+        dpUpdateSearchHint();
+        dpRenderBody();
         return;
       }
-      if (searchEl) {
-        const topItem = (dp.telegraph_highlights && dp.telegraph_highlights.top3 && dp.telegraph_highlights.top3[0]) || null;
-        const firstTuyere = (dp.tuyere && dp.tuyere[0] && dp.tuyere[0].title) || '';
-        const ph = (topItem && (topItem.plate_list && topItem.plate_list[0])) || firstTuyere || '搜索电报 / 题材 / 个股';
-        searchEl.placeholder = `搜索关键词（如 ${ph}）`;
-      }
       const fh = (dp.market || {}).fund_heat || {};
-      // 盯盘首页以「电报·直播」为首屏，过滤空占位自选，按盘中实用优先级排序，北交所右侧接入开盘红「异动提醒」
-      const rawTabs = (dp.tab_bar || []).filter(t => t.key !== 'watchlist');
-      if (!rawTabs.some(t => t.key === 'abnormal')) {
-        rawTabs.push({ key: 'abnormal', label: '异动提醒' });
-      }
-      const order = ['live', 'market', 'tuyere', 'mainline', 'zt_bao', 'big_rise', 'bse', 'abnormal'];
-      const sortedTabs = rawTabs.slice().sort((a, b) => {
-        const ia = order.indexOf(a.key);
-        const ib = order.indexOf(b.key);
-        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
-      }).map(t => t.key === 'live' ? { ...t, label: '电报·直播' } : t);
-
+      // 旧快照可能没有 tab_bar，仍让工作台直达的栏目显示自己的空状态。
+      const labels = { live: '电报·直播', market: '大盘', tuyere: '风口', mainline: '主线', zt_bao: '涨停宝', big_rise: '大涨股', bse: '北交所', abnormal: '异动提醒' };
+      const rawTabs = Array.isArray(dp.tab_bar) ? dp.tab_bar : [];
+      const sortedTabs = Object.entries(labels).flatMap(([key, label]) => {
+        const tab = rawTabs.find(t => t && t.key === key);
+        if (!tab && !['market', 'live', 'abnormal'].includes(key) && !(key in dp)) return [];
+        return [{ key, label: key === 'live' ? label : (tab?.label || label) }];
+      });
       const prevSub = window.__DP__ ? window.__DP__.sub : 'live';
       const activeSub = sortedTabs.some(t => t.key === prevSub) ? prevSub : 'live';
 
@@ -7667,8 +7736,8 @@
       };
       tabsEl.innerHTML = sortedTabs.map(t =>
         `<button class="dp-tab ${t.key === window.__DP__.sub ? 'on' : ''}"
-                 data-dp-key="${t.key}"
-                 onclick="dpSub('${t.key}')">${dpEsc(t.label)}</button>`
+                 type="button" data-dp-key="${t.key}" aria-pressed="${t.key === activeSub}"
+                 onclick="dpSub(this.dataset.dpKey)">${dpEsc(t.label)}</button>`
       ).join('');
 
       const srcs = Object.values(dp.sources || {}).filter(Boolean);
@@ -7676,14 +7745,25 @@
       document.getElementById('dp-src').textContent =
         (dp.degraded ? '⚠ 已降级至备用源 · ' : '数据源 · ') + (uniq.join(' / ') || '—');
 
+      dpUpdateSearchHint();
       dpRenderBody();
     }
 
-    function dpSub(key) {
-      window.__DP__.sub = key;
-      document.querySelectorAll('#dp-tabs .dp-tab').forEach(el => {
-        el.classList.toggle('on', el.getAttribute('data-dp-key') === key);
+    function dpSub(key, keepSearch = false) {
+      if (!keepSearch) dpClearSearch();
+      if (window.__DP__) window.__DP__.sub = key;
+      const tabs = document.getElementById('dp-tabs');
+      tabs.querySelectorAll('.dp-tab').forEach(el => {
+        const selected = el.dataset.dpKey === key;
+        el.classList.toggle('on', selected);
+        el.setAttribute('aria-pressed', String(selected));
+        if (selected && tabs.clientWidth) {
+          const rect = el.getBoundingClientRect(), rail = tabs.getBoundingClientRect();
+          if (rect.left < rail.left) tabs.scrollLeft += rect.left - rail.left - 8;
+          else if (rect.right > rail.right) tabs.scrollLeft += rect.right - rail.right + 8;
+        }
       });
+      dpUpdateSearchHint();
       dpRenderBody();
     }
 
@@ -7694,9 +7774,13 @@
     }
 
     function dpRenderBody() {
-      const dp = window.__DP__.data;
       const body = document.getElementById('dp-body');
-      const sub = window.__DP__.sub;
+      const state = window.__DP__;
+      const dp = state?.data, sub = state?.sub;
+      if (!dp || (sub === 'market' && !dp.market) || (sub === 'live' && !dp.live && !dp.live_broadcast && !dp.telegraph_highlights && !dp.us_mapping)) {
+        body.innerHTML = '<div class="dp-sec"><div class="dp-empty">该快照暂无' + (!dp ? '盯盘' : (sub === 'market' ? '大盘' : '快讯')) + '数据</div></div>';
+        return;
+      }
       if (sub === 'market') body.innerHTML = dpMarketHtml(dp);
       else body.innerHTML = dpSubHtml(sub, dp);
     }
@@ -8449,11 +8533,12 @@
     }
 
     /* ---------- 其余子 Tab ---------- */
+    // 快照时间固定为交易所时区，跨时区查看历史电报也显示同一个交易日。
     function dpFmtTs(unixSec) {
-      if (!unixSec) return '';
-      const d = new Date(Number(unixSec) * 1000);
-      const p = x => String(x).padStart(2, '0');
-      return `${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+      const sec = Number(unixSec);
+      if (!Number.isFinite(sec) || sec <= 0) return '';
+      const d = new Date((sec + 8 * 3600) * 1000);
+      return isNaN(d.getTime()) ? '' : d.toISOString().slice(5, 16).replace('T', ' ');
     }
 
     function dpLiveHtml(dp) {
@@ -8465,12 +8550,37 @@
       const lb = dp.live_broadcast || {};
       const cmt = lb.commentary || (dp.market && dp.market.commentary) || {};
       const stream = lb.stream || [];
-      const allTele = (dp.live || []).filter(x => x && (x.title || x.content));
+      const allTele = (dp.live || []).filter(x => x && (x.title || x.brief || x.content));
       const redTele = allTele.filter(x => x.is_red || x.level === 'A' || x.level === 'B');
-      const baseTele = dpTeleFilter === 'red' ? redTele : allTele;
+      const tagsText = list => (Array.isArray(list) ? list : []).map(item => typeof item === 'string' ? item :
+        [item?.name, item?.plate_name, item?.code, item?.StockID].filter(Boolean).join(' ')).join(' ');
       const teleList = dpSearchQuery
-        ? baseTele.filter(x => `${x.title || ''} ${x.content || ''} ${(x.stock_list || []).map(s => s.name).join(' ')}`.toLowerCase().includes(dpSearchQuery))
-        : baseTele;
+        ? allTele.filter(x => [x.title, x.brief, x.content, tagsText(x.plate_list), tagsText(x.stock_list)].join(' ').toLowerCase().includes(dpSearchQuery))
+        : (dpTeleFilter === 'red' ? redTele : allTele);
+
+      // 财联社电报流（全部 / 仅看加红 + 自选联动高亮与一键加自选）
+      const teleRows = teleList.length ? (dpSearchQuery ? teleList : teleList.slice(0, 25)).map(it => {
+        const isRed = Boolean(it.is_red || it.level === 'A' || it.level === 'B');
+        const stockObjs = (it.stock_list || []).slice(0, 3).filter(s => s && s.name);
+        const wlHit = stockObjs.find(s => isInAnyFocus(s.name, s.StockID || s.code))?.name
+          || getWatchlistMatchInText(`${it.title || ''} ${it.content || ''}`);
+        const stockChips = stockObjs.map(s => {
+          const stCode = s.StockID || s.code || '';
+          return `${dpEsc(s.name)}${watchBtnHtml(s.name, stCode, '', '电报关联', true)}`;
+        }).join(' ');
+        return `<div class="dp-li ${isRed ? 'is-red' : ''} ${wlHit ? 'is-wl' : ''}">
+                  <div class="dp-li-h">
+                    <span class="dp-li-t">${isRed ? '<span class="dp-badge">加红</span>' : ''}${wlHit ? `<span class="dp-badge-wl">★ 自选·${dpEsc(wlHit)}</span>` : ''}${dpEsc(it.title || it.brief || it.content)}</span>
+                    <span class="dp-li-m">${dpFmtTs(it.time)}</span>
+                  </div>
+                  <div class="dp-li-b">${dpEsc((it.content || it.brief || '').slice(0, 180))}</div>
+                  ${stockChips ? `<div style="font-size:11px;color:var(--dp-blue);margin-top:5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><span>关联：</span>${stockChips}</div>` : ''}
+                </div>`;
+      }).join('') : '<div class="dp-empty">暂无符合条件的电报</div>';
+
+      if (dpSearchQuery) return `<section class="dp-sec" id="dp-wire-list">
+        <div class="dp-sec-h"><span class="dp-sec-t">快讯搜索结果</span><span class="dp-li-m" role="status">${teleList.length} 条匹配</span></div>
+        <div class="dp-list">${teleRows}</div></section>`;
 
       // 1. 重要加红电报精选 Top 3
       const top3Html = top3.length ? top3.map((it, idx) => `
@@ -8526,26 +8636,6 @@
                 </div>`;
       }).join('') : dpAnchorHtml(dp.anchor);
 
-      // 4. 财联社实时电报流（全部 / 仅看加红 + 自选联动高亮与一键加自选）
-      const teleRows = teleList.length ? teleList.slice(0, 25).map(it => {
-        const isRed = Boolean(it.is_red || it.level === 'A' || it.level === 'B');
-        const stockObjs = (it.stock_list || []).slice(0, 3).filter(s => s && s.name);
-        const wlHit = stockObjs.find(s => isInAnyFocus(s.name, s.StockID || s.code))?.name
-          || getWatchlistMatchInText(`${it.title || ''} ${it.content || ''}`);
-        const stockChips = stockObjs.map(s => {
-          const stCode = s.StockID || s.code || '';
-          return `${dpEsc(s.name)}${watchBtnHtml(s.name, stCode, '', '电报关联', true)}`;
-        }).join(' ');
-        return `<div class="dp-li ${isRed ? 'is-red' : ''} ${wlHit ? 'is-wl' : ''}">
-                  <div class="dp-li-h">
-                    <span class="dp-li-t">${isRed ? '<span class="dp-badge">加红</span>' : ''}${wlHit ? `<span class="dp-badge-wl">★ 自选·${dpEsc(wlHit)}</span>` : ''}${dpEsc(it.title)}</span>
-                    <span class="dp-li-m">${dpFmtTs(it.time)}</span>
-                  </div>
-                  <div class="dp-li-b">${dpEsc((it.content || '').slice(0, 180))}</div>
-                  ${stockChips ? `<div style="font-size:11px;color:var(--dp-blue);margin-top:5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;"><span>关联：</span>${stockChips}</div>` : ''}
-                </div>`;
-      }).join('') : '<div class="dp-empty">暂无符合条件的电报</div>';
-
       return `
         <div class="dp-sec">
           <div class="dp-sec-h">
@@ -8573,7 +8663,7 @@
           <div class="dp-list">${streamRows}</div>
         </div>
 
-        <div class="dp-sec">
+        <div class="dp-sec" id="dp-wire-list">
           <div class="dp-sec-h">
             <span class="dp-sec-t">⚡ 财联社电报实时流</span>
             <span class="dp-li-m">共 ${allTele.length} 条</span>
@@ -8900,8 +8990,8 @@
     }
 
     // ================= 后台静默 OTA 热更新 + 原生 APK 版本检测引擎 =================
-    const APP_UI_BUILD = '1.2.cd92d6fbf2';
-    const APP_UI_UPDATED_AT = '2026-12-10 17:18:04';
+    const APP_UI_BUILD = '1.2.6f1e0a4c12';
+    const APP_UI_UPDATED_AT = '2026-12-11 10:53:32';
     const APP_BOOT_MS = Date.now();
     let _otaChecking = false;
     let _pendingUiUpdate = null;
@@ -9259,25 +9349,31 @@
     function applyTheme(mode, silent = false) {
       const m = (mode === 'light') ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', m);
-      try { localStorage.setItem('quant_ui_theme_v1', m); } catch (e) { }
+      if (!silent) {
+        try { localStorage.setItem('quant_ui_theme_v1', m); } catch (e) { }
+      }
+      try {
+        if (typeof window.AndroidAppBridge?.setNightChrome === 'function') window.AndroidAppBridge.setNightChrome(m === 'dark');
+      } catch (e) { /* 兼容旧版 APK 和普通浏览器。 */ }
       const metaTheme = document.getElementById('meta-theme-color');
-      if (metaTheme) metaTheme.setAttribute('content', m === 'light' ? '#F3F5F9' : '#0B0E14');
+      if (metaTheme) metaTheme.setAttribute('content', m === 'light' ? '#D72C3C' : '#201C23');
       const iconSvg = document.getElementById('theme-icon-svg');
       const btn = document.getElementById('btn-theme-toggle');
       if (iconSvg) {
         iconSvg.innerHTML = (m === 'light') ? THEME_MOON_SVG : THEME_SUN_SVG;
-        iconSvg.setAttribute('stroke', m === 'light' ? '#0284C7' : '#F59E0B');
+        iconSvg.setAttribute('stroke', 'currentColor');
       }
       if (btn) {
-        btn.title = (m === 'light') ? '当前：白天浅色 · 点击切回夜间模式' : '当前：夜间暗黑 · 点击切换白天模式';
+        btn.title = m === 'light' ? '切换夜间模式' : '切换白天模式';
+        btn.setAttribute('aria-label', btn.title);
       }
-      const cfgDark = document.getElementById('cfg-theme-dark');
-      const cfgLight = document.getElementById('cfg-theme-light');
-      if (cfgDark && cfgLight) {
-        cfgDark.style.borderColor = (m === 'dark') ? 'var(--sky)' : 'var(--border)';
-        cfgDark.style.color = (m === 'dark') ? 'var(--sky)' : 'var(--muted)';
-        cfgLight.style.borderColor = (m === 'light') ? 'var(--sky)' : 'var(--border)';
-        cfgLight.style.color = (m === 'light') ? 'var(--sky)' : 'var(--muted)';
+      for (const theme of ['dark', 'light']) {
+        const cfg = document.getElementById('cfg-theme-' + theme);
+        if (cfg) {
+          cfg.setAttribute('aria-pressed', String(m === theme));
+          cfg.style.borderColor = m === theme ? 'var(--brand)' : 'var(--border)';
+          cfg.style.color = m === theme ? 'var(--brand)' : 'var(--muted)';
+        }
       }
       if (typeof historyIndex !== 'undefined' && historyIndex && historyIndex.length) {
         renderMoodHistoryChart(historyIndex);
@@ -9333,7 +9429,7 @@
 
       <!-- 历史交易日归档列表 -->
       <div style="font-size:12px; color:var(--muted); margin-bottom:8px; display:flex; justify-content:space-between;">
-        <span>历史交易日归档 (<span id="hist-total-count">31</span> 个交易日)</span>
+        <span>历史交易日归档 (<span id="hist-total-count">—</span> 个交易日)</span>
         <span style="font-size:11px; color:var(--sky);">点击直接切换</span>
       </div>
       <div id="hist-date-list" style="display:flex; flex-direction:column; gap:8px;"></div>
