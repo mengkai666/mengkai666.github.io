@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "degree": 48,
     "status": "混沌震荡期",
     "color_tag": "blue",
@@ -9,8 +9,20 @@
     "dt_count": 6,
     "top_stock": "西安饮食",
     "max_height": "5板",
-    "position": "3 ~ 5 成（聚焦主线前排）",
+    "position": "2-4 成（首屏）",
     "is_latest": true
+  },
+  {
+    "date": "2026-12-11",
+    "degree": 55,
+    "status": "偏暖 · 结构活跃（临界：偏暖/中性分界 55 分）",
+    "color_tag": "amber",
+    "turnover": "1.85万亿",
+    "zt_count": 57,
+    "dt_count": 6,
+    "top_stock": "福达股份",
+    "max_height": "5板",
+    "position": "2-4 成（首屏）"
   },
   {
     "date": "2026-12-10",
