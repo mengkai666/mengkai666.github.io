@@ -14,13 +14,13 @@
   },
   {
     "date": "2026-12-14",
-    "degree": 61,
-    "status": "活跃分歧期",
-    "color_tag": "amber",
-    "turnover": "1.49万亿",
+    "degree": 77,
+    "status": "亢奋 · 主升",
+    "color_tag": "rose",
+    "turnover": "1.85万亿",
     "zt_count": 50,
     "dt_count": 6,
-    "top_stock": "西安饮食",
+    "top_stock": "华电辽能",
     "max_height": "6板",
     "position": "2-4 成（首屏）"
   },
@@ -33,7 +33,7 @@
     "zt_count": 57,
     "dt_count": 6,
     "top_stock": "福达股份",
-    "max_height": "4板",
+    "max_height": "5板",
     "position": "2-4 成（首屏）"
   },
   {
@@ -50,15 +50,15 @@
   },
   {
     "date": "2026-12-09",
-    "degree": 17,
-    "status": "极度冰点期",
+    "degree": 6,
+    "status": "冰点 · 空仓观望",
     "color_tag": "emerald",
-    "turnover": "1.42万亿",
+    "turnover": "1.85万亿",
     "zt_count": 53,
     "dt_count": 7,
     "top_stock": "电科网安",
     "max_height": "5板",
-    "position": "3 ~ 5 成（聚焦主线前排）"
+    "position": "0-2 成（首屏）"
   },
   {
     "date": "2026-12-08",
