@@ -1,7 +1,7 @@
 window.__INITIAL_BUNDLE__ = {
   "meta": {
     "version": "1.3.0",
-    "updated_at": "2026-12-15 21:30:09",
+    "updated_at": "2026-12-15 21:32:03",
     "date": "2026-12-15",
     "report_date": "2026-12-15",
     "target_date": "2026-12-16",
@@ -1310,7 +1310,7 @@ window.__INITIAL_BUNDLE__ = {
               "id": 2562149,
               "title": "存量博弈下市场热点轮动加速，大消费持续活跃，科技赛道分化调整",
               "img": "https://image.cls.cn/images/20261215/5lfL8wMyBR_2500x1500.jpg",
-              "read_count": "488301",
+              "read_count": "488382",
               "time": 1797297825
             }
           }
@@ -19578,7 +19578,7 @@ window.__INITIAL_BUNDLE__ = {
     "abnormal": {
       "available": true,
       "date": "2026-12-15",
-      "time": 1797341425,
+      "time": 1797341545,
       "many_abnormal_count": 15,
       "tomorrow_triggers": [],
       "today_triggers": [
@@ -19689,6 +19689,32 @@ window.__INITIAL_BUNDLE__ = {
     ],
     "live": [
       {
+        "id": 2563029,
+        "title": "财联社12月15日电，美国12月纽约联储制造业指数为15.9，预期10，前值7.8。",
+        "brief": "财联社12月15日电，美国12月纽约联储制造业指数为15.9，预期10，前值7.8。",
+        "content": "财联社12月15日电，美国12月纽约联储制造业指数为15.9，预期10，前值7.8。",
+        "time": 1797341435,
+        "level": "C",
+        "is_red": false,
+        "reading_num": 3205,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
+        "id": 2563028,
+        "title": "美国11月PPI同比增长5.7% 低于市场预期",
+        "brief": "【美国11月PPI同比增长5.7% 低于市场预期】财联社12月15日电，美国11月生产者价格指数（PPI）同比增长5.7%，预估为5.9%，前值为6.5%。美国11月PPI环比下降0.1%，符合市场预期。",
+        "content": "【美国11月PPI同比增长5.7% 低于市场预期】财联社12月15日电，美国11月生产者价格指数（PPI）同比增长5.7%，预估为5.9%，前值为6.5%。美国11月PPI环比下降0.1%，符合市场预期。",
+        "time": 1797341421,
+        "level": "B",
+        "is_red": true,
+        "reading_num": 3328,
+        "is_top": false,
+        "plate_list": [],
+        "stock_list": []
+      },
+      {
         "id": 2563027,
         "title": "财联社12月15日电，美国贸易代表格里尔表示，美国和加拿大希望达成贸易协议。",
         "brief": "财联社12月15日电，美国贸易代表格里尔表示，美国和加拿大希望达成贸易协议。",
@@ -19696,7 +19722,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797341148,
         "level": "C",
         "is_red": false,
-        "reading_num": 4085,
+        "reading_num": 4909,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19709,7 +19735,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340793,
         "level": "C",
         "is_red": false,
-        "reading_num": 8401,
+        "reading_num": 9205,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19722,7 +19748,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340759,
         "level": "C",
         "is_red": false,
-        "reading_num": 12771,
+        "reading_num": 13560,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19735,7 +19761,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340607,
         "level": "C",
         "is_red": false,
-        "reading_num": 12193,
+        "reading_num": 13003,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19748,7 +19774,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340545,
         "level": "C",
         "is_red": false,
-        "reading_num": 13204,
+        "reading_num": 13291,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19761,7 +19787,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340535,
         "level": "C",
         "is_red": false,
-        "reading_num": 10720,
+        "reading_num": 10764,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19774,7 +19800,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340405,
         "level": "C",
         "is_red": false,
-        "reading_num": 12615,
+        "reading_num": 15146,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19787,7 +19813,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340353,
         "level": "B",
         "is_red": true,
-        "reading_num": 12108,
+        "reading_num": 12834,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19800,7 +19826,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340130,
         "level": "B",
         "is_red": true,
-        "reading_num": 14208,
+        "reading_num": 14911,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19818,7 +19844,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340030,
         "level": "C",
         "is_red": false,
-        "reading_num": 17266,
+        "reading_num": 17861,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19831,7 +19857,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797340016,
         "level": "C",
         "is_red": false,
-        "reading_num": 13069,
+        "reading_num": 14997,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19844,7 +19870,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339953,
         "level": "C",
         "is_red": false,
-        "reading_num": 11429,
+        "reading_num": 11903,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19857,7 +19883,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339895,
         "level": "C",
         "is_red": false,
-        "reading_num": 13732,
+        "reading_num": 15573,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19870,7 +19896,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339891,
         "level": "C",
         "is_red": false,
-        "reading_num": 14671,
+        "reading_num": 15738,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19883,7 +19909,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339665,
         "level": "C",
         "is_red": false,
-        "reading_num": 11619,
+        "reading_num": 13691,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19896,7 +19922,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339614,
         "level": "B",
         "is_red": true,
-        "reading_num": 20535,
+        "reading_num": 20935,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19914,7 +19940,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339606,
         "level": "C",
         "is_red": false,
-        "reading_num": 17764,
+        "reading_num": 18745,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19927,7 +19953,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339536,
         "level": "C",
         "is_red": false,
-        "reading_num": 14881,
+        "reading_num": 17506,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19953,7 +19979,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339485,
         "level": "C",
         "is_red": false,
-        "reading_num": 21954,
+        "reading_num": 23900,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -19966,7 +19992,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339446,
         "level": "B",
         "is_red": true,
-        "reading_num": 28406,
+        "reading_num": 28942,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -19984,7 +20010,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797339244,
         "level": "C",
         "is_red": false,
-        "reading_num": 32995,
+        "reading_num": 33386,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20002,7 +20028,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338939,
         "level": "C",
         "is_red": false,
-        "reading_num": 52043,
+        "reading_num": 54041,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20020,7 +20046,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338937,
         "level": "C",
         "is_red": false,
-        "reading_num": 54964,
+        "reading_num": 56171,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20033,7 +20059,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338897,
         "level": "C",
         "is_red": false,
-        "reading_num": 58312,
+        "reading_num": 59331,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20051,7 +20077,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338825,
         "level": "B",
         "is_red": true,
-        "reading_num": 62950,
+        "reading_num": 63756,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20064,7 +20090,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338723,
         "level": "C",
         "is_red": false,
-        "reading_num": 65330,
+        "reading_num": 65738,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20077,7 +20103,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338682,
         "level": "C",
         "is_red": false,
-        "reading_num": 64489,
+        "reading_num": 67094,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20090,7 +20116,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338352,
         "level": "C",
         "is_red": false,
-        "reading_num": 80996,
+        "reading_num": 82892,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20108,7 +20134,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338326,
         "level": "C",
         "is_red": false,
-        "reading_num": 83305,
+        "reading_num": 85753,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20126,7 +20152,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338270,
         "level": "C",
         "is_red": false,
-        "reading_num": 86716,
+        "reading_num": 87116,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20144,7 +20170,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338221,
         "level": "C",
         "is_red": false,
-        "reading_num": 89584,
+        "reading_num": 91632,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20162,7 +20188,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338123,
         "level": "C",
         "is_red": false,
-        "reading_num": 96568,
+        "reading_num": 98536,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20175,7 +20201,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797338096,
         "level": "C",
         "is_red": false,
-        "reading_num": 92533,
+        "reading_num": 92902,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20188,7 +20214,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797337987,
         "level": "C",
         "is_red": false,
-        "reading_num": 100864,
+        "reading_num": 102825,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20201,7 +20227,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797337848,
         "level": "C",
         "is_red": false,
-        "reading_num": 107556,
+        "reading_num": 109538,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20214,7 +20240,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797337822,
         "level": "C",
         "is_red": false,
-        "reading_num": 108568,
+        "reading_num": 110500,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20227,20 +20253,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797337806,
         "level": "C",
         "is_red": false,
-        "reading_num": 105847,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
-      },
-      {
-        "id": 2562549,
-        "title": "【风口研报·公司】公司依托汽车传感器技术优势，加速布局人形机器人电子皮肤赛道，并具备在人形机器人模内上漆领域的极稀缺卡位；MEMS平台型稀缺标的，前瞻布局机器人赛道，有望给公司未来带来新的增长点",
-        "brief": "①公司依托汽车传感器技术优势，加速布局人形机器人电子皮肤赛道，并具备在人形机器人模内上漆领域的极稀缺卡位；\n②MEMS平台型稀缺标的，前瞻布局机器人赛道，有望给公司未来带来新的增长点。",
-        "content": "①公司依托汽车传感器技术优势，加速布局人形机器人电子皮肤赛道，并具备在人形机器人模内上漆领域的极稀缺卡位；\n②MEMS平台型稀缺标的，前瞻布局机器人赛道，有望给公司未来带来新的增长点。",
-        "time": 1797337021,
-        "level": "C",
-        "is_red": false,
-        "reading_num": 0,
+        "reading_num": 106407,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20253,7 +20266,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797336990,
         "level": "B",
         "is_red": true,
-        "reading_num": 145224,
+        "reading_num": 145416,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20271,7 +20284,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797336924,
         "level": "B",
         "is_red": true,
-        "reading_num": 165320,
+        "reading_num": 166115,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20284,7 +20297,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797336672,
         "level": "B",
         "is_red": true,
-        "reading_num": 166658,
+        "reading_num": 167392,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20302,7 +20315,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797335594,
         "level": "B",
         "is_red": true,
-        "reading_num": 218966,
+        "reading_num": 219537,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20320,7 +20333,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797334947,
         "level": "B",
         "is_red": true,
-        "reading_num": 252497,
+        "reading_num": 252859,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20338,7 +20351,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797334565,
         "level": "B",
         "is_red": true,
-        "reading_num": 284397,
+        "reading_num": 284779,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20356,7 +20369,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797334322,
         "level": "B",
         "is_red": true,
-        "reading_num": 287903,
+        "reading_num": 288805,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20374,7 +20387,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797328253,
         "level": "B",
         "is_red": true,
-        "reading_num": 576586,
+        "reading_num": 577602,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20410,7 +20423,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797327008,
         "level": "B",
         "is_red": true,
-        "reading_num": 589081,
+        "reading_num": 590004,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20428,7 +20441,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797325560,
         "level": "B",
         "is_red": true,
-        "reading_num": 695000,
+        "reading_num": 695802,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20446,7 +20459,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797323169,
         "level": "B",
         "is_red": true,
-        "reading_num": 796041,
+        "reading_num": 796187,
         "is_top": true,
         "plate_list": [],
         "stock_list": [
@@ -20464,7 +20477,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797321946,
         "level": "B",
         "is_red": true,
-        "reading_num": 827128,
+        "reading_num": 827730,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20477,7 +20490,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797319491,
         "level": "B",
         "is_red": true,
-        "reading_num": 1009028,
+        "reading_num": 1009831,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20503,7 +20516,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797319356,
         "level": "B",
         "is_red": true,
-        "reading_num": 1099785,
+        "reading_num": 1100198,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20516,7 +20529,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797318143,
         "level": "B",
         "is_red": true,
-        "reading_num": 1199206,
+        "reading_num": 1200845,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20529,7 +20542,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797318099,
         "level": "B",
         "is_red": true,
-        "reading_num": 1192555,
+        "reading_num": 1192825,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20547,7 +20560,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797317041,
         "level": "B",
         "is_red": true,
-        "reading_num": 1292027,
+        "reading_num": 1293309,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20560,7 +20573,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797313343,
         "level": "B",
         "is_red": true,
-        "reading_num": 1583951,
+        "reading_num": 1585049,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20573,7 +20586,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797311630,
         "level": "B",
         "is_red": true,
-        "reading_num": 1743047,
+        "reading_num": 1744103,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20586,7 +20599,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797311415,
         "level": "B",
         "is_red": true,
-        "reading_num": 1585973,
+        "reading_num": 1586907,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20608,7 +20621,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797307745,
         "level": "B",
         "is_red": true,
-        "reading_num": 1871574,
+        "reading_num": 1872559,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20621,7 +20634,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797307483,
         "level": "B",
         "is_red": true,
-        "reading_num": 1923736,
+        "reading_num": 1924754,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20634,7 +20647,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797306979,
         "level": "B",
         "is_red": true,
-        "reading_num": 1893771,
+        "reading_num": 1894739,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20656,7 +20669,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797305505,
         "level": "B",
         "is_red": true,
-        "reading_num": 1787119,
+        "reading_num": 1788006,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20674,7 +20687,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797303257,
         "level": "B",
         "is_red": true,
-        "reading_num": 1939397,
+        "reading_num": 1940558,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20687,7 +20700,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797301658,
         "level": "B",
         "is_red": true,
-        "reading_num": 2026264,
+        "reading_num": 2027114,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20737,7 +20750,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797300160,
         "level": "B",
         "is_red": true,
-        "reading_num": 2000554,
+        "reading_num": 2001281,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20750,7 +20763,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797300114,
         "level": "B",
         "is_red": true,
-        "reading_num": 2189081,
+        "reading_num": 2189919,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20763,7 +20776,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797300048,
         "level": "B",
         "is_red": true,
-        "reading_num": 2009041,
+        "reading_num": 2009772,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20776,7 +20789,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797300043,
         "level": "B",
         "is_red": true,
-        "reading_num": 2097678,
+        "reading_num": 2098460,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20789,7 +20802,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797300036,
         "level": "B",
         "is_red": true,
-        "reading_num": 2106136,
+        "reading_num": 2106915,
         "is_top": false,
         "plate_list": [],
         "stock_list": []
@@ -20802,7 +20815,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797299860,
         "level": "B",
         "is_red": true,
-        "reading_num": 2164260,
+        "reading_num": 2165040,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20836,7 +20849,7 @@ window.__INITIAL_BUNDLE__ = {
         "time": 1797298754,
         "level": "B",
         "is_red": true,
-        "reading_num": 2190612,
+        "reading_num": 2191340,
         "is_top": false,
         "plate_list": [],
         "stock_list": [
@@ -20845,19 +20858,6 @@ window.__INITIAL_BUNDLE__ = {
             "name": "创业板指"
           }
         ]
-      },
-      {
-        "id": 2562176,
-        "title": "国家统计局：11月份二三线城市商品住宅销售价格环比降幅与上月相同 同比降幅继续收窄",
-        "brief": "【国家统计局：11月份二三线城市商品住宅销售价格环比降幅与上月相同 同比降幅继续收窄】财联社12月15日电，国家统计局数据显示，11月份，二、三线城市新建商品住宅销售价格环比分别下降0.1%和0.2%，降幅均与上月相同。二手住宅销售价格环比均下降0.3%，降幅均与上月相同。11月份，二、三线城市新建商品住宅销售价格同比分别下降1.8%和3.4%，降幅均比上月收窄0.2个百分点。二手住宅销售价格同比分别下降3.8%和4.7%，降幅均比上月收窄0.3个百分点。",
-        "content": "【国家统计局：11月份二三线城市商品住宅销售价格环比降幅与上月相同 同比降幅继续收窄】财联社12月15日电，国家统计局数据显示，11月份，二、三线城市新建商品住宅销售价格环比分别下降0.1%和0.2%，降幅均与上月相同。二手住宅销售价格环比均下降0.3%，降幅均与上月相同。11月份，二、三线城市新建商品住宅销售价格同比分别下降1.8%和3.4%，降幅均比上月收窄0.2个百分点。二手住宅销售价格同比分别下降3.8%和4.7%，降幅均比上月收窄0.3个百分点。",
-        "time": 1797298326,
-        "level": "B",
-        "is_red": true,
-        "reading_num": 2053681,
-        "is_top": false,
-        "plate_list": [],
-        "stock_list": []
       }
     ],
     "tuyere": [
@@ -21881,7 +21881,7 @@ window.__INITIAL_BUNDLE__ = {
                 "id": 2562149,
                 "title": "存量博弈下市场热点轮动加速，大消费持续活跃，科技赛道分化调整",
                 "img": "https://image.cls.cn/images/20261215/5lfL8wMyBR_2500x1500.jpg",
-                "read_count": "488331",
+                "read_count": "488382",
                 "time": 1797297825
               }
             }
@@ -72838,7 +72838,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 90,
-          "reading_num": 218966,
+          "reading_num": 219537,
           "stock_list": [
             {
               "code": "sz002015",
@@ -72857,7 +72857,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 90,
-          "reading_num": 252497,
+          "reading_num": 252859,
           "stock_list": [
             {
               "code": "sz002506",
@@ -72876,7 +72876,7 @@ window.__INITIAL_BUNDLE__ = {
           "is_red": true,
           "tag": "宏观政策 · 稳市动向",
           "score": 80,
-          "reading_num": 165320,
+          "reading_num": 166115,
           "stock_list": [],
           "plate_list": []
         }
@@ -73415,6 +73415,6 @@ window.__INITIAL_BUNDLE__ = {
     },
     "unavailable": [],
     "degraded": false,
-    "generated_at": "2026-12-15 21:30:24"
+    "generated_at": "2026-12-15 21:32:24"
   }
 };

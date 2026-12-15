@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-15 21:30:09",
+    "generated_at": "2026-12-15 21:32:03",
     "report_date": "2026-12-15",
     "target_date": "2026-12-16",
     "market_date": "2026-12-15",
@@ -405,9 +405,9 @@
   "job": {
     "job_id": "2f59c67a83a140b3b0fc4a314eec7cdb",
     "name": "盘后每日更新",
-    "status": "running",
+    "status": "succeeded",
     "started_at": "2026-12-15T21:30:02+08:00",
-    "finished_at": null,
+    "finished_at": "2026-12-15T21:31:19+08:00",
     "steps": [
       {
         "name": "生成独立收盘复盘",
@@ -429,8 +429,9 @@
       },
       {
         "name": "推送云端 GitHub Pages",
-        "status": "running",
-        "started_at": "2026-12-15T21:30:54+08:00"
+        "status": "succeeded",
+        "started_at": "2026-12-15T21:30:54+08:00",
+        "finished_at": "2026-12-15T21:31:19+08:00"
       }
     ],
     "message": ""
@@ -478,8 +479,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "2746fc481780c815c530",
-  "observed_at": "2026-12-15T21:30:57+08:00",
+  "snapshot_id": "930947b7601562d1d588",
+  "observed_at": "2026-12-15T21:32:38+08:00",
   "alerts": {
     "active": [
       {
