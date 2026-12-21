@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-21 18:41:01",
+    "generated_at": "2026-12-21 21:31:28",
     "report_date": "2026-12-21",
     "target_date": "2026-12-22",
     "market_date": "2026-12-21",
@@ -392,40 +392,34 @@
     }
   ],
   "job": {
-    "job_id": "dbb32b7cd80c4e769b1e75cfb6344328",
+    "job_id": "d348d049555c4e4daacbb67494332b35",
     "name": "盘后每日更新",
     "status": "running",
-    "started_at": "2026-12-21T18:30:01+08:00",
+    "started_at": "2026-12-21T21:30:02+08:00",
     "finished_at": null,
     "steps": [
       {
         "name": "生成独立收盘复盘",
         "status": "succeeded",
-        "started_at": "2026-12-21T18:30:01+08:00",
-        "finished_at": "2026-12-21T18:33:07+08:00"
-      },
-      {
-        "name": "自动生成主线强度追踪与抱团分级报告 (2026-12-21)",
-        "status": "succeeded",
-        "started_at": "2026-12-21T18:33:07+08:00",
-        "finished_at": "2026-12-21T18:40:59+08:00"
+        "started_at": "2026-12-21T21:30:02+08:00",
+        "finished_at": "2026-12-21T21:31:26+08:00"
       },
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-21T18:40:59+08:00",
-        "finished_at": "2026-12-21T18:41:26+08:00"
+        "started_at": "2026-12-21T21:31:26+08:00",
+        "finished_at": "2026-12-21T21:31:54+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
         "status": "succeeded",
-        "started_at": "2026-12-21T18:41:26+08:00",
-        "finished_at": "2026-12-21T18:41:32+08:00"
+        "started_at": "2026-12-21T21:31:54+08:00",
+        "finished_at": "2026-12-21T21:31:59+08:00"
       },
       {
         "name": "推送云端 GitHub Pages",
         "status": "running",
-        "started_at": "2026-12-21T18:41:32+08:00"
+        "started_at": "2026-12-21T21:31:59+08:00"
       }
     ],
     "message": ""
@@ -473,8 +467,8 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "cbf471999b8347e605fa",
-  "observed_at": "2026-12-21T18:41:35+08:00",
+  "snapshot_id": "99402c24741d6bd2c580",
+  "observed_at": "2026-12-21T21:32:03+08:00",
   "alerts": {
     "active": [
       {
