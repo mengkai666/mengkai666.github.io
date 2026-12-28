@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-28",
+    "degree": 33,
+    "status": "混沌震荡期",
+    "color_tag": "blue",
+    "turnover": "1.13万亿",
+    "zt_count": 44,
+    "dt_count": 46,
+    "top_stock": "天融信",
+    "max_height": "5板",
+    "position": "0-2 成（首屏）",
+    "is_latest": true
+  },
+  {
     "date": "2026-12-25",
     "degree": 12,
     "status": "极度冰点期",
@@ -8,9 +21,8 @@
     "zt_count": 24,
     "dt_count": 66,
     "top_stock": "广东鸿图",
-    "max_height": "5板",
-    "position": "0-2 成（首屏）",
-    "is_latest": true
+    "max_height": "4板",
+    "position": "0-2 成（首屏）"
   },
   {
     "date": "2026-12-24",
@@ -347,17 +359,5 @@
     "top_stock": "天普股份",
     "max_height": "4板",
     "position": "0 ~ 2 成轻仓"
-  },
-  {
-    "date": "2026-11-10",
-    "degree": 93,
-    "status": "亢奋 · 主升",
-    "color_tag": "rose",
-    "turnover": "1.85万亿",
-    "zt_count": 193,
-    "dt_count": 0,
-    "top_stock": "闽发铝业",
-    "max_height": "7板",
-    "position": "5 ~ 7 成（主升共振进攻）"
   }
 ]
