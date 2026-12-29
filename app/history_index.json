@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-29",
+    "degree": 57,
+    "status": "活跃分歧期",
+    "color_tag": "amber",
+    "turnover": "1.16万亿",
+    "zt_count": 60,
+    "dt_count": 15,
+    "top_stock": "天融信",
+    "max_height": "5板",
+    "position": "0-2 成（首屏）",
+    "is_latest": true
+  },
+  {
     "date": "2026-12-28",
     "degree": 33,
     "status": "混沌震荡期",
@@ -8,9 +21,8 @@
     "zt_count": 44,
     "dt_count": 46,
     "top_stock": "天融信",
-    "max_height": "5板",
-    "position": "0-2 成（首屏）",
-    "is_latest": true
+    "max_height": "3板",
+    "position": "0-2 成（首屏）"
   },
   {
     "date": "2026-12-25",
@@ -345,18 +357,6 @@
     "zt_count": 32,
     "dt_count": 60,
     "top_stock": "北纬科技",
-    "max_height": "4板",
-    "position": "0 ~ 2 成轻仓"
-  },
-  {
-    "date": "2026-11-13",
-    "degree": 2,
-    "status": "冰点 · 空仓观望",
-    "color_tag": "emerald",
-    "turnover": "1.85万亿",
-    "zt_count": 37,
-    "dt_count": 33,
-    "top_stock": "天普股份",
     "max_height": "4板",
     "position": "0 ~ 2 成轻仓"
   }
