@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "degree": 79,
     "status": "亢奋共振期",
     "color_tag": "rose",
@@ -11,6 +11,18 @@
     "max_height": "5板",
     "position": "0-2 成（首屏）",
     "is_latest": true
+  },
+  {
+    "date": "2026-12-31",
+    "degree": 79,
+    "status": "亢奋共振期",
+    "color_tag": "rose",
+    "turnover": "1.31万亿",
+    "zt_count": 77,
+    "dt_count": 16,
+    "top_stock": "中新赛克",
+    "max_height": "3板",
+    "position": "0-2 成（首屏）"
   },
   {
     "date": "2026-12-30",

@@ -1,7 +1,7 @@
 {
   "schema_version": "operations/v1",
   "meta": {
-    "generated_at": "2026-12-31 21:30:07",
+    "generated_at": "2027-01-01 18:30:04",
     "report_date": "2026-12-31",
     "target_date": "2027-01-04",
     "market_date": "2026-12-31",
@@ -65,8 +65,8 @@
     {
       "key": "commentary",
       "label": "市场解读",
-      "source": "财联社(8.5.4)",
-      "status": "available"
+      "source": null,
+      "status": "unavailable"
     },
     {
       "key": "drill",
@@ -394,34 +394,34 @@
     }
   ],
   "job": {
-    "job_id": "200055994ea94e6d821e4705150028a3",
+    "job_id": "c94a212a64974538a8c44a171af4ae1b",
     "name": "盘后每日更新",
     "status": "running",
-    "started_at": "2026-12-31T21:30:01+08:00",
+    "started_at": "2027-01-01T18:30:00+08:00",
     "finished_at": null,
     "steps": [
       {
         "name": "生成独立收盘复盘",
         "status": "succeeded",
-        "started_at": "2026-12-31T21:30:01+08:00",
-        "finished_at": "2026-12-31T21:30:05+08:00"
+        "started_at": "2027-01-01T18:30:00+08:00",
+        "finished_at": "2027-01-01T18:30:01+08:00"
       },
       {
         "name": "采集当日数据并构建最新 bundle.json",
         "status": "succeeded",
-        "started_at": "2026-12-31T21:30:05+08:00",
-        "finished_at": "2026-12-31T21:30:37+08:00"
+        "started_at": "2027-01-01T18:30:01+08:00",
+        "finished_at": "2027-01-01T18:30:28+08:00"
       },
       {
         "name": "同步多端资产与精简 APK 静态目录",
         "status": "succeeded",
-        "started_at": "2026-12-31T21:30:37+08:00",
-        "finished_at": "2026-12-31T21:30:45+08:00"
+        "started_at": "2027-01-01T18:30:28+08:00",
+        "finished_at": "2027-01-01T18:30:34+08:00"
       },
       {
         "name": "推送云端 GitHub Pages",
         "status": "running",
-        "started_at": "2026-12-31T21:30:45+08:00"
+        "started_at": "2027-01-01T18:30:34+08:00"
       }
     ],
     "message": ""
@@ -469,14 +469,20 @@
     "note": "按预案基准日和目标日核验同日主线审计中的策略。证据通过不追认原计划许可，也不表示盘中条件已触发。",
     "next_step": "通过主线报告流程生成对应日期的审计快照，再导出状态页。"
   },
-  "snapshot_id": "5b3e9531b4f7e5d6b274",
-  "observed_at": "2026-12-31T21:30:50+08:00",
+  "snapshot_id": "5dfe09f3a06022587c4e",
+  "observed_at": "2027-01-01T18:30:38+08:00",
   "alerts": {
     "active": [
       {
         "key": "quality",
         "title": "质量检查日期与报告不一致",
         "detail": "报告基准日 2026-12-31；质量检查日期 2026-08-11。",
+        "severity": "warning"
+      },
+      {
+        "key": "source:commentary",
+        "title": "市场解读暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
         "severity": "warning"
       },
       {
@@ -487,6 +493,14 @@
       }
     ],
     "history": [
+      {
+        "key": "source:commentary",
+        "title": "市场解读暂不可用",
+        "detail": "本次数据包未提供该模块，请等待数据源恢复。",
+        "severity": "warning",
+        "state": "opened",
+        "observed_at": "2027-01-01T18:30:23+08:00"
+      },
       {
         "key": "quality",
         "title": "质量检查日期与报告不一致",
